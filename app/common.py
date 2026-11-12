@@ -21,7 +21,7 @@ for p in (SCRIPTS, REFS, MUSIC, OUTPUT):
     p.mkdir(exist_ok=True)
 
 DEFAULTS = {
-    "channel_name": "Hariyali Van Ki Kahaniyan",
+    "channel_name": "KahaniManch4U",
     "playlist_title": "हरियाली वन की कहानियाँ",
     "image_model": "@cf/black-forest-labs/flux-2-klein-4b",
     "fallback_image_model": "@cf/black-forest-labs/flux-1-schnell",

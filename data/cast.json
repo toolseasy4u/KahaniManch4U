@@ -1,0 +1,12 @@
+{
+  "world": "Hariyali Van, a bright, friendly forest village in India with a big banyan tree (the meeting place), a small river with stepping stones, a mango orchard, a little school under a neem tree, and colourful mud houses with rangoli at the doors.",
+  "art_style": "Original 2D children's cartoon, soft rounded shapes, thick clean outlines, bright cheerful pastel colours, warm sunlight, simple painted backgrounds, big expressive eyes, friendly faces, Indian countryside details, storybook look, no text or letters in the image, 16:9 wide frame, safe and gentle for toddlers.",
+  "characters": {
+    "chintu": {"name": "Chintu Chooha", "hindi": "चिंटू चूहा", "look": "small curious grey mouse, big round pink ears, light-blue kurta with a yellow button, carries a tiny red satchel, round glasses pushed up on his head", "voice_note": "curious, fast talker, loves asking why"},
+    "golu": {"name": "Golu Haathi", "hindi": "गोलू हाथी", "look": "chubby baby elephant, soft light-grey skin, orange cap worn backwards, green shorts, tiny tusks, very kind smile", "voice_note": "gentle giant, slow and kind, sometimes clumsy"},
+    "mithu": {"name": "Mithu Tota", "hindi": "मीठू तोता", "look": "bright green parrot with a red beak and a yellow neck ring, wears a small purple bow tie, very expressive wings", "voice_note": "chatty, funny, loves songs and rhymes"},
+    "bholu": {"name": "Bholu Bandar", "hindi": "भोलू बंदर", "look": "playful brown monkey with a cream face, long curly tail, red-and-white striped T-shirt, always grinning", "voice_note": "naughty but good-hearted, learns lessons"},
+    "rani": {"name": "Rani Gilahri", "hindi": "रानी गिलहरी", "look": "smart little squirrel with a fluffy striped tail, pink frock with white dots, a small flower clipped behind one ear", "voice_note": "clever planner, helpful, a little bossy"},
+    "dadi": {"name": "Dadi Kachhua", "hindi": "दादी कछुआ", "look": "wise old grandmother tortoise with a moss-green patterned shell, round spectacles, a white shawl with a red border, walking stick", "voice_note": "warm, patient, tells the moral"}
+  }
+}

@@ -1,0 +1,162 @@
+"""Cartoon pictures with Cloudflare Workers AI (free daily allowance).
+FLUX.2 klein takes up to 4 reference pictures, which keeps the recurring characters looking the same."""
+import base64
+import hashlib
+import io
+import random
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+from common import REFS, retry
+
+W, H = 1280, 720
+FONT_CANDIDATES = [
+    "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf",
+    "/usr/share/fonts/opentype/noto/NotoSansDevanagari-Bold.ttf",
+    "/usr/share/fonts/truetype/lohit-devanagari/Lohit-Devanagari.ttf",
+    "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf",
+]
+
+
+def _url(cfg, model):
+    return f"https://api.cloudflare.com/client/v4/accounts/{cfg['cf_account_id']}/ai/run/{model}"
+
+
+def _decode(resp):
+    if resp.status_code != 200:
+        raise RuntimeError(f"image {resp.status_code}: {resp.text[:300]}")
+    if resp.headers.get("content-type", "").startswith("image/"):
+        return resp.content
+    data = resp.json()
+    img = (data.get("result") or {}).get("image") or data.get("image")
+    if not img:
+        raise RuntimeError(f"no image in response: {str(data)[:300]}")
+    return base64.b64decode(img)
+
+
+def _klein(cfg, prompt, refs, w, h, seed):
+    files = {"prompt": (None, prompt[:2000]), "width": (None, str(w)), "height": (None, str(h)),
+             "seed": (None, str(seed))}
+    for i, ref in enumerate(refs[:4]):
+        im = Image.open(ref).convert("RGB")
+        im.thumbnail((500, 500))  # references must be smaller than 512x512
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        files[f"input_image_{i}"] = (f"ref{i}.png", buf.getvalue(), "image/png")
+    r = requests.post(_url(cfg, cfg["image_model"]), headers={"Authorization": f"Bearer {cfg['cf_api_token']}"},
+                      files=files, timeout=180)
+    return _decode(r)
+
+
+def _schnell(cfg, prompt, seed):
+    r = requests.post(_url(cfg, cfg["fallback_image_model"]),
+                      headers={"Authorization": f"Bearer {cfg['cf_api_token']}"},
+                      json={"prompt": prompt[:2000], "steps": 8, "seed": seed}, timeout=180)
+    return _decode(r)
+
+
+def generate(cfg, prompt, path, refs=(), w=W, h=H, log=None):
+    seed = int(hashlib.md5(str(path).encode()).hexdigest()[:7], 16)
+    try:
+        raw = retry(lambda: _klein(cfg, prompt, list(refs), w, h, seed), tries=2, log=log, what="image")
+    except Exception:
+        if log:
+            log.info("  FLUX.2 नहीं चला, FLUX.1 schnell से बना रहे हैं")
+        raw = retry(lambda: _schnell(cfg, prompt, seed), log=log, what="image (fallback)")
+    im = Image.open(io.BytesIO(raw)).convert("RGB")
+    ImageOps.fit(im, (w, h), Image.LANCZOS).save(path)
+
+
+def ensure_character_refs(story, cfg, cast, folder, log):
+    out = {}
+    wanted = list(story["characters"]) + (["guest"] if story.get("guest") else [])
+    for cid in wanted:
+        if cid == "guest":
+            path, name, look = Path(folder) / "guest_ref.png", "guest", story["guest"]
+        else:
+            c = cast["characters"][cid]
+            path, name, look = REFS / f"{cid}.png", c["name"], c["look"]
+        if not path.exists():
+            log.info(f"  character reference बना रहे हैं: {name}")
+            prompt = (f"{cast['art_style']}\nCharacter model sheet of ONE original character: {name} — {look}. "
+                      "Full body, three-quarter view, friendly pose, plain cream background, no other characters, no text.")
+            if cfg["mock_mode"]:
+                mock(path, 768, 768)
+            else:
+                generate(cfg, prompt, path, w=768, h=768, log=log)
+        out[cid] = path
+    return out
+
+
+def describe(ids, cast, guest):
+    parts = []
+    for cid in ids:
+        if cid == "guest":
+            if guest:
+                parts.append(guest)
+        else:
+            c = cast["characters"][cid]
+            parts.append(f"{c['name']} ({c['look']})")
+    return "; ".join(parts) or "only the scenery"
+
+
+def scene_image(scene, path, story, cfg, cast, refs, log):
+    if Path(path).exists():
+        return
+    if cfg["mock_mode"]:
+        mock(path, W, H)
+        return
+    ids = scene["characters"]
+    prompt = (f"{cast['art_style']}\nSetting: {cast['world']}\n"
+              f"Keep each character exactly like its reference image (same colours, clothes, proportions).\n"
+              f"Characters: {describe(ids, cast, story.get('guest'))}.\nScene: {scene['image_prompt']}")
+    generate(cfg, prompt, path, refs=[refs[c] for c in ids if c in refs], log=log)
+
+
+def thumbnail(script, story, folder, cfg, cast, refs, log):
+    png, jpg = Path(folder) / "thumbnail.png", Path(folder) / "thumbnail.jpg"
+    if jpg.exists():
+        return jpg
+    if cfg["mock_mode"]:
+        mock(png, W, H)
+    elif not png.exists():
+        ids = story["characters"][:3]
+        prompt = (f"{cast['art_style']}\nYouTube thumbnail for a kids story: very bright, high contrast, close-up of "
+                  f"the main characters with big happy or surprised expressions, simple background, empty space at "
+                  f"the top for a title. Characters: {describe(ids, cast, story.get('guest'))}. "
+                  f"Idea: {script.get('thumbnail_prompt', story['plot'])}. No text in the image.")
+        generate(cfg, prompt, png, refs=[refs[c] for c in ids if c in refs], log=log)
+    im = Image.open(png).convert("RGB")
+    _title(im, story["title"])
+    im.save(jpg, quality=88, optimize=True)
+    return jpg
+
+
+def _title(im, text):
+    font_path = next((f for f in FONT_CANDIDATES if Path(f).exists()), None)
+    if not font_path:
+        return
+    d = ImageDraw.Draw(im)
+    size = 92
+    while size > 40:
+        font = ImageFont.truetype(font_path, size)
+        if d.textlength(text, font=font) < im.width - 80:
+            break
+        size -= 6
+    tw = d.textlength(text, font=font)
+    x, y = (im.width - tw) / 2, 30
+    d.text((x, y), text, font=font, fill="white", stroke_width=max(6, size // 10), stroke_fill=(40, 20, 60))
+
+
+def mock(path, w, h):
+    rnd = random.Random(str(path))
+    im = Image.new("RGB", (w, h), (rnd.randint(150, 220), rnd.randint(200, 240), 255))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, int(h * 0.65), w, h], fill=(120, 190, 90))
+    for _ in range(3):
+        x, r = rnd.randint(60, w - 200), rnd.randint(50, 90)
+        d.ellipse([x, int(h * .65) - r, x + 2 * r, int(h * .65) + r // 3], fill=(rnd.randint(150, 255), 150, 180),
+                  outline="black", width=4)
+    im.save(path)

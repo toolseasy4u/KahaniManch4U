@@ -1,0 +1,69 @@
+{
+  "title": "गोलू का बड़ा दिल",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! चलो आज चलते हैं हरियाली वन में, जहाँ बड़ा-सा बरगद का पेड़ है, कल-कल बहती नदी है और ढेर सारे प्यारे दोस्त रहते हैं। आज धूप बहुत सुहानी है, और नदी के किनारे की रेत चमक रही है।",
+      "image_prompt": "Wide establishing shot of Hariyali Van on a sunny morning: a giant banyan tree, a sparkling river with a sandy bank, colourful mud houses with rangoli, birds in the sky.",
+      "characters": []
+    },
+    {
+      "narration": "रेत पर बैठा है हमारा नन्हा चिंटू चूहा। वो बड़े ध्यान से एक रेत का महल बना रहा है। \"ये रही पहली मीनार... ये रही दूसरी... और ये रहा दरवाज़ा!\" चिंटू ने खुशी से अपनी नन्ही-सी झंडी महल के ऊपर लगा दी। टन-टन-टन! महल तैयार था।",
+      "image_prompt": "Close-up of Chintu the mouse proudly placing a tiny leaf flag on top of a small sandcastle with towers on the river bank, big happy smile.",
+      "characters": ["chintu"]
+    },
+    {
+      "narration": "तभी उधर से आया गोलू हाथी, धम-धम-धम! गोलू फुटबॉल के पीछे भाग रहा था। \"रुको, मेरी बॉल!\" गोलू ने बॉल की तरफ देखा, पर नीचे नहीं देखा। और फिर... धप्प! गोलू का बड़ा-सा पैर सीधा चिंटू के महल पर पड़ गया।",
+      "image_prompt": "Golu the baby elephant running happily after a football on the sand, not looking down, his big foot about to land on the little sandcastle; Chintu in the background with arms raised in alarm.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "महल बिल्कुल चपटा हो गया। चिंटू की आँखों में आँसू आ गए। \"मेरा महल! मैंने कितनी मेहनत से बनाया था!\" गोलू रुक गया। उसने पीछे मुड़कर देखा। उसका दिल धक्-धक् करने लगा।",
+      "image_prompt": "Chintu sitting sadly next to a flattened sandcastle with small tears, Golu standing nearby looking back with a worried, guilty face, football rolling away.",
+      "characters": ["chintu", "golu"]
+    },
+    {
+      "narration": "गोलू के मन में एक आवाज़ आई, \"चुपचाप भाग जाओ, किसी ने नहीं देखा।\" पर फिर दूसरी आवाज़ आई, \"नहीं गोलू! गलती तुमसे हुई है। चिंटू तुम्हारा दोस्त है।\" गोलू ने गहरी साँस ली और धीरे-धीरे चिंटू के पास गया।",
+      "image_prompt": "Golu standing alone thinking, one hand on his chin, a thoughtful expression, gentle soft-focus background of the river; framed as a quiet moment.",
+      "characters": ["golu"]
+    },
+    {
+      "narration": "गोलू ने अपना कान थोड़ा झुकाया और बोला, \"चिंटू, मुझे माफ़ कर दो। मैं बॉल के पीछे भाग रहा था और मैंने नीचे नहीं देखा। ये मेरी गलती है।\" चिंटू ने अपने आँसू पोंछे। \"तुमने जान-बूझकर नहीं किया ना?\" \"बिल्कुल नहीं,\" गोलू बोला।",
+      "image_prompt": "Golu kneeling down low to Chintu's height, ears lowered, saying sorry with a gentle face; Chintu wiping a tear and looking up at him.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "\"और अब,\" गोलू मुस्कुराया, \"मैं तुम्हारी मदद करके एक नया महल बनाऊँगा। ऐसा महल, जिसमें हम सब दोस्त खेल सकें!\" चिंटू की आँखें चमक उठीं। \"सच में? चलो फिर!\"",
+      "image_prompt": "Golu smiling broadly with his trunk raised in excitement, Chintu jumping with joy beside him, bright sunny river bank.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "गोलू ने अपनी सूँड़ से नदी का पानी खींचा और रेत पर छप-छप करके डाला। गीली रेत से बड़ी-बड़ी दीवारें बनने लगीं। चिंटू अपने नन्हे हाथों से खिड़कियाँ और सीढ़ियाँ बना रहा था। दोनों मिलकर गाना गा रहे थे।",
+      "image_prompt": "Golu spraying water from his trunk onto the sand while Chintu carefully shapes small windows and stairs; splashes and sparkles, both laughing.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "आवाज़ सुनकर बाकी दोस्त भी आ गए। मीठू तोता उड़ता हुआ बोला, \"वाह! मैं ऊपर से फूल लगाऊँगा!\" रानी गिलहरी ने कहा, \"मैं सीपियों से रास्ता सजाती हूँ।\" और भोलू बंदर ने एक लंबी लकड़ी से झंडा बना दिया।",
+      "image_prompt": "Mithu the parrot flying with a flower in his beak, Rani the squirrel arranging seashells along a path, Bholu the monkey holding a stick flag, all around a growing sandcastle.",
+      "characters": ["mithu", "rani", "bholu"]
+    },
+    {
+      "narration": "शाम होते-होते वहाँ एक बहुत बड़ा, बहुत सुंदर महल खड़ा था। उसमें बड़ी-बड़ी मीनारें थीं, फूलों की खिड़कियाँ थीं और सबसे ऊपर चिंटू की नन्ही झंडी लहरा रही थी। इतना बड़ा कि गोलू भी उसके दरवाज़े से झाँक सकता था!",
+      "image_prompt": "A huge beautiful sandcastle decorated with flowers and shells at golden sunset, Chintu's tiny leaf flag on the highest tower, Golu peeking through the big arched door, friends cheering.",
+      "characters": ["golu", "chintu", "mithu", "rani", "bholu"]
+    },
+    {
+      "narration": "तभी अपनी छड़ी टेकती हुई दादी कछुआ आईं। \"अरे वाह बच्चों! ये महल तो कमाल का है!\" चिंटू बोला, \"दादी, गोलू ने गलती से मेरा महल तोड़ दिया था, पर उसने माफ़ी माँगी और ये नया महल बनाने में मदद की।\"",
+      "image_prompt": "Dadi the tortoise arriving with her walking stick, smiling through her round glasses at the giant sandcastle; Chintu excitedly explaining, Golu standing shyly but happily.",
+      "characters": ["dadi", "chintu", "golu"]
+    },
+    {
+      "narration": "दादी ने प्यार से गोलू के सिर पर हाथ रखा। \"शाबाश गोलू! बच्चों, गलती तो सबसे हो जाती है। पर अच्छा दोस्त वो है जो अपनी गलती माने, माफ़ी माँगे, और उसे सुधारे।\" सबने ज़ोर से ताली बजाई। तो बच्चों, याद रखना: गलती हो जाए तो माफ़ी माँगो और सुधारो। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset scene: Dadi the tortoise gently patting Golu's head, all friends sitting together in front of the sandcastle clapping and waving goodbye toward the viewer.",
+      "characters": ["dadi", "golu", "chintu", "mithu", "rani", "bholu"]
+    }
+  ],
+  "yt_title": "गोलू का बड़ा दिल 🐘 | माफ़ी माँगने की सीख | हिंदी कहानी",
+  "yt_description": "हरियाली वन में चिंटू चूहा रेत का सुंदर महल बनाता है, पर फुटबॉल के पीछे भागता गोलू हाथी गलती से उसे तोड़ देता है। क्या गोलू भाग जाएगा, या अपनी गलती मानेगा?\n\nइस कहानी की सीख: गलती हो जाए तो माफ़ी माँगो और उसे सुधारो। सच्चे दोस्त मिलकर हर टूटी चीज़ फिर से बना सकते हैं।\n\nहरियाली वन की कहानियाँ में हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन",
+  "yt_tags": ["hindi kahani", "हिंदी कहानी", "bachon ki kahani", "बच्चों की कहानी", "moral stories for kids", "hindi cartoon", "kids story hindi", "panchtantra style stories", "bedtime stories hindi", "elephant story", "हाथी की कहानी", "sorry story for kids", "friendship story", "hariyali van", "cartoon kahani", "naitik kahaniyan"],
+  "thumbnail_prompt": "Golu the baby elephant and Chintu the mouse hugging happily in front of a giant decorated sandcastle, big joyful expressions, bright blue sky."
+}

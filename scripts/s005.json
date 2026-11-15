@@ -1,0 +1,116 @@
+{
+  "title": "चिंटू और चाँद",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज की कहानी रात की है। हरियाली वन में तारे टिमटिमा रहे हैं, झींगुर गा रहे हैं, चीं-चीं-चीं, और आसमान में चमक रहा है एक बड़ा, गोल, चाँदी जैसा चाँद। बरगद के नीचे दादी कछुआ की कहानी अभी-अभी खत्म हुई है।",
+      "image_prompt": "Wide establishing night shot of Hariyali Van under a big bright full moon, twinkling stars, the giant banyan tree with a small glowing lantern beneath it, fireflies, mud houses with soft lamp-lit windows; calm and gentle, not dark or scary.",
+      "characters": []
+    },
+    {
+      "narration": "चिंटू चूहा अपनी लाल थैली उठाकर घर की तरफ़ चल पड़ा। टिप-टिप-टिप, उसके नन्हे पैर पगडंडी पर चल रहे थे। तभी उसने ऊपर देखा। चाँद उसके साथ-साथ चल रहा था! चिंटू रुका, चाँद भी रुका। चिंटू चला, चाँद भी चला। \"अरे! ये क्या?\"",
+      "image_prompt": "Medium shot of Chintu the mouse walking along a moonlit dirt path with his red satchel, stopping mid-step and looking up over his shoulder at the full moon with wide surprised eyes, glasses slipping onto his nose.",
+      "characters": [
+        "chintu"
+      ]
+    },
+    {
+      "narration": "चिंटू ने तेज़ी से दौड़ लगाई, धड़-धड़-धड़! फिर एक झाड़ी के पीछे कूदकर छिप गया। धीरे-से झाँका, चाँद अब भी वहीं था, ठीक उसके ऊपर! \"चाँद जी, आप मेरे पीछे क्यों आ रहे हो? आपको भी मेरे घर की खीर खानी है क्या?\"",
+      "image_prompt": "Playful shot of Chintu the mouse peeking out from behind a small round bush, only his big pink ears and curious eyes visible, the friendly full moon shining right above the bush in a starry sky.",
+      "characters": [
+        "chintu"
+      ]
+    },
+    {
+      "narration": "चिंटू इतना हैरान था कि वो उल्टे पैर दादी कछुआ के पास दौड़ा। \"दादी! दादी! चाँद मेरा पीछा कर रहा है! मैं दौड़ता हूँ तो वो भी दौड़ता है, मैं रुकता हूँ तो वो भी रुकता है! क्यों? कैसे? क्या चाँद के पैर हैं?\"",
+      "image_prompt": "Chintu the mouse running back excitedly toward Dadi the tortoise, who sits under the banyan tree with her lantern; Chintu waving his tiny arms and pointing up at the moon, Dadi chuckling with her hand on her walking stick.",
+      "characters": [
+        "chintu",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "दादी हँस पड़ीं, खी-खी-खी। \"बहुत बढ़िया सवाल, चिंटू! चलो, मैं तुम्हें एक खेल दिखाती हूँ।\" दादी ने कहा, \"वो पास वाली झाड़ी देखो, और वो दूर पहाड़ी पर खड़ा पेड़। अब मेरे साथ थोड़ा चलो, और दोनों को देखते रहो।\"",
+      "image_prompt": "Dadi the tortoise pointing with her walking stick: in the foreground a small bush close by, far in the background a lone tree on a distant hill under the moon; Chintu stands beside her following the stick with great concentration.",
+      "characters": [
+        "dadi",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "चिंटू और दादी साथ-साथ चले। चिंटू ने देखा, पास वाली झाड़ी तो फटाफट पीछे छूट गई। पर दूर वाला पेड़? वो तो लगभग वहीं का वहीं दिख रहा था! \"दादी, दूर वाला पेड़ भी मेरे साथ चल रहा है!\" दादी मुस्कुराईं, \"नहीं बेटा, वो बहुत दूर है, इसलिए हिलता हुआ नहीं लगता।\"",
+      "image_prompt": "Side-view tracking shot of Dadi the tortoise and Chintu the mouse walking slowly along the moonlit path, the nearby bush now behind them, the distant hill tree still far ahead in the same spot; Chintu's face lighting up with understanding.",
+      "characters": [
+        "dadi",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "\"और चाँद,\" दादी बोलीं, \"उस पेड़ से भी बहुत-बहुत-बहुत दूर है। इतना दूर कि अगर तुम दौड़ते रहो, दिन-रात दौड़ते रहो, तो भी कई साल लग जाएँ! इसलिए जब तुम चलते हो, तो लगता है चाँद तुम्हारे साथ चल रहा है। पर वो तो आसमान में अपनी जगह पर है।\"",
+      "image_prompt": "Gentle low-angle shot: Dadi the tortoise and Chintu the mouse sitting side by side on a smooth rock, both gazing up at the huge glowing moon, Dadi's arm stretched wide to show how far away it is, stars twinkling.",
+      "characters": [
+        "dadi",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "चिंटू की आँखें चमक उठीं। \"ओहो! तो चाँद मेरा पीछा नहीं कर रहा। वो तो बस बहुत दूर है!\" फिर उसने अपना चश्मा ठीक किया। \"दादी, एक सवाल और... चाँद कभी पूरा गोल होता है, कभी आधा। ऐसा क्यों?\" दादी बोलीं, \"चलो, इसका जवाब हम रोज़ रात देखकर ढूँढेंगे।\"",
+      "image_prompt": "Close-up of Chintu the mouse adjusting his round glasses with a thoughtful finger raised, a little question-filled expression, Dadi the tortoise smiling warmly beside him, moonlight on their faces.",
+      "characters": [
+        "chintu",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "तो हर रात चिंटू बरगद के नीचे आता और एक बड़ी पत्ती पर चाँद की शक्ल बनाता। पहले पूरा गोल चाँद, जैसे रोटी। फिर थोड़ा कटा हुआ। फिर आधा, जैसे किसी ने आधा लड्डू खा लिया हो! चिंटू हँसता, \"दादी, चाँद को भूख लगी है क्या?\"",
+      "image_prompt": "Night scene under the banyan tree: Chintu the mouse drawing moon shapes with a twig and white chalk on a row of big flat leaves (round, slightly cut, half), Dadi the tortoise watching fondly, a half moon in the sky above.",
+      "characters": [
+        "chintu",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "फिर चाँद पतला होता गया, बिल्कुल एक मुस्कान जैसा। और एक रात... चाँद दिखा ही नहीं! चिंटू घबराया, \"दादी, चाँद कहाँ गया?\" दादी ने कहा, \"ये अमावस है, बेटा। चाँद छुट्टी पर नहीं गया, बस अभी उसका चमकता हिस्सा हमें नहीं दिख रहा। थोड़ा इंतज़ार करो।\"",
+      "image_prompt": "Calm starry night with no moon visible, many bright stars and fireflies glowing softly, Chintu the mouse searching the sky with a puzzled face, Dadi the tortoise reassuring him with a lantern beside them; cosy, peaceful mood.",
+      "characters": [
+        "chintu",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "और सच में! अगली रातों में एक पतली-सी चाँदी की लकीर फिर से आसमान में दिखी। धीरे-धीरे वो बढ़ती गई, आधी हुई, और फिर एक दिन... फिर से पूरा गोल चाँद! चिंटू खुशी से नाचने लगा। \"हैलो चाँद जी! वेलकम बैक!\"",
+      "image_prompt": "Joyful wide shot of Chintu the mouse dancing on top of a small hill with arms raised to a big round full moon rising again, a long row of leaves on the ground showing all the moon shapes he drew through the month, starry sky.",
+      "characters": [
+        "chintu"
+      ]
+    },
+    {
+      "narration": "दादी कछुआ ने प्यार से चिंटू को देखा। \"देखा चिंटू? तुमने एक सवाल पूछा, और पूरे महीने में चाँद के इतने सारे राज़ सीख लिए। बच्चों, कभी सवाल पूछने से मत शरमाना। याद रखना: सवाल पूछने से हम नई चीज़ें सीखते हैं।\" चिंटू ने चाँद की तरफ़ हाथ हिलाया। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm final close shot under the full moon: Dadi the tortoise with her arm around Chintu the mouse, both sitting on a rock smiling and waving goodbye toward the viewer, Chintu also waving to the moon, soft silver light and fireflies.",
+      "characters": [
+        "dadi",
+        "chintu"
+      ]
+    }
+  ],
+  "yt_title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
+  "yt_description": "रात को घर जाते हुए चिंटू चूहे को लगता है कि चाँद उसका पीछा कर रहा है! वो दौड़ता है, छिपता है, पर चाँद फिर भी ऊपर! आखिर ऐसा क्यों होता है? और चाँद कभी गोल, कभी आधा क्यों दिखता है?\n\nइस कहानी की सीख: सवाल पूछने से हम नई चीज़ें सीखते हैं। हर \"क्यों?\" एक नई खोज की शुरुआत है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #चाँदकीकहानी #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "moon story for kids",
+    "चाँद की कहानी",
+    "phases of the moon for kids",
+    "mouse story",
+    "चूहे की कहानी",
+    "curiosity story",
+    "bedtime stories hindi",
+    "night story for kids",
+    "hariyali van",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Chintu the mouse peeking out from behind a bush with big curious eyes at a huge friendly glowing full moon, Dadi the tortoise smiling beside him with a lantern, starry night sky with fireflies."
+}

@@ -1,0 +1,120 @@
+{
+  "title": "मीठू का गाना",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में बड़ी चहल-पहल है। पेड़ों पर पीले-पीले फूल खिल गए हैं, हवा में मीठी-मीठी खुशबू है। क्यों? क्योंकि अगले हफ़्ते है बसंत मेला! बरगद के पेड़ के नीचे झूले लगेंगे, पतंगें उड़ेंगी और रंग-बिरंगी झालरें सजेंगी।",
+      "image_prompt": "Wide establishing shot of Hariyali Van in spring morning light: yellow mustard flowers and blossoms everywhere, the big banyan tree being decorated with colourful paper garlands and kites, mud houses with fresh rangoli.",
+      "characters": []
+    },
+    {
+      "narration": "रानी गिलहरी के हाथ में एक लंबी-सी पत्ती की लिस्ट है। \"झूले, हो गए। झालर, हो गई। मिठाई, हो गई। और गाना... मीठू! मेले में गाना तुम गाओगे!\" मीठू तोता खुशी से उछल पड़ा। \"मैं? वाह-वाह! मैं तो दिन-भर गाता हूँ, टीं-टीं-टुर्र!\"",
+      "image_prompt": "Medium shot under the banyan tree: Rani the squirrel holding a long leaf like a checklist and pointing a tiny twig at Mithu the parrot, who is flapping his wings with excitement on a low branch, bright late-morning sun.",
+      "characters": [
+        "rani",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "पर उस शाम रानी ने कहा, \"चलो मीठू, एक बार मंच पर गाकर दिखाओ।\" मीठू लकड़ी के छोटे-से मंच पर चढ़ा। सामने खाली कुर्सियाँ थीं, पर मीठू को लगा सब उसे घूर रही हैं। उसके पंख काँपने लगे। गले से निकला सिर्फ़... \"चीं!\"",
+      "image_prompt": "Low-angle shot of Mithu the parrot standing on a small wooden stage at evening, rows of empty little stools in front, his wings trembling and eyes wide and nervous, a tiny squeak shown only by his open beak; Rani watching from the side looking surprised.",
+      "characters": [
+        "mithu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "रानी ने माथा पकड़ लिया। \"चीं? बस चीं? मेले में सारा जंगल आएगा, मीठू!\" ये सुनकर मीठू और भी घबरा गया। वो फुर्र से उड़ा और एक ऊँची डाल पर पत्तों के पीछे छिप गया। \"मुझसे नहीं होगा। मैं नहीं गाऊँगा।\"",
+      "image_prompt": "Mithu the parrot hiding shyly behind a cluster of big green leaves high on a branch, only his red beak and worried eyes peeking out; far below, Rani the squirrel looks up holding her paw to her forehead, soft orange dusk sky.",
+      "characters": [
+        "mithu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "तभी नीचे से एक धीमी, प्यारी आवाज़ आई। \"मीठू बेटा, नीचे आओ।\" ये थीं दादी कछुआ। मीठू धीरे-से उतरा और दादी के कंधे पर बैठ गया। \"दादी, मुझे डर लगता है। सब देखेंगे तो मेरी आवाज़ गायब हो जाती है।\"",
+      "image_prompt": "Close, cosy shot of Dadi the tortoise sitting at the foot of the tree in twilight, Mithu the parrot perched sadly on the edge of her shell, Dadi turning her head to him with a kind smile behind her round spectacles.",
+      "characters": [
+        "dadi",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "दादी हँसीं। \"डर एक छोटा-सा बादल है, बेटा। अभ्यास की धूप से वो उड़ जाता है। कल से रोज़ सुबह नदी के किनारे जाना और नदी को अपना गाना सुनाना। नदी बहुत अच्छी श्रोता है, वो कभी हँसती नहीं, बस कल-कल करके ताली बजाती है।\"",
+      "image_prompt": "Dadi the tortoise raising one finger gently as she explains, Mithu the parrot listening with his head tilted and eyes curious, a glowing lantern beside them under the banyan tree at night.",
+      "characters": [
+        "dadi",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "अगली सुबह, सूरज निकलते ही मीठू नदी के किनारे पहुँचा। एक पत्थर पर बैठा और धीरे-से गाया, \"ला-ला... ली...\" आवाज़ अब भी काँप रही थी। पर नदी बहती रही, कल-कल, कल-कल। किसी ने नहीं हँसा। मीठू ने फिर गाया, इस बार थोड़ा ज़ोर से।",
+      "image_prompt": "Wide sunrise shot of the little river with stepping stones, soft pink and gold sky, Mithu the parrot small in the frame sitting on a round stone, beak open in a timid song, gentle ripples on the water.",
+      "characters": [
+        "mithu"
+      ]
+    },
+    {
+      "narration": "दूसरे दिन मीठू ने पूरा गाना गाया। तीसरे दिन उसने गाने के साथ पंख भी हिलाए। चौथे दिन नदी में मछलियाँ उछलने लगीं, छपाक-छपाक! मीठू हँस पड़ा, \"अरे वाह, मेरी पहली ऑडियंस आ गई!\" अब उसे सुबह का इंतज़ार रहने लगा।",
+      "image_prompt": "Cheerful morning scene: Mithu the parrot singing confidently on a stone with wings spread wide, little silver fish leaping playfully out of the sparkling river around him, splashes of water catching the light.",
+      "characters": [
+        "mithu"
+      ]
+    },
+    {
+      "narration": "एक सुबह रानी चुपके से झाड़ी के पीछे छिपकर सुनने आई। मीठू इतना सुंदर गा रहा था कि रानी की पूँछ अपने-आप ताल पर हिलने लगी, झुम-झुम! \"मीठू, तुम तो कमाल हो!\" रानी बोली। मीठू शरमा गया, पर इस बार वो छिपा नहीं, मुस्कुराया।",
+      "image_prompt": "Over-the-shoulder shot from behind a flowering bush: Rani the squirrel peeking out, her fluffy tail swaying to the music, while Mithu sings on the riverside stone in the background; morning light, playful mood.",
+      "characters": [
+        "rani",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "फिर आया बसंत मेले का दिन! बरगद के नीचे सारा जंगल जमा था। मीठू मंच पर चढ़ा। उसका दिल थोड़ा धक्-धक् किया। पर उसने आँखें बंद कीं और सोचा, \"मैं नदी को गाना सुना रहा हूँ।\" और फिर उसने गाया, \"बसंत आया, फूल खिले, आओ सब मिलकर झूमें!\"",
+      "image_prompt": "Festive afternoon at the fair under the banyan tree, swings and kites and garlands, a crowd of generic forest animals seated in front, Mithu the parrot on the decorated stage singing with eyes closed and a calm smile; Rani and Dadi in the front row.",
+      "characters": [
+        "mithu",
+        "rani",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "गाना ऐसा मज़ेदार था कि कोई बैठा ही नहीं रह सका! खरगोश कूदने लगे, मोर नाचने लगे, रानी गोल-गोल घूमने लगी। और दादी कछुआ? वो भी अपनी छड़ी हिलाकर ठुमक-ठुमक नाचने लगीं! पूरा हरियाली वन एक साथ झूम उठा।",
+      "image_prompt": "Wide joyful dance scene at golden hour: generic rabbits hopping, peacocks dancing with fanned tails, Rani the squirrel spinning in circles, Dadi the tortoise happily waving her walking stick, Mithu singing on stage, paper kites in the sky.",
+      "characters": [
+        "rani",
+        "dadi",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "मेले के बाद दादी ने मीठू को गले लगाया। \"देखा बेटा? डर कहाँ गया?\" मीठू बोला, \"दादी, रोज़ के अभ्यास ने उसे भगा दिया!\" दादी मुस्कुराईं। \"बिल्कुल। बच्चों, कोई भी काम पहली बार डरावना लगता है। पर रोज़ थोड़ा-थोड़ा करो, तो डर भाग जाता है। तो याद रखना: अभ्यास से डर भाग जाता है।\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset close-up: Dadi the tortoise hugging Mithu the parrot, Rani the squirrel beside them; all three turn toward the viewer smiling and waving goodbye, festival garlands glowing behind them.",
+      "characters": [
+        "dadi",
+        "mithu",
+        "rani"
+      ]
+    }
+  ],
+  "yt_title": "मीठू का गाना 🦜 | डर को कैसे भगाएँ | हिंदी कहानी",
+  "yt_description": "बसंत मेले में गाना गाना है, पर मंच पर चढ़ते ही मीठू तोते की आवाज़ बस \"चीं!\" बनकर रह जाती है। क्या दादी कछुआ की नदी वाली तरकीब मीठू का डर भगा पाएगी?\n\nइस कहानी की सीख: अभ्यास से डर भाग जाता है। रोज़ थोड़ा-थोड़ा करो, तो मुश्किल काम भी आसान हो जाता है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #बसंतमेला #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "kids story hindi",
+    "parrot story",
+    "तोते की कहानी",
+    "stage fear story for kids",
+    "practice makes perfect",
+    "बसंत मेला",
+    "bedtime stories hindi",
+    "hariyali van",
+    "naitik kahaniyan",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Mithu the parrot singing proudly on a flower-decorated stage with wings spread wide, Dadi the tortoise and Rani the squirrel dancing happily in front, colourful kites and yellow spring flowers, bright sky."
+}

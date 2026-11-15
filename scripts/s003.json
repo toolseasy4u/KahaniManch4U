@@ -1,0 +1,118 @@
+{
+  "title": "भोलू और आम का पेड़",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! गर्मियाँ शुरू हो गई हैं, और हरियाली वन के आम के बाग़ में पेड़ों पर छोटे-छोटे हरे आम लटक रहे हैं। हवा चलती है तो डालियाँ झूलती हैं, सर्र-सर्र! और आम ऐसे हिलते हैं जैसे कह रहे हों, \"अभी नहीं, अभी नहीं!\"",
+      "image_prompt": "Wide establishing shot of the mango orchard in Hariyali Van on a bright summer morning, rows of leafy mango trees heavy with small green raw mangoes, branches swaying in the breeze, colourful mud houses in the distance.",
+      "characters": []
+    },
+    {
+      "narration": "सबसे ऊँची डाल पर बैठा था भोलू बंदर। उसकी आँखें गोल-गोल घूम रही थीं। \"इतने सारे आम! अगर मैंने सब तोड़ लिए, तो सारे आम सिर्फ़ मेरे! ही-ही-ही!\" और भोलू ने अपनी लंबी पूँछ डाल में लपेटी और तोड़ना शुरू कर दिया, टप-टप-टप!",
+      "image_prompt": "Dynamic upward-angle shot of Bholu the monkey hanging upside down from a mango branch by his curly tail, grinning mischievously, quickly plucking green mangoes into a woven basket, leaves fluttering.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "नीचे से रानी गिलहरी चिल्लाई, \"भोलू! रुको! ये आम अभी कच्चे हैं!\" भोलू ने मुँह बनाया। \"रानी, तुम तो हर बात में टोकती हो। आम तो आम है!\" तब तक गोलू हाथी भी आ गया। \"भोलू भाई, थोड़े आम पेड़ पर भी छोड़ दो ना।\"",
+      "image_prompt": "Ground-level view: Rani the squirrel standing on a tree root with paws on her hips calling up sternly, Golu the baby elephant beside her looking up kindly with his trunk raised, Bholu peeking down from the branches with a cheeky face.",
+      "characters": [
+        "rani",
+        "golu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "पर भोलू ने किसी की नहीं सुनी। शाम तक उसने पूरा पेड़ खाली कर दिया। तीन बड़ी टोकरियाँ भर गईं! वो टोकरियाँ खींचकर अपने घर ले गया और बोला, \"अब मैं अकेला बैठकर आराम से आम की दावत करूँगा।\"",
+      "image_prompt": "Bholu the monkey proudly dragging three overflowing baskets of green mangoes along a dirt path at late afternoon, sweating but smiling smugly, an empty bare mango tree behind him.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "भोलू ने सबसे बड़ा आम उठाया और एक बड़ा-सा कौर काटा, कच्चक! और फिर... उसकी आँखें सिकुड़ गईं, नाक ऊपर चढ़ गई, मुँह टेढ़ा हो गया। \"उफ़्फ़! खट्टा! बहुत खट्टा! ये आम है या नींबू?\" भोलू ज़ोर-ज़ोर से जीभ बाहर निकालकर हिलाने लगा।",
+      "image_prompt": "Funny close-up of Bholu the monkey's face after biting a green mango: eyes squeezed shut, nose scrunched, tongue sticking out, cheeks puckered, a half-bitten mango in his hand, inside his cosy mud house.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "उसने दूसरा आम चखा, खट्टा। तीसरा, और भी खट्टा! भोलू ने पूरी टोकरी देखी और उदास होकर बैठ गया। \"इतने सारे आम, और एक भी मीठा नहीं। और अब पेड़ पर भी कुछ नहीं बचा।\" बाहर से कोयल की आवाज़ आई, कुहू-कुहू, जैसे पूछ रही हो, \"अब क्या करोगे?\"",
+      "image_prompt": "Bholu the monkey sitting slumped on the floor next to three baskets of green mangoes, chin resting on his hands, looking sad; evening light through a small window, a cuckoo bird visible on a branch outside.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "अगले दिन भोलू सिर झुकाकर रानी और गोलू के पास गया। \"तुम सही थे। मैंने जल्दबाज़ी की। सारे आम खट्टे निकले।\" गोलू ने प्यार से अपनी सूँड़ उसके कंधे पर रखी। \"कोई बात नहीं भोलू। पेड़ अगले साल फिर आम देगा।\" रानी बोली, \"बस इस बार इंतज़ार करना।\"",
+      "image_prompt": "Morning under the banyan tree: Bholu the monkey with ears drooping, admitting his mistake; Golu the baby elephant gently resting his trunk on Bholu's shoulder, Rani the squirrel giving a small encouraging smile.",
+      "characters": [
+        "bholu",
+        "golu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "फिर साल घूमा। बारिश आई, सर्दी आई, और फिर से गर्मी आ गई। पेड़ पर फिर हरे आम लगे। भोलू का हाथ बार-बार आम की तरफ़ जाता, पर वो खुद को रोकता। \"नहीं भोलू, नहीं! अभी नहीं।\" वो अपने दोनों हाथ पीछे बाँधकर पेड़ के नीचे बैठ जाता।",
+      "image_prompt": "Comic medium shot of Bholu the monkey sitting under a mango tree full of green mangoes, both hands tied behind his own back with his curly tail, staring up longingly with puffed cheeks, determined to wait; warm afternoon.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "रानी ने एक मज़ेदार तरकीब निकाली। \"भोलू, हर दिन पेड़ के तने पर एक कंकड़ रख देना। जब तीस कंकड़ हो जाएँ, तब देखेंगे।\" गोलू ने कहा, \"और जब मन करे, तो मेरे साथ नदी में छप-छप खेलना!\" भोलू ने रोज़ एक कंकड़ रखा, एक, दो, तीन...",
+      "image_prompt": "Bright day: Rani the squirrel showing Bholu how to place a small pebble in a growing neat row at the foot of the mango tree, Golu the baby elephant splashing water playfully with his trunk nearby, everyone laughing.",
+      "characters": [
+        "rani",
+        "bholu",
+        "golu"
+      ]
+    },
+    {
+      "narration": "तीसवें दिन, सुबह-सुबह, एक मीठी-सी खुशबू पूरे बाग़ में फैल गई। भोलू ने ऊपर देखा। हरे आम अब सुनहरे-पीले हो गए थे! एक आम अपने-आप टप से नीचे गिरा। भोलू ने चखा। \"म्म्म! वाह! ये तो शहद जैसा मीठा है!\"",
+      "image_prompt": "Golden morning light in the orchard, the mango tree now full of ripe yellow-orange mangoes, Bholu the monkey sitting beside a row of thirty pebbles, eyes closed in delight, juicy ripe mango in his hands.",
+      "characters": [
+        "bholu"
+      ]
+    },
+    {
+      "narration": "इस बार भोलू ने आम अपने घर में नहीं छिपाए। वो डाल पर चढ़ा और ज़ोर से बोला, \"गोलू! रानी! सब दोस्तों! आओ, आम की दावत है!\" उसने एक-एक करके सबको मीठे आम दिए। गोलू ने तो पूरा आम एक बार में मुँह में डाल लिया, गप्प!",
+      "image_prompt": "Festive wide shot under the ripe mango tree: Bholu the monkey on a low branch happily handing down yellow mangoes, Golu the baby elephant popping a whole mango into his mouth, Rani the squirrel holding a mango slice with juice on her cheeks.",
+      "characters": [
+        "bholu",
+        "golu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "तभी छड़ी टेकती हुई दादी कछुआ आईं। भोलू ने सबसे मीठा आम उन्हें दिया। दादी मुस्कुराईं, \"वाह भोलू! पिछली बार जल्दी की, तो खट्टे आम मिले। इस बार इंतज़ार किया, तो मीठे मिले, और सबके साथ बाँटे भी। बच्चों, याद रखना: धैर्य रखने से मीठा फल मिलता है।\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset under the mango tree: a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, a white shawl with a red border and a walking stick receives a ripe mango from Bholu the monkey; Golu and Rani sit beside them, all waving goodbye toward the viewer.",
+      "characters": [
+        "bholu",
+        "golu",
+        "rani"
+      ]
+    }
+  ],
+  "yt_title": "भोलू और आम का पेड़ 🥭 | धैर्य का मीठा फल | हिंदी कहानी",
+  "yt_description": "भोलू बंदर ने पेड़ के सारे आम तोड़ लिए, ताकि सब आम सिर्फ़ उसके हों! पर पहला कौर खाते ही उसका मुँह टेढ़ा क्यों हो गया? और अगली गर्मी में भोलू ने क्या कमाल किया?\n\nइस कहानी की सीख: धैर्य रखने से मीठा फल मिलता है। और मीठा फल बाँटने से और भी मीठा हो जाता है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #आमकीकहानी #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "monkey story",
+    "बंदर की कहानी",
+    "mango story for kids",
+    "आम की कहानी",
+    "patience story",
+    "धैर्य की कहानी",
+    "sharing story for kids",
+    "bedtime stories hindi",
+    "hariyali van",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Bholu the monkey hugging a big basket of ripe golden mangoes under a mango tree, one cheek full and smiling hugely, Golu the elephant and Rani the squirrel reaching happily for mangoes, bright summer sky."
+}

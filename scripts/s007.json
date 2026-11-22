@@ -1,0 +1,126 @@
+{
+  "title": "दादी का चश्मा",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! हरियाली वन में आज सुबह से ही बड़ी हलचल है। दादी कछुआ के आँगन में सुंदर रंगोली बनी है, तुलसी के पास दिया जल रहा है, और अंदर से आवाज़ आ रही है, \"अरे! कहाँ गया? कहाँ गया मेरा चश्मा?\"",
+      "image_prompt": "Wide establishing shot of Dadi Kachhua's cosy mud house in the early morning: colourful rangoli at the door, a tulsi plant with a small lamp, soft pink sunrise sky, Hariyali Van trees around.",
+      "characters": []
+    },
+    {
+      "narration": "चिंटू चूहा और रानी गिलहरी दौड़ते हुए आए। \"क्या हुआ दादी?\" दादी ने आँखें मिचमिचाईं। \"बच्चों, मेरा गोल वाला चश्मा नहीं मिल रहा। उसके बिना तुम दोनों भी धुंधले-धुंधले दिख रहे हो। चिंटू, तुम ही हो ना? या कोई आलू है?\" दोनों खिलखिलाकर हँस पड़े।",
+      "image_prompt": "Medium shot in the courtyard: Dadi the tortoise squinting without her spectacles, leaning on her stick, while Chintu the mouse and Rani the squirrel run in and giggle; Chintu's round glasses are pushed up on his head; morning light.",
+      "characters": [
+        "dadi",
+        "chintu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "चिंटू ने फ़टाफ़ट बोलना शुरू किया, \"दादी, चश्मा उड़ गया क्या? या किसी चिड़िया ने ले लिया? या वो नदी में तैरने गया? या...\" रानी ने प्यार से उसके मुँह पर हाथ रखा। \"रुको चिंटू! घबराने से कुछ नहीं होगा। पहले हम एक योजना बनाएँगे।\"",
+      "image_prompt": "Close-up two-shot: Chintu the mouse talking very fast with waving arms and wide eyes, Rani the squirrel gently placing a paw over his mouth with a calm, confident look.",
+      "characters": [
+        "chintu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "रानी ने एक छड़ी उठाई और मिट्टी पर गोले बनाए। \"दादी, आज सुबह आप सबसे पहले कहाँ गईं? हम आपका पूरा दिन फिर से चलेंगे, क़दम-क़दम पर ढूँढेंगे।\" दादी ने सोचा, \"सबसे पहले तो मैं तुलसी को पानी देने गई थी।\"",
+      "image_prompt": "Top-down view of Rani the squirrel drawing simple circles and arrows in the soft earth with a twig, Chintu the mouse and Dadi the tortoise watching closely; no letters or writing, just shapes.",
+      "characters": [
+        "rani",
+        "chintu",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "तीनों तुलसी के पौधे के पास पहुँचे। चिंटू ने पत्तियों के नीचे देखा, रानी ने गमले के पीछे झाँका। \"यहाँ तो बस एक चींटी है, जो अपना दाना लेकर जा रही है,\" चिंटू बोला। \"दाना है, पर चश्मा नहीं!\" चश्मा यहाँ नहीं था।",
+      "image_prompt": "Close low shot near the tulsi pot: Chintu the mouse peering under the leaves and spotting a tiny ant carrying a grain, Rani the squirrel peeking around the back of the clay pot; bright morning sunlight.",
+      "characters": [
+        "chintu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "\"फिर मैं नदी किनारे गई थी, अपनी पुरानी सहेली मछली से बातें करने,\" दादी ने याद किया। तीनों धीरे-धीरे चले, टुक-टुक-टुक, दादी की छड़ी की आवाज़ आती रही। नदी किनारे चिंटू ने पत्थरों के बीच देखा, रानी ने घास में हाथ फेरा। छप-छप! बस पानी, चश्मा नहीं।",
+      "image_prompt": "Wide shot at the river with stepping stones: Dadi the tortoise walking slowly with her stick, Chintu the mouse searching between stones, Rani the squirrel brushing through tall grass, a friendly fish peeking out of the water; mid-morning.",
+      "characters": [
+        "dadi",
+        "chintu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "\"उसके बाद मैं बरगद के नीचे बैठकर कहानियों की किताब पढ़ रही थी।\" रानी पेड़ पर चढ़ गई, चिंटू किताब के पन्नों के बीच घुस गया। \"यहाँ एक सूखा फूल मिला, एक मोरपंख मिला, पर चश्मा नहीं!\" चिंटू थककर बोला, \"उफ़्फ़, ये चश्मा तो छुपन-छुपाई का चैंपियन है!\"",
+      "image_prompt": "Medium shot under the giant banyan tree: Chintu the mouse half-hidden inside a big open picture book holding up a peacock feather, Rani the squirrel searching on a branch above, Dadi the tortoise sitting on a root; dappled midday light, blank book pages with simple pictures only.",
+      "characters": [
+        "chintu",
+        "rani",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "चिंटू धप्प से बैठ गया। \"अब क्या करें? पूरा जंगल ढूँढ लिया!\" रानी ने भी नाक सिकोड़ी। तब दादी ने कहा, \"आओ बच्चों, एक मिनट आराम से बैठते हैं। आँखें बंद करो, लंबी साँस लो... और सोचो, आख़िरी बार मुझे चश्मा पहने किसने देखा था?\"",
+      "image_prompt": "Gentle medium shot: Chintu the mouse and Rani the squirrel sitting tiredly on the grass looking a little frustrated, Dadi the tortoise beside them with a calm, kind smile, raising one hand as if saying 'let's breathe'.",
+      "characters": [
+        "chintu",
+        "rani",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "तीनों ने आँखें बंद कीं। चारों तरफ़ बिल्कुल शांति थी, बस चिड़ियों की चीं-चीं और हवा की सर्र-सर्र। फिर रानी ने धीरे से आँखें खोलीं। \"दादी, जब आप किताब पढ़ रही थीं, तब आपने चश्मा उतारा था... और फिर उसे ऊपर करके...\" रानी रुकी, और मुस्कुराने लगी।",
+      "image_prompt": "Peaceful quiet frame: Chintu, Rani and Dadi sitting in a row with eyes closed, small birds on a branch and leaves drifting in the breeze; Rani opening one eye with a slowly dawning smile; soft afternoon light.",
+      "characters": [
+        "chintu",
+        "rani",
+        "dadi"
+      ]
+    },
+    {
+      "narration": "चिंटू ने ऊपर देखा। दादी के सिर के ऊपर, धूप में कुछ चमक रहा था। चिंटू उछल पड़ा, \"दादी! आपका चश्मा तो आपके सिर पर बैठा है! वो सुबह से आपके साथ ही घूम रहा था!\" दादी ने सिर पर हाथ लगाया। \"अरे राम! सच में!\"",
+      "image_prompt": "Close-up of Dadi the tortoise touching the top of her head in surprise, her round spectacles resting up there glinting in the sun; Chintu the mouse jumping and pointing up excitedly in the foreground.",
+      "characters": [
+        "dadi",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "तीनों इतना हँसे कि पेट पकड़ना पड़ा, ही-ही-ही, हा-हा-हा! दादी ने चश्मा आँखों पर लगाया। \"अब सब साफ़ दिख रहा है। ये तो सच में चिंटू है, आलू नहीं!\" तभी रानी बोली, \"और चिंटू, तुम्हारा चश्मा भी तो तुम्हारे सिर पर है!\" चिंटू ने सिर छुआ, \"हाय! मैं भी!\"",
+      "image_prompt": "Funny wide shot: Dadi the tortoise wearing her spectacles and laughing, Rani the squirrel giggling and pointing at Chintu, Chintu the mouse touching the glasses pushed up on his own head with a sheepish grin; golden late-afternoon light.",
+      "characters": [
+        "dadi",
+        "rani",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "दादी ने दोनों को गले लगाया। \"बच्चों, जब हम घबराते हैं, तो पास रखी चीज़ भी नहीं दिखती। पर जब हम रुककर आराम से सोचते हैं, तो जवाब अपने आप सामने आ जाता है।\" तो बच्चों, याद रखना: शांत मन से सोचो तो हल मिल जाता है। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset scene in Dadi's courtyard: Dadi the tortoise hugging Chintu the mouse and Rani the squirrel, all three smiling and waving goodbye toward the viewer, rangoli and the tulsi lamp glowing.",
+      "characters": [
+        "dadi",
+        "chintu",
+        "rani"
+      ]
+    }
+  ],
+  "yt_title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
+  "yt_description": "दादी कछुआ का गोल चश्मा सुबह से गायब है! चिंटू और रानी पूरा जंगल ढूँढते हैं — तुलसी के पास, नदी किनारे, बरगद के नीचे। आख़िर चश्मा छुपा कहाँ है?\n\nइस कहानी की सीख: शांत मन से सोचो तो हल मिल जाता है। घबराने की बजाय रुककर सोचने से मुश्किल आसान हो जाती है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "kids story hindi",
+    "bedtime stories hindi",
+    "hariyali van",
+    "funny story for kids",
+    "दादी की कहानी",
+    "tortoise story",
+    "कछुए की कहानी",
+    "mouse squirrel story",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Dadi the tortoise laughing with her round spectacles perched on top of her head, Chintu the mouse and Rani the squirrel pointing up at them in delight, bright sunny courtyard with rangoli."
+}

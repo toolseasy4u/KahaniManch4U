@@ -1,0 +1,124 @@
+{
+  "title": "बारिश की पहली बूँद",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! हरियाली वन में इस बार बहुत तेज़ गर्मी पड़ी है। सूरज दादा ऊपर से आग जैसी धूप बरसा रहे हैं। पेड़ों की पत्तियाँ मुरझा गई हैं, घास पीली पड़ गई है, और बरगद के नीचे सारे दोस्त पत्तों से पंखा झल रहे हैं। उफ़्फ़, कितनी गर्मी!",
+      "image_prompt": "Wide establishing shot of Hariyali Van on a blazing hot summer afternoon: dry yellow grass, drooping leaves, the giant banyan tree casting shade, heat shimmer in the air, a pale sky with a big bright sun.",
+      "characters": []
+    },
+    {
+      "narration": "गोलू हाथी अपनी सूँड़ से अपने ऊपर हवा कर रहा था। \"फू-फू-फू! मेरी टोपी के नीचे तो पसीने की नदी बह रही है!\" भोलू बंदर डाल पर उल्टा लटका था। \"मैं उल्टा इसलिए लटका हूँ, ताकि गर्मी नीचे गिर जाए!\" सब हँस पड़े, पर गर्मी नहीं गिरी।",
+      "image_prompt": "Medium shot under the banyan tree: Golu the baby elephant fanning himself with his trunk, looking sweaty and tired, while Bholu the monkey hangs upside down from a branch by his tail, grinning cheekily; hot afternoon light.",
+      "characters": [
+        "golu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "मीठू तोता पेड़ की सबसे ऊँची डाल पर बैठा था। अचानक उसने अपने पंख फड़फड़ाए। \"दोस्तों! देखो, देखो! आसमान में काले-काले बादल आ रहे हैं! और ठंडी हवा भी चली!\" सर्र-सर्र-सर्र! पत्तियाँ नाचने लगीं। गोलू ने ऊपर देखा। \"क्या सच में बारिश आएगी?\"",
+      "image_prompt": "Low-angle shot looking up at Mithu the parrot on the highest branch of the banyan tree, wings spread excitedly, pointing at big dark-grey rain clouds rolling in; leaves fluttering in a cool breeze, late afternoon.",
+      "characters": [
+        "mithu"
+      ]
+    },
+    {
+      "narration": "तभी गड़-गड़-गड़! बादल गरजे। और फिर... टप! एक मोटी-सी बूँद सीधी गोलू की नाक पर गिरी। \"अरे! पहली बूँद मेरी है!\" गोलू खुशी से चिल्लाया। फिर टप-टप-टप, और देखते ही देखते झम-झम-झम बारिश शुरू हो गई।",
+      "image_prompt": "Close-up of Golu the baby elephant's happy surprised face, eyes crossed looking at one big shiny raindrop landing on the tip of his trunk; soft grey cloudy sky behind him.",
+      "characters": [
+        "golu"
+      ]
+    },
+    {
+      "narration": "तीनों दोस्त भीगते हुए नाचने लगे। मीठू ने गाना बनाया, \"बारिश आई, छम-छम-छम, नाचें गाएँ हम-हम-हम!\" भोलू कीचड़ में फिसलकर छपाक से गिरा, और फिर भी हँसता रहा। गोलू अपनी सूँड़ ऊपर करके बारिश का पानी पी रहा था। \"आहा, कितना मीठा!\"",
+      "image_prompt": "Joyful wide shot in gentle rain: Golu the baby elephant with his trunk raised catching raindrops, Mithu the parrot flapping and singing, Bholu the monkey sitting in a muddy puddle laughing; splashes and sparkles, green leaves glistening.",
+      "characters": [
+        "golu",
+        "mithu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "बारिश थोड़ी देर में रुक गई। मिट्टी से सौंधी-सौंधी खुशबू आ रही थी। सब दोस्त नदी की तरफ़ गए, ये देखने कि नदी कितनी भर गई। पर ये क्या? नदी तो अब भी बहुत पतली थी। पत्थर बाहर दिख रहे थे और मछलियाँ एक छोटे-से गड्ढे में घूम रही थीं।",
+      "image_prompt": "Over-the-shoulder shot from behind Golu, Mithu and Bholu standing on the river bank, looking at a very low, thin river with dry stones showing and a few small fish in a shallow pool; wet ground, clearing sky after rain.",
+      "characters": [
+        "golu",
+        "mithu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "भोलू ने सिर खुजाया। \"इतनी बारिश हुई, फिर भी नदी खाली क्यों है?\" मीठू बोला, \"अरे भोलू, एक बारिश से नदी नहीं भरती! और बहुत सारा पानी तो ढलान से बहकर दूर चला गया।\" गोलू उदास हो गया। \"फिर गर्मियों में हम पानी कहाँ से पिएँगे?\"",
+      "image_prompt": "Medium shot by the low river: Bholu the monkey scratching his head, puzzled; Mithu the parrot on a rock explaining with one wing; Golu the baby elephant looking worried with drooping ears; rainwater trickling away down a slope in the background.",
+      "characters": [
+        "bholu",
+        "mithu",
+        "golu"
+      ]
+    },
+    {
+      "narration": "गोलू ने सोचा, फिर उसकी आँखें चमक उठीं। \"याद है, मेरी नानी कहती थीं, बारिश का पानी बर्तनों में इकट्ठा करो!\" भोलू उछल पड़ा। \"मटके! तुम्हारे घर के पीछे बड़े-बड़े मिट्टी के मटके रखे हैं ना!\" मीठू ने पंख फैलाए, \"चलो, अगली बारिश से पहले तैयारी करें!\"",
+      "image_prompt": "Close-up of Golu the baby elephant with an excited bright-idea face, trunk raised; Bholu the monkey jumping up beside him and Mithu the parrot spreading his wings eagerly.",
+      "characters": [
+        "golu",
+        "bholu",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "गोलू ने अपनी पीठ पर तीन बड़े मटके उठाए, धम-धम-धम! भोलू ने घर की छत के किनारे बड़े-बड़े केले के पत्ते ऐसे लगाए कि पानी फिसलकर सीधे मटके में गिरे। मीठू ऊपर से बोला, \"थोड़ा बाएँ... थोड़ा दाएँ... बस! एकदम सही!\"",
+      "image_prompt": "Busy wide shot outside a colourful mud house: Golu the baby elephant carefully carrying big clay pots, Bholu the monkey on the roof edge fixing large banana leaves like a chute above the pots, Mithu the parrot hovering and guiding; cloudy morning.",
+      "characters": [
+        "golu",
+        "bholu",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "उसी रात फिर से बादल आए। झम-झम-झम! केले के पत्तों से पानी की धार बहकर मटकों में गिरने लगी, गुड़-गुड़-गुड़! तीनों दोस्त खिड़की से झाँक रहे थे। सुबह तक सारे मटके पानी से लबालब भर गए। भोलू ने ताली बजाई, \"हमने बारिश को पकड़ लिया!\"",
+      "image_prompt": "Cosy night scene seen from inside the mud house: Golu, Bholu and Mithu peeking happily out of a window, outside rain streams off banana leaves into the row of clay pots, soft blue night light and a warm lamp glow indoors.",
+      "characters": [
+        "golu",
+        "bholu",
+        "mithu"
+      ]
+    },
+    {
+      "narration": "कुछ हफ़्तों बाद फिर धूप तेज़ हो गई। पर इस बार कोई परेशान नहीं था। गोलू ने मटकों के पानी से पौधों को पानी दिया, मीठू ने चिड़ियों के लिए छोटी कटोरी भरी, और भोलू ने... भोलू ने बस एक गिलास पानी पिया, बिना एक भी बूँद गिराए!",
+      "image_prompt": "Bright sunny day montage-style single frame: Golu the baby elephant gently watering green plants from a clay pot, Mithu the parrot filling a small bowl for little birds, Bholu the monkey carefully sipping from a glass with great concentration; lush green garden.",
+      "characters": [
+        "golu",
+        "mithu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "तभी धीरे-धीरे दादी कछुआ आईं और भरे हुए मटके देखकर मुस्कुराईं। \"शाबाश बच्चों! तुमने बारिश की हर बूँद को संभाल लिया। नल हो या नदी, पानी कभी बर्बाद मत करना।\" तो बच्चों, याद रखना: पानी अनमोल है, उसे बचाओ। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm golden evening: Dadi Kachhua (a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border, walking stick) smiling beside the row of full clay pots, Golu the baby elephant, Mithu the parrot and Bholu the monkey sitting together happily and waving goodbye toward the viewer.",
+      "characters": [
+        "golu",
+        "mithu",
+        "bholu"
+      ]
+    }
+  ],
+  "yt_title": "बारिश की पहली बूँद 🌧️ | पानी बचाने की सीख | हिंदी कहानी",
+  "yt_description": "तेज़ गर्मी के बाद हरियाली वन में पहली बारिश आती है और गोलू, मीठू और भोलू खूब नाचते हैं। पर बारिश के बाद भी नदी खाली क्यों है? और गर्मियों में पानी कहाँ से आएगा?\n\nइस कहानी की सीख: पानी अनमोल है, उसे बचाओ। बारिश की हर बूँद को संभालना एक बहुत समझदारी का काम है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "kids story hindi",
+    "bedtime stories hindi",
+    "hariyali van",
+    "rain story for kids",
+    "बारिश की कहानी",
+    "save water story",
+    "पानी बचाओ",
+    "elephant monkey parrot story",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Golu the baby elephant, Bholu the monkey and Mithu the parrot dancing joyfully in the first rain beside big clay pots filling with water, bright splashes, happy faces, green forest."
+}

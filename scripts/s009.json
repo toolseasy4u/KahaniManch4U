@@ -1,0 +1,128 @@
+{
+  "title": "नदी पार का पुल",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! कल रात हरियाली वन में ज़ोरदार बारिश हुई। सुबह जब सब उठे, तो नदी कल-कल नहीं, बल्कि छल-छल-छल करके तेज़ बह रही थी। और नदी के उस पार है आम का बाग़, जहाँ आज सब दोस्तों की पिकनिक होनी थी!",
+      "image_prompt": "Wide establishing shot of Hariyali Van the morning after rain: a fuller, faster river flowing between green banks, the mango orchard visible on the far side, fresh wet leaves, clear washed-blue sky.",
+      "characters": []
+    },
+    {
+      "narration": "चिंटू चूहा अपनी लाल थैली लेकर नदी किनारे पहुँचा। \"चलो चलो, पत्थरों पर कूदकर उस पार चलते हैं!\" पर ये क्या? जिन पत्थरों पर रोज़ कूदते थे, वो तो गायब थे! \"अरे! पत्थर कहाँ गए? क्या वो भी पिकनिक पर चले गए?\"",
+      "image_prompt": "Medium shot at the river's edge: Chintu the mouse with his red satchel, glasses pushed up, staring in surprise at the rushing water where the stepping stones used to be; morning light.",
+      "characters": [
+        "chintu"
+      ]
+    },
+    {
+      "narration": "भोलू बंदर पेड़ से कूदा। \"कोई बात नहीं, मैं एक छलाँग में पार कर दूँगा!\" रानी गिलहरी ने झट से उसकी पूँछ पकड़ ली। \"रुको भोलू! पानी बहुत तेज़ है। तेज़ पानी में कभी कूदना नहीं चाहिए।\" गोलू हाथी ने सिर हिलाया, \"हाँ भोलू, रानी ठीक कह रही है।\"",
+      "image_prompt": "Medium-wide shot on the safe grassy bank well away from the water: Bholu the monkey crouched as if to leap, Rani the squirrel holding his tail with a firm caring look, Golu the baby elephant nodding wisely beside them.",
+      "characters": [
+        "bholu",
+        "rani",
+        "golu"
+      ]
+    },
+    {
+      "narration": "सब उदास होकर किनारे पर बैठ गए। चिंटू बोला, \"अब हमारी पिकनिक का क्या होगा? मेरे आलू के पराठे तो अकेले-अकेले ठंडे हो जाएँगे!\" तभी रानी ने अपनी उँगली ऊपर उठाई। \"मेरे पास एक योजना है! हम एक छोटा-सा पुल बनाएँगे, सब मिलकर!\"",
+      "image_prompt": "Group shot of Chintu, Golu and Bholu sitting glumly on the bank with picnic bundles, while Rani the squirrel stands up with one finger raised and a bright, confident smile.",
+      "characters": [
+        "chintu",
+        "golu",
+        "bholu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "रानी ने गीली मिट्टी पर छड़ी से नक्शा बनाया। \"गोलू, तुम सबसे ताक़तवर हो, तुम लकड़ी के लट्ठे लाओगे। भोलू, तुम पेड़ों से मज़बूत बेलें लाओगे। और चिंटू, तुम्हारी आँखें सबसे तेज़ हैं, तुम हर गाँठ जाँचोगे।\" चिंटू ने चश्मा नाक पर लगाया। \"जाँच अधिकारी तैयार है!\"",
+      "image_prompt": "Top-down shot of Rani the squirrel drawing a simple bridge shape with a twig in the wet earth, Golu, Bholu and Chintu gathered around in a circle; Chintu pulling his round glasses down onto his nose; no letters or writing.",
+      "characters": [
+        "rani",
+        "golu",
+        "bholu",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "गोलू जंगल में गया और गिरे हुए पुराने लट्ठे ढूँढे। हम्म्म... हुप्प! उसने अपनी सूँड़ से एक भारी लट्ठा उठाया, फिर दूसरा, फिर तीसरा। धम-धम-धम! \"गोलू एक्सप्रेस आ रही है, रास्ता दो!\" और गोलू ने सारे लट्ठे किनारे पर लाकर रख दिए।",
+      "image_prompt": "Dynamic side view in the forest: Golu the baby elephant proudly carrying a big fallen log with his trunk, two more logs stacked behind him, a cheerful puffed-cheek expression; sun rays through the trees.",
+      "characters": [
+        "golu"
+      ]
+    },
+    {
+      "narration": "उधर भोलू डाल-डाल पर उछल रहा था, झूम-झूम! \"ये बेल पतली है, नहीं चलेगी। ये वाली मोटी है, ये चलेगी!\" भोलू ने लंबी हरी बेलों का ढेर लगा दिया। फिर एक बेल पकड़कर झूलते हुए बोला, \"देखो, झूला भी बन गया!\" रानी हँसी, \"पहले पुल, फिर झूला!\"",
+      "image_prompt": "Low-angle shot up into the trees: Bholu the monkey swinging happily on a long green vine, a pile of coiled vines on the ground below; Rani the squirrel laughing with paws on her hips.",
+      "characters": [
+        "bholu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "अब असली काम शुरू हुआ। गोलू ने सबसे लंबा लट्ठा धीरे से नदी के ऊपर रखा, उस पार की बड़ी चट्टान तक। फिर दूसरा लट्ठा उसके बगल में। भोलू ने बेलों से दोनों लट्ठों को कसकर बाँधा। \"एक गाँठ, दो गाँठ, तीन गाँठ!\"",
+      "image_prompt": "Wide shot across the river: Golu the baby elephant carefully lowering a long log across to a big rock on the far bank, a second log already placed; Bholu the monkey tying them together with vines; Rani directing from the bank.",
+      "characters": [
+        "golu",
+        "bholu",
+        "rani"
+      ]
+    },
+    {
+      "narration": "चिंटू हर गाँठ के पास जाकर उसे खींचता, \"खिंच्च! ये पक्की है। खिंच्च! ये भी पक्की।\" फिर वो एक गाँठ पर रुक गया। \"अरे, ये वाली ढीली है!\" भोलू ने उसे दोबारा कसकर बाँधा। \"शाबाश चिंटू! तुमने तो बड़ी गड़बड़ होने से बचा ली!\" चिंटू ने गर्व से सीना फुलाया।",
+      "image_prompt": "Close-up of Chintu the mouse with glasses on, tugging hard at a vine knot on the log bridge with a serious inspector face; Bholu the monkey re-tying a knot nearby and giving a thumbs up.",
+      "characters": [
+        "chintu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "आख़िर में रानी ने पुल के दोनों तरफ़ बेलों की रस्सी लगवाई, ताकि सब पकड़कर चल सकें। \"पुल तैयार है! पहले सबसे भारी दोस्त चलेगा, ताकि पता चले पुल मज़बूत है।\" गोलू ने धीरे-धीरे क़दम रखा। चर्र... चर्र... पर पुल हिला तक नहीं!",
+      "image_prompt": "Medium shot of the finished small log bridge with vine handrails: Golu the baby elephant stepping onto it slowly and carefully, holding the vine rail with his trunk; Rani, Chintu and Bholu watching hopefully from the bank.",
+      "characters": [
+        "golu",
+        "rani",
+        "chintu",
+        "bholu"
+      ]
+    },
+    {
+      "narration": "फिर एक-एक करके सब उस पार पहुँच गए। आम के बाग़ में दरी बिछी, चिंटू के पराठे खुले, और भोलू को उसका बेल वाला झूला भी मिल गया। तभी धीरे-धीरे पुल पर चलकर दादी कछुआ भी आ पहुँचीं। \"वाह! अब तो मैं भी इस पिकनिक में शामिल हूँ!\"",
+      "image_prompt": "Happy picnic in the mango orchard: a colourful mat with food, Bholu the monkey on a vine swing, Golu, Rani and Chintu eating and laughing, and Dadi Kachhua (a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border, walking stick) arriving across the little log bridge in the background; sunny afternoon.",
+      "characters": [
+        "bholu",
+        "golu",
+        "rani",
+        "chintu"
+      ]
+    },
+    {
+      "narration": "दादी ने सबको पास बुलाया। \"बच्चों, रानी ने सोचा, गोलू ने उठाया, भोलू ने बाँधा और चिंटू ने जाँचा। अकेले कोई भी ये पुल नहीं बना पाता, पर मिलकर तुमने कर दिखाया।\" तो बच्चों, याद रखना: मिलकर काम करें तो मुश्किल आसान हो जाती है। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm golden-hour shot beside the log bridge: Dadi Kachhua (a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border, walking stick) smiling at Rani the squirrel, Golu the baby elephant, Bholu the monkey and Chintu the mouse, all standing together and waving goodbye toward the viewer.",
+      "characters": [
+        "rani",
+        "golu",
+        "bholu",
+        "chintu"
+      ]
+    }
+  ],
+  "yt_title": "नदी पार का पुल 🌉 | मिलकर काम करने की सीख | हिंदी कहानी",
+  "yt_description": "बारिश के बाद नदी के पत्थर बह गए और पिकनिक उस पार है! क्या रानी, गोलू, भोलू और चिंटू मिलकर नदी पार करने का रास्ता ढूँढ पाएँगे?\n\nइस कहानी की सीख: मिलकर काम करें तो मुश्किल आसान हो जाती है। हर दोस्त की अपनी खूबी होती है, और साथ मिलकर हम बड़ा काम कर सकते हैं।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "bachon ki kahani",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "kids story hindi",
+    "bedtime stories hindi",
+    "hariyali van",
+    "teamwork story for kids",
+    "मिलकर काम",
+    "bridge story",
+    "दोस्ती की कहानी",
+    "picnic story",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Golu the baby elephant, Rani the squirrel, Bholu the monkey and Chintu the mouse cheering together on a small log bridge with vine rails over a sparkling river, mango orchard behind, bright sunny day."
+}

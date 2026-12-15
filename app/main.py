@@ -61,7 +61,7 @@ def run(force=False):
                  "वीडियो नहीं बनाया ताकि Cloudflare की फ्री limit बचे। README का step 2-4 पूरा करो।")
         return 1
     hours = (time.time() - state.get("last_success", 0)) / 3600
-    if not force and hours < cfg["interval_hours"] - 3:
+    if not force and hours < cfg["interval_hours"] - 8:
         log.info(f"अभी वीडियो का समय नहीं ({cfg['interval_hours'] - hours:.0f} घंटे बाकी)।")
         return 0
     story = next((s for s in stories if s["id"] not in state["done"]), None)

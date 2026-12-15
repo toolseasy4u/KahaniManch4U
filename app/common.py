@@ -35,7 +35,7 @@ DEFAULTS = {
     "scenes_min": 10,
     "scenes_max": 14,
     "max_per_run": 2,
-    "images_per_video": 44,
+    "images_per_video": 25,
     "categories": {
         "F": "दोस्ती और मदद की कहानियाँ",
         "H": "सच्चाई और अच्छे संस्कार की कहानियाँ",

@@ -5,7 +5,8 @@
       "made": "2026-12-15",
       "video_id": "d01WYH4yfWs",
       "privacy": "public",
-      "playlists_ok": true
+      "playlists_ok": true,
+      "thumb_ok": true
     },
     "s002": {
       "title": "मीठू का गाना 🦜 | डर को कैसे भगाएँ | हिंदी कहानी",
@@ -13,7 +14,8 @@
       "category": "C",
       "video_id": "g2KW5BTKjEM",
       "privacy": "public",
-      "playlists_ok": true
+      "playlists_ok": true,
+      "thumb_ok": true
     },
     "s003": {
       "title": "भोलू और आम का पेड़ 🥭 | धैर्य का मीठा फल | हिंदी कहानी",
@@ -21,7 +23,8 @@
       "category": "C",
       "video_id": "FZcvzA1j_rE",
       "privacy": "public",
-      "playlists_ok": true
+      "playlists_ok": true,
+      "thumb_ok": true
     },
     "s004": {
       "title": "रानी की बचत गुल्लक 🐿️ | बचत की सीख | हिंदी कहानी",
@@ -29,7 +32,8 @@
       "category": "G",
       "video_id": "3d0e9_34sek",
       "privacy": "public",
-      "playlists_ok": true
+      "playlists_ok": true,
+      "thumb_ok": true
     },
     "s005": {
       "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
@@ -37,16 +41,27 @@
       "category": "L",
       "video_id": "mTRjSNH_vPE",
       "privacy": "public",
-      "playlists_ok": true
+      "playlists_ok": true,
+      "thumb_ok": true
+    },
+    "s006": {
+      "title": "बारिश की पहली बूँद 🌧️ | पानी बचाने की सीख | हिंदी कहानी",
+      "made": "2026-12-15",
+      "category": "N",
+      "video_id": "dygoRTbA4aI",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true
     }
   },
-  "last_success": 1797329623.7406895,
+  "last_success": 1797332276.775012,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
     "हिम्मत और मेहनत की कहानियाँ | KahaniManch4U": "PLSw9Y41QbVKs",
     "अच्छी आदतें और सेहत की कहानियाँ | KahaniManch4U": "PLOa5nfjih_PI",
-    "सीखो और जानो कहानियाँ | KahaniManch4U": "PLTTRQIyVe-U4"
+    "सीखो और जानो कहानियाँ | KahaniManch4U": "PLTTRQIyVe-U4",
+    "प्रकृति और पर्यावरण की कहानियाँ | KahaniManch4U": "PLZDpAjOhEGXw"
   },
-  "backlog": 11
+  "backlog": 10
 }

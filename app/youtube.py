@@ -1,5 +1,7 @@
 """YouTube upload using a refresh token stored as a GitHub Secret."""
 
+import time
+
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
 
@@ -17,21 +19,65 @@ def service(cfg):
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def _playlist(yt, state, cfg, log):
-    if state.get("playlist_id"):
-        return state["playlist_id"]
+def _playlist(yt, state, title, log):
+    pls = state.setdefault("playlists", {})
+    if title in pls:
+        return pls[title]
     pl = yt.playlists().insert(part="snippet,status", body={
-        "snippet": {"title": cfg["playlist_title"], "description": f"{cfg['channel_name']} की सारी कहानियाँ",
+        "snippet": {"title": title[:150], "description": f"{title} — KahaniManch4U पर बच्चों की हिंदी कहानियाँ",
                     "defaultLanguage": "hi"}, "status": {"privacyStatus": "public"}}).execute()
-    state["playlist_id"] = pl["id"]
-    log.info(f"  playlist बनाई: {cfg['playlist_title']}")
+    pls[title] = pl["id"]
+    log.info(f"  playlist बनाई: {title}")
+    time.sleep(5)  # a brand-new playlist can refuse items for a few seconds (HTTP 409)
     return pl["id"]
 
 
-def upload(video, thumb, srt, script, cfg, state, log):
+def add_to_playlists(yt, vid, titles, state, log):
+    ok = True
+    for title in titles:
+        for attempt in range(3):
+            try:
+                pid = _playlist(yt, state, title, log)
+                yt.playlistItems().insert(part="snippet", body={"snippet": {
+                    "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                log.info(f"  playlist ✓ {title}")
+                break
+            except Exception as e:
+                if attempt == 2:
+                    ok = False
+                    log.info(f"  playlist नहीं हुआ ({title}): {str(e)[:160]}")
+                else:
+                    time.sleep(8)
+    return ok
+
+
+def playlist_titles(story, cfg):
+    titles = [cfg["playlist_title"]]
+    cat = cfg["categories"].get(story.get("category", ""))
+    if cat:
+        titles.append(f"{cat} | {cfg['channel_name']}")
+    return titles
+
+
+def sync_playlists(cfg, state, stories, log):
+    """Put earlier uploads into their playlists if that failed before (old run, or no category yet)."""
+    todo = [(sid, r) for sid, r in state.get("done", {}).items() if r.get("video_id") and not r.get("playlists_ok")]
+    if not todo:
+        return
+    yt = service(cfg)
+    by_id = {s["id"]: s for s in stories}
+    for sid, rec in todo:
+        log.info(f"  पुराना वीडियो {sid} playlists में डाल रहे हैं")
+        if add_to_playlists(yt, rec["video_id"], playlist_titles(by_id.get(sid, {}), cfg), state, log):
+            rec["playlists_ok"] = True
+
+
+def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
     from googleapiclient.http import MediaFileUpload
 
     yt = service(cfg)
+    if state.get("playlist_id"):
+        state.setdefault("playlists", {}).setdefault(cfg["playlist_title"], state.pop("playlist_id"))
     body = {
         "snippet": {"title": script["yt_title"], "description": script["yt_description"],
                     "tags": script.get("yt_tags", []), "categoryId": "1",
@@ -58,13 +104,10 @@ def upload(video, thumb, srt, script, cfg, state, log):
         ("captions", lambda: yt.captions().insert(part="snippet", body={"snippet": {
             "videoId": vid, "language": "hi", "name": "हिंदी"}}, media_body=MediaFileUpload(
             str(srt), mimetype="application/octet-stream")).execute()),
-        ("playlist", lambda: yt.playlistItems().insert(part="snippet", body={"snippet": {
-            "playlistId": _playlist(yt, state, cfg, log),
-            "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()),
     ]:
         try:
             fn()
             log.info(f"  {what} ✓")
         except Exception as e:
             log.info(f"  {what} नहीं हुआ: {str(e)[:200]}")
-    return vid, privacy
+    return vid, privacy, add_to_playlists(yt, vid, playlists, state, log)

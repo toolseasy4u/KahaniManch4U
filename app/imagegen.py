@@ -9,7 +9,7 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-from common import REFS, retry
+from common import REFS, QuotaExceeded, is_cf_quota_error, retry
 
 W, H = 1280, 720
 FONT_CANDIDATES = [
@@ -26,6 +26,8 @@ def _url(cfg, model):
 
 def _decode(resp):
     if resp.status_code != 200:
+        if is_cf_quota_error(resp.text):
+            raise QuotaExceeded(resp.text[:200])
         raise RuntimeError(f"image {resp.status_code}: {resp.text[:300]}")
     if resp.headers.get("content-type", "").startswith("image/"):
         return resp.content
@@ -61,6 +63,8 @@ def generate(cfg, prompt, path, refs=(), w=W, h=H, log=None):
     seed = int(hashlib.md5(str(path).encode()).hexdigest()[:7], 16)
     try:
         raw = retry(lambda: _klein(cfg, prompt, list(refs), w, h, seed), tries=2, log=log, what="image")
+    except QuotaExceeded:
+        raise
     except Exception:
         if log:
             log.info("  FLUX.2 नहीं चला, FLUX.1 schnell से बना रहे हैं")

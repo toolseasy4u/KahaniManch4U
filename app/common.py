@@ -34,7 +34,26 @@ DEFAULTS = {
     "music_volume": 0.12,
     "scenes_min": 10,
     "scenes_max": 14,
+    "max_per_run": 4,
+    "categories": {
+        "F": "दोस्ती और मदद की कहानियाँ",
+        "H": "सच्चाई और अच्छे संस्कार की कहानियाँ",
+        "C": "हिम्मत और मेहनत की कहानियाँ",
+        "G": "अच्छी आदतें और सेहत की कहानियाँ",
+        "S": "सुरक्षा की सीख वाली कहानियाँ",
+        "N": "प्रकृति और पर्यावरण की कहानियाँ",
+        "L": "सीखो और जानो कहानियाँ",
+    },
 }
+
+
+class QuotaExceeded(Exception):
+    """Cloudflare's free daily neurons are used up (resets 00:00 UTC = 05:30 IST)."""
+
+
+def is_cf_quota_error(text):
+    t = (text or "").lower()
+    return "4006" in t or "daily free allocation" in t or "neurons" in t and "exceed" in t
 
 
 def load_config():
@@ -167,6 +186,8 @@ def retry(fn, tries=3, wait=10, log=None, what="call"):
     for i in range(tries):
         try:
             return fn()
+        except QuotaExceeded:
+            raise
         except Exception as e:
             last = e
             if log:

@@ -9,6 +9,10 @@ on:
         description: "Abhi naya video banao aur upload karo (48 ghante ka wait ignore)"
         type: boolean
         default: false
+      count:
+        description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
+        type: string
+        default: "0"
       preview_story:
         description: "Sirf preview (upload nahi): story id jaise s005. Khaali chhodo normal run ke liye"
         type: string
@@ -24,7 +28,7 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -61,6 +65,8 @@ jobs:
         run: |
           if [ -n "${{ inputs.preview_story }}" ]; then
             python app/main.py preview "${{ inputs.preview_story }}"
+          elif [ "${{ inputs.count }}" != "" ] && [ "${{ inputs.count }}" != "0" ]; then
+            python app/main.py run --count "${{ inputs.count }}"
           elif [ "${{ inputs.force }}" = "true" ]; then
             python app/main.py run --force
           else

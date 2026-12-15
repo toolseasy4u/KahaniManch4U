@@ -5,7 +5,7 @@ import re
 
 import requests
 
-from common import SCRIPTS, retry
+from common import SCRIPTS, QuotaExceeded, is_cf_quota_error, retry
 
 SCHEMA_HELP = """JSON shape:
 {"title": "...", "scenes": [{"narration": "...", "image_prompt": "...", "characters": ["golu"]}],
@@ -80,6 +80,8 @@ def get_script(story, cfg, cast, log):
                          {"role": "user", "content": build_prompt(story, cast, cfg)}],
             "max_tokens": 6000, "temperature": 0.8})
         if r.status_code != 200:
+            if is_cf_quota_error(r.text):
+                raise QuotaExceeded(r.text[:200])
             raise RuntimeError(f"text {r.status_code}: {r.text[:300]}")
         return validate(_parse_json(r.json()["result"]["response"]), story)
 

@@ -2,6 +2,7 @@
 
   python app/main.py run            -> make + upload the next video if one is due (used by the daily GitHub Action)
   python app/main.py run --force    -> make + upload now
+  python app/main.py run --count 15 -> queue 15 videos; each run makes as many as Cloudflare's free limit allows
   python app/main.py preview s005   -> make one story's video without uploading
   python app/main.py check          -> show progress and which scripts are ready
   python app/main.py doctor         -> test the secrets (Cloudflare + YouTube) and tell what is wrong
@@ -17,7 +18,7 @@ import imagegen  # noqa: E402
 import scriptgen  # noqa: E402
 import tts  # noqa: E402
 import video  # noqa: E402
-from common import (OUTPUT, SCRIPTS, get_logger, load_cast, load_config, load_state, load_stories,  # noqa: E402
+from common import (OUTPUT, SCRIPTS, QuotaExceeded, get_logger, load_cast, load_config, load_state, load_stories,  # noqa: E402
                     save_state)
 
 log = get_logger()
@@ -51,7 +52,7 @@ def make_video(story, cfg):
     return folder, script, thumb
 
 
-def run(force=False):
+def run(force=False, count=0):
     cfg, state, stories = load_config(), load_state(), load_stories()
     if not cfg["mock_mode"] and not (cfg["cf_account_id"] and cfg["cf_api_token"]):
         log.info("❌ CF_ACCOUNT_ID / CF_API_TOKEN secrets नहीं मिले")
@@ -60,26 +61,56 @@ def run(force=False):
         log.info("❌ YouTube secrets (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN) GitHub में नहीं डले — "
                  "वीडियो नहीं बनाया ताकि Cloudflare की फ्री limit बचे। README का step 2-4 पूरा करो।")
         return 1
+    if state.get("playlist_id"):
+        state.setdefault("playlists", {}).setdefault(cfg["playlist_title"], state.pop("playlist_id"))
+    if count:
+        state["backlog"] = count
+        log.info(f"📦 {count} वीडियो की लाइन लगाई — रोज़ Cloudflare की फ्री limit तक बनेंगे")
+    if not cfg["mock_mode"]:
+        from youtube import sync_playlists
+        try:
+            sync_playlists(cfg, state, stories, log)
+        except Exception as e:
+            log.info(f"  playlists sync नहीं हुआ: {str(e)[:200]}")
+        save_state(state)
     hours = (time.time() - state.get("last_success", 0)) / 3600
-    if not force and hours < cfg["interval_hours"] - 8:
+    backlog = state.get("backlog", 0)
+    if backlog:
+        want = min(backlog, cfg["max_per_run"])
+    elif force or hours >= cfg["interval_hours"] - 8:
+        want = 1
+    else:
         log.info(f"अभी वीडियो का समय नहीं ({cfg['interval_hours'] - hours:.0f} घंटे बाकी)।")
         return 0
-    story = next((s for s in stories if s["id"] not in state["done"]), None)
-    if not story:
-        log.info("🎉 सारी कहानियाँ पूरी! data/stories.json में नई जोड़ो।")
-        return 0
-    folder, script, thumb = make_video(story, cfg)
-    record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d")}
-    if not cfg["mock_mode"]:
-        from youtube import upload
-        vid, privacy = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state, log)
-        record.update({"video_id": vid, "privacy": privacy})
-    state["done"][story["id"]] = record
-    state["last_success"] = time.time()
-    save_state(state)
+    made = 0
+    while made < want:
+        story = next((s for s in stories if s["id"] not in state["done"]), None)
+        if not story:
+            log.info("🎉 सारी कहानियाँ पूरी! data/stories.json में नई जोड़ो।")
+            state["backlog"] = 0
+            break
+        try:
+            folder, script, thumb = make_video(story, cfg)
+        except QuotaExceeded:
+            log.info("⏸  Cloudflare की आज की फ्री limit खत्म — बाकी वीडियो कल सुबह अपने-आप बनेंगे।")
+            break
+        record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d"),
+                  "category": story.get("category", "")}
+        if not cfg["mock_mode"]:
+            from youtube import playlist_titles, upload
+            vid, privacy, pl_ok = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state,
+                                         log, playlist_titles(story, cfg))
+            record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok})
+        state["done"][story["id"]] = record
+        state["last_success"] = time.time()
+        if state.get("backlog"):
+            state["backlog"] -= 1
+        save_state(state)
+        made += 1
     left = len(stories) - len(state["done"])
     ready = len([s for s in stories if s["id"] not in state["done"] and (SCRIPTS / f"{s['id']}.json").exists()])
-    log.info(f"बाकी कहानियाँ: {left}  •  तैयार scripts: {ready}")
+    log.info(f"आज बने: {made}  •  लाइन में बाकी: {state.get('backlog', 0)}  •  बाकी कहानियाँ: {left}  •  "
+             f"तैयार scripts: {ready}")
     return 0
 
 
@@ -151,7 +182,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "run"
     if cmd == "run":
-        sys.exit(run(force="--force" in a))
+        n = int(a[a.index("--count") + 1]) if "--count" in a else 0
+        sys.exit(run(force="--force" in a, count=n))
     if cmd == "preview":
         sys.exit(preview(a[1]))
     if cmd == "check":

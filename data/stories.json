@@ -8,7 +8,8 @@
   ],
   "guest": "",
   "plot": "Golu accidentally steps on Chintu's sandcastle. Instead of hiding, he apologises and builds a giant new one with his trunk, big enough for all the friends.",
-  "moral": "गलती हो जाए तो माफ़ी माँगो और सुधारो।"
+  "moral": "गलती हो जाए तो माफ़ी माँगो और सुधारो।",
+  "category": "H"
  },
  {
   "id": "s002",
@@ -20,7 +21,8 @@
   ],
   "guest": "",
   "plot": "Mithu is too shy to sing at the Basant Mela. Dadi teaches him to practise every morning to the river; on the day he sings and the whole forest dances.",
-  "moral": "अभ्यास से डर भाग जाता है।"
+  "moral": "अभ्यास से डर भाग जाता है।",
+  "category": "C"
  },
  {
   "id": "s003",
@@ -32,7 +34,8 @@
   ],
   "guest": "",
   "plot": "Bholu plucks all the raw mangoes to keep for himself; they are sour and useless. Next season he waits patiently and shares the sweet ripe mangoes with everyone.",
-  "moral": "धैर्य रखने से मीठा फल मिलता है।"
+  "moral": "धैर्य रखने से मीठा फल मिलता है।",
+  "category": "C"
  },
  {
   "id": "s004",
@@ -43,7 +46,8 @@
   ],
   "guest": "",
   "plot": "Rani saves one peanut every day in a clay gullak. When winter comes and food is scarce, her savings feed her and Chintu's whole family.",
-  "moral": "थोड़ा-थोड़ा बचाना बड़ा काम आता है।"
+  "moral": "थोड़ा-थोड़ा बचाना बड़ा काम आता है।",
+  "category": "G"
  },
  {
   "id": "s005",
@@ -54,7 +58,8 @@
   ],
   "guest": "",
   "plot": "Chintu thinks the moon is following him home. Dadi gently explains the moon is very far away and only looks like it moves, and they watch its shapes change through the month.",
-  "moral": "सवाल पूछने से हम नई चीज़ें सीखते हैं।"
+  "moral": "सवाल पूछने से हम नई चीज़ें सीखते हैं।",
+  "category": "L"
  },
  {
   "id": "s006",
@@ -66,7 +71,8 @@
   ],
   "guest": "",
   "plot": "After a hot summer, the friends dance in the first rain, then notice the river is low. They learn to collect rainwater in big clay pots for the dry days.",
-  "moral": "पानी अनमोल है, उसे बचाओ।"
+  "moral": "पानी अनमोल है, उसे बचाओ।",
+  "category": "N"
  },
  {
   "id": "s007",
@@ -78,7 +84,8 @@
   ],
   "guest": "",
   "plot": "Dadi loses her spectacles. Chintu and Rani search everywhere, retracing her day step by step, and find them on top of her own head.",
-  "moral": "शांत मन से सोचो तो हल मिल जाता है।"
+  "moral": "शांत मन से सोचो तो हल मिल जाता है।",
+  "category": "C"
  },
  {
   "id": "s008",
@@ -89,7 +96,8 @@
   ],
   "guest": "",
   "plot": "Bholu hides Golu's cap for fun, but Golu becomes sad and worried. Bholu realises a joke is only fun when everyone laughs, and returns it with a flower.",
-  "moral": "मज़ाक ऐसा करो जिससे किसी का दिल न दुखे।"
+  "moral": "मज़ाक ऐसा करो जिससे किसी का दिल न दुखे।",
+  "category": "H"
  },
  {
   "id": "s009",
@@ -102,7 +110,8 @@
   ],
   "guest": "",
   "plot": "Rain washes away the stepping stones. Rani plans, Golu carries logs, Bholu ties vines and Chintu checks knots; together they build a small bridge.",
-  "moral": "मिलकर काम करें तो मुश्किल आसान हो जाती है।"
+  "moral": "मिलकर काम करें तो मुश्किल आसान हो जाती है।",
+  "category": "F"
  },
  {
   "id": "s010",
@@ -113,7 +122,8 @@
   ],
   "guest": "",
   "plot": "Mithu tells the forest a made-up story that a giant is coming. Everyone panics. When a real storm comes, nobody believes him at first, until Dadi helps him make it right.",
-  "moral": "हमेशा सच बोलो।"
+  "moral": "हमेशा सच बोलो।",
+  "category": "H"
  },
  {
   "id": "s011",
@@ -125,7 +135,8 @@
   ],
   "guest": "",
   "plot": "Golu's tooth hurts after eating too many sweets. Dadi takes him to Dr. Bhalu, and he learns to brush morning and night and eat fruits.",
-  "moral": "रोज़ दाँत साफ़ करो।"
+  "moral": "रोज़ दाँत साफ़ करो।",
+  "category": "G"
  },
  {
   "id": "s012",
@@ -137,7 +148,8 @@
   ],
   "guest": "",
   "plot": "Chintu is nervous on his first day at the neem-tree school. Rani shows him around, Mithu teaches a rhyme, and by evening he can't wait for tomorrow.",
-  "moral": "नई जगह पर दोस्त बनाओ, डर अपने आप चला जाएगा।"
+  "moral": "नई जगह पर दोस्त बनाओ, डर अपने आप चला जाएगा।",
+  "category": "F"
  },
  {
   "id": "s013",
@@ -150,7 +162,8 @@
   ],
   "guest": "",
   "plot": "The friends make natural Holi colours from flowers, turmeric and beetroot so no animal's skin or eyes get hurt, and celebrate safely together.",
-  "moral": "त्योहार सबकी खुशी के साथ मनाओ।"
+  "moral": "त्योहार सबकी खुशी के साथ मनाओ।",
+  "category": "F"
  },
  {
   "id": "s014",
@@ -162,7 +175,8 @@
   ],
   "guest": "",
   "plot": "Instead of loud crackers that scare birds and animals, the friends make clay diyas and rangoli, and light up the whole banyan tree.",
-  "moral": "प्रकृति का ध्यान रखते हुए खुशियाँ मनाओ।"
+  "moral": "प्रकृति का ध्यान रखते हुए खुशियाँ मनाओ।",
+  "category": "N"
  },
  {
   "id": "s015",
@@ -174,7 +188,8 @@
   ],
   "guest": "",
   "plot": "At the fruit stall Bholu keeps jumping the queue. When others do the same to him, he understands, and starts waiting for his turn.",
-  "moral": "अपनी बारी का इंतज़ार करो।"
+  "moral": "अपनी बारी का इंतज़ार करो।",
+  "category": "H"
  },
  {
   "id": "s016",
@@ -186,7 +201,8 @@
   ],
   "guest": "Munni, a lost baby calf with a bell on her neck",
   "plot": "A lost calf named Munni cries near the river. The friends follow hoof prints and the sound of her mother's bell to bring her home.",
-  "moral": "दूसरों की मदद करना सबसे अच्छा काम है।"
+  "moral": "दूसरों की मदद करना सबसे अच्छा काम है।",
+  "category": "F"
  },
  {
   "id": "s017",
@@ -197,7 +213,8 @@
   ],
   "guest": "",
   "plot": "Mithu is afraid to fly over the river. Dadi helps him start with small hops between branches, and each day he flies a little farther.",
-  "moral": "छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं।"
+  "moral": "छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं।",
+  "category": "C"
  },
  {
   "id": "s018",
@@ -208,7 +225,8 @@
   ],
   "guest": "",
   "plot": "Rani cannot crack a hard walnut. She tries again and again with different stones, then asks Golu for help, and they share the nut.",
-  "moral": "हार मत मानो, और ज़रूरत हो तो मदद माँगो।"
+  "moral": "हार मत मानो, और ज़रूरत हो तो मदद माँगो।",
+  "category": "C"
  },
  {
   "id": "s019",
@@ -219,7 +237,8 @@
   ],
   "guest": "",
   "plot": "Bholu gets a shiny new kite and Chintu feels jealous. When the kite gets stuck, Chintu helps free it and they fly it together.",
-  "moral": "दूसरों की खुशी में खुश रहना सीखो।"
+  "moral": "दूसरों की खुशी में खुश रहना सीखो।",
+  "category": "F"
  },
  {
   "id": "s020",
@@ -232,7 +251,8 @@
   ],
   "guest": "",
   "plot": "Plastic wrappers litter the picnic spot. The friends clean up, make a dustbin from an old pot and paint 'Keep Clean' pictures on stones.",
-  "moral": "अपने आसपास सफ़ाई रखो।"
+  "moral": "अपने आसपास सफ़ाई रखो।",
+  "category": "G"
  },
  {
   "id": "s021",
@@ -243,7 +263,8 @@
   ],
   "guest": "Kaali, a tiny hard-working ant",
   "plot": "Golu laughs at a tiny ant, Kaali, for being small. Later Kaali's whole colony helps rescue Golu's dropped lunch from a narrow crack.",
-  "moral": "किसी को छोटा मत समझो।"
+  "moral": "किसी को छोटा मत समझो।",
+  "category": "H"
  },
  {
   "id": "s022",
@@ -258,7 +279,8 @@
   ],
   "guest": "",
   "plot": "On a power-cut night everyone is bored without lights. Dadi gathers them under the stars and tells a story, and they discover the night sky together.",
-  "moral": "परिवार के साथ बिताया समय सबसे कीमती है।"
+  "moral": "परिवार के साथ बिताया समय सबसे कीमती है।",
+  "category": "F"
  },
  {
   "id": "s023",
@@ -269,7 +291,8 @@
   ],
   "guest": "",
   "plot": "Bholu eats only sweets and gets a tummy ache. Dadi shows him a colourful plate of fruits, dal and roti, and he feels strong again.",
-  "moral": "पौष्टिक खाना खाओ, सेहतमंद रहो।"
+  "moral": "पौष्टिक खाना खाओ, सेहतमंद रहो।",
+  "category": "G"
  },
  {
   "id": "s024",
@@ -280,7 +303,8 @@
   ],
   "guest": "",
   "plot": "Mithu loses his favourite feather and is upset. Rani reminds him a new one will grow, and helps him see the good things he still has.",
-  "moral": "जो है उसके लिए शुक्रगुज़ार रहो।"
+  "moral": "जो है उसके लिए शुक्रगुज़ार रहो।",
+  "category": "H"
  },
  {
   "id": "s025",
@@ -291,7 +315,8 @@
   ],
   "guest": "",
   "plot": "Rani ties a rakhi of colourful thread on Chintu's wrist. Chintu promises to always help her, and keeps the promise when she gets stuck in a puddle.",
-  "moral": "भाई-बहन का प्यार सबसे प्यारा होता है।"
+  "moral": "भाई-बहन का प्यार सबसे प्यारा होता है।",
+  "category": "F"
  },
  {
   "id": "s026",
@@ -303,7 +328,8 @@
   ],
   "guest": "",
   "plot": "Chintu almost runs across the busy cart road. Golu stops him, and Dadi teaches the 'stop, look left, look right' rule.",
-  "moral": "सड़क पार करने से पहले रुको, देखो, फिर चलो।"
+  "moral": "सड़क पार करने से पहले रुको, देखो, फिर चलो।",
+  "category": "S"
  },
  {
   "id": "s027",
@@ -314,7 +340,8 @@
   ],
   "guest": "Pinku, a shy baby rhino who just moved to the forest",
   "plot": "Pinku the baby rhino is new and nobody plays with him. Golu invites him to football, and Pinku turns out to be the best goalkeeper.",
-  "moral": "नए दोस्तों का स्वागत करो।"
+  "moral": "नए दोस्तों का स्वागत करो।",
+  "category": "F"
  },
  {
   "id": "s028",
@@ -326,7 +353,8 @@
   ],
   "guest": "",
   "plot": "Rani plants seeds and waters them daily. Mithu teases that nothing is happening, but weeks later the garden blooms with sunflowers.",
-  "moral": "मेहनत का फल समय पर मिलता है।"
+  "moral": "मेहनत का फल समय पर मिलता है।",
+  "category": "C"
  },
  {
   "id": "s029",
@@ -338,7 +366,8 @@
   ],
   "guest": "",
   "plot": "Bholu loses a game and throws the ball angrily. Dadi teaches him to take three deep breaths and count to ten, and he says sorry to his friends.",
-  "moral": "गुस्से में गहरी साँस लो, फिर बोलो।"
+  "moral": "गुस्से में गहरी साँस लो, फिर बोलो।",
+  "category": "H"
  },
  {
   "id": "s030",
@@ -350,7 +379,8 @@
   ],
   "guest": "",
   "plot": "Mithu turns counting into a song: one mango, two parrots, three stones. By the end the friends can count to ten while playing hopscotch.",
-  "moral": "खेल-खेल में सीखना सबसे मज़ेदार है।"
+  "moral": "खेल-खेल में सीखना सबसे मज़ेदार है।",
+  "category": "L"
  },
  {
   "id": "s031",
@@ -362,7 +392,8 @@
   ],
   "guest": "",
   "plot": "Chintu finds a big piece of paneer and wants it all. He shares it with Bholu and Golu, and they make a picnic feast together.",
-  "moral": "बाँटने से खुशी बढ़ती है।"
+  "moral": "बाँटने से खुशी बढ़ती है।",
+  "category": "F"
  },
  {
   "id": "s032",
@@ -373,7 +404,8 @@
   ],
   "guest": "",
   "plot": "Bholu teases Dadi for walking slowly. On a long trip Bholu rushes and gets tired, while steady Dadi reaches the hilltop first.",
-  "moral": "धीरे-धीरे लगातार चलने वाला जीतता है।"
+  "moral": "धीरे-धीरे लगातार चलने वाला जीतता है।",
+  "category": "C"
  },
  {
   "id": "s033",
@@ -385,7 +417,8 @@
   ],
   "guest": "",
   "plot": "On a scorching day Golu uses his trunk to spray water on the thirsty flowers and the tired friends, and learns he can help in his own special way.",
-  "moral": "हर किसी में कोई खास गुण होता है।"
+  "moral": "हर किसी में कोई खास गुण होता है।",
+  "category": "H"
  },
  {
   "id": "s034",
@@ -397,7 +430,8 @@
   ],
   "guest": "",
   "plot": "The friends buy colourful baraf ka gola. Bholu throws his stick on the ground; Golu shows him where the dustbin is.",
-  "moral": "कचरा कूड़ेदान में ही डालो।"
+  "moral": "कचरा कूड़ेदान में ही डालो।",
+  "category": "N"
  },
  {
   "id": "s035",
@@ -409,7 +443,8 @@
   ],
   "guest": "",
   "plot": "Rani blames Chintu for spilling the paint, but it was her. She feels uneasy all day, then tells the truth and feels light again.",
-  "moral": "सच बोलने से मन हल्का होता है।"
+  "moral": "सच बोलने से मन हल्का होता है।",
+  "category": "H"
  },
  {
   "id": "s036",
@@ -423,7 +458,8 @@
   ],
   "guest": "",
   "plot": "Everyone seems to forget Mithu's birthday, and he feels sad. In the evening they surprise him with a fruit cake and a song.",
-  "moral": "दोस्तों का प्यार सबसे बड़ा तोहफ़ा है।"
+  "moral": "दोस्तों का प्यार सबसे बड़ा तोहफ़ा है।",
+  "category": "F"
  },
  {
   "id": "s037",
@@ -434,7 +470,8 @@
   ],
   "guest": "",
   "plot": "Chintu wants to touch a cloud. Dadi shows him steam from a kettle and explains how water goes up, makes clouds and comes back as rain.",
-  "moral": "प्रकृति के हर काम के पीछे एक कारण होता है।"
+  "moral": "प्रकृति के हर काम के पीछे एक कारण होता है।",
+  "category": "N"
  },
  {
   "id": "s038",
@@ -445,7 +482,8 @@
   ],
   "guest": "",
   "plot": "Golu breaks Bholu's wooden toy by mistake. They are both sad until they repair it together with glue and paint it brighter than before.",
-  "moral": "टूटी चीज़ें और टूटे रिश्ते मिलकर जोड़े जा सकते हैं।"
+  "moral": "टूटी चीज़ें और टूटे रिश्ते मिलकर जोड़े जा सकते हैं।",
+  "category": "F"
  },
  {
   "id": "s039",
@@ -457,7 +495,8 @@
   ],
   "guest": "Lomdi Chacha, a smooth-talking stranger fox offering sweets",
   "plot": "A stranger fox offers Bholu sweets to come with him. Bholu remembers Dadi's rule, says no, and runs to tell a grown-up he trusts.",
-  "moral": "अजनबी से कुछ मत लो और बड़ों को बताओ।"
+  "moral": "अजनबी से कुछ मत लो और बड़ों को बताओ।",
+  "category": "S"
  },
  {
   "id": "s040",
@@ -471,7 +510,8 @@
   ],
   "guest": "",
   "plot": "Rani tries to clean the school alone and gets tired. Next day she gives everyone a small job, and the work is done in minutes.",
-  "moral": "टीम में काम बाँटने से काम जल्दी होता है।"
+  "moral": "टीम में काम बाँटने से काम जल्दी होता है।",
+  "category": "F"
  },
  {
   "id": "s041",
@@ -483,7 +523,8 @@
   ],
   "guest": "",
   "plot": "Mithu keeps interrupting everyone. In a game where only listeners can win, he learns to wait and listen before speaking.",
-  "moral": "पहले सुनो, फिर बोलो।"
+  "moral": "पहले सुनो, फिर बोलो।",
+  "category": "H"
  },
  {
   "id": "s042",
@@ -494,7 +535,8 @@
   ],
   "guest": "",
   "plot": "Chintu stays up late every night and is sleepy in class. Dadi helps him make a bedtime routine, and he wakes up fresh and happy.",
-  "moral": "समय पर सोओ, समय पर उठो।"
+  "moral": "समय पर सोओ, समय पर उठो।",
+  "category": "G"
  },
  {
   "id": "s043",
@@ -505,7 +547,8 @@
   ],
   "guest": "",
   "plot": "Big Golu is scared of the dark. Mithu shows him that the shadows are only trees and friends, and they make a little lantern together.",
-  "moral": "डर को समझो तो वह छोटा हो जाता है।"
+  "moral": "डर को समझो तो वह छोटा हो जाता है।",
+  "category": "C"
  },
  {
   "id": "s044",
@@ -517,7 +560,8 @@
   ],
   "guest": "",
   "plot": "Dadi opens a tiny library under the banyan tree. Chintu and Rani discover stories, and start reading to the younger animals.",
-  "moral": "किताबें हमारी सबसे अच्छी दोस्त हैं।"
+  "moral": "किताबें हमारी सबसे अच्छी दोस्त हैं।",
+  "category": "L"
  },
  {
   "id": "s045",
@@ -529,7 +573,8 @@
   ],
   "guest": "",
   "plot": "Bholu cuts a branch for fun and a bird family loses its nest. He feels sorry and plants a new sapling, caring for it every day.",
-  "moral": "पेड़ लगाओ, पेड़ बचाओ।"
+  "moral": "पेड़ लगाओ, पेड़ बचाओ।",
+  "category": "N"
  },
  {
   "id": "s046",
@@ -540,7 +585,8 @@
   ],
   "guest": "Ullu Baba, an old owl who cannot see well in daytime",
   "plot": "Rani helps Ullu Baba find his way home in the bright afternoon. In return he teaches her to recognise the stars at night.",
-  "moral": "बड़ों की मदद करो, उनसे सीखो।"
+  "moral": "बड़ों की मदद करो, उनसे सीखो।",
+  "category": "H"
  },
  {
   "id": "s047",
@@ -551,7 +597,8 @@
   ],
   "guest": "",
   "plot": "Bholu takes Mithu's red chillies to tease him and bites one by mistake. Mithu brings him water, and Bholu learns not to take what isn't his.",
-  "moral": "दूसरों की चीज़ बिना पूछे मत लो।"
+  "moral": "दूसरों की चीज़ बिना पूछे मत लो।",
+  "category": "H"
  },
  {
   "id": "s048",
@@ -562,7 +609,8 @@
   ],
   "guest": "",
   "plot": "Chintu wonders why some things float. With Rani he tests a leaf, a stone and a coconut shell in the river, and they make a little boat.",
-  "moral": "प्रयोग करके सीखो।"
+  "moral": "प्रयोग करके सीखो।",
+  "category": "L"
  },
  {
   "id": "s049",
@@ -573,7 +621,8 @@
   ],
   "guest": "",
   "plot": "Golu forgets to thank his mother for his lunch. Dadi reminds him how hard she works, and Golu makes her a garland of flowers.",
-  "moral": "माता-पिता का धन्यवाद करना कभी मत भूलो।"
+  "moral": "माता-पिता का धन्यवाद करना कभी मत भूलो।",
+  "category": "H"
  },
  {
   "id": "s050",
@@ -587,7 +636,8 @@
   ],
   "guest": "",
   "plot": "Caught in sudden rain with only one small umbrella, the friends work out a clever way to share it and stay mostly dry, laughing all the way home.",
-  "moral": "मिलकर बाँटें तो थोड़ा भी काफ़ी हो जाता है।"
+  "moral": "मिलकर बाँटें तो थोड़ा भी काफ़ी हो जाता है।",
+  "category": "F"
  },
  {
   "id": "s051",
@@ -598,7 +648,8 @@
   ],
   "guest": "Kabootar Dakiya, a postman pigeon with a little khaki cap",
   "plot": "Mithu wants to send a message to his cousin far away. Kabootar Dakiya teaches him how letters travel from village to village.",
-  "moral": "मेहनत करने वाले हर व्यक्ति की इज़्ज़त करो।"
+  "moral": "मेहनत करने वाले हर व्यक्ति की इज़्ज़त करो।",
+  "category": "H"
  },
  {
   "id": "s052",
@@ -609,7 +660,8 @@
   ],
   "guest": "",
   "plot": "Bholu copies Rani's homework. When the teacher asks him to explain, he can't. Rani then helps him understand it himself.",
-  "moral": "खुद मेहनत करके सीखो, नकल से नहीं।"
+  "moral": "खुद मेहनत करके सीखो, नकल से नहीं।",
+  "category": "C"
  },
  {
   "id": "s053",
@@ -620,7 +672,8 @@
   ],
   "guest": "Billi Mausi, a sleepy but kind cat who wants to be friends",
   "plot": "Chintu is scared of Billi Mausi because of old stories. One day she saves him from slipping into a well, and they become friends.",
-  "moral": "किसी को पहले से बुरा मत मानो।"
+  "moral": "किसी को पहले से बुरा मत मानो।",
+  "category": "H"
  },
  {
   "id": "s054",
@@ -633,7 +686,8 @@
   ],
   "guest": "",
   "plot": "All the small friends want a ride on Golu's back at once. Golu teaches them to make a fair turn-by-turn list.",
-  "moral": "बारी-बारी से खेलो तो सब खुश रहते हैं।"
+  "moral": "बारी-बारी से खेलो तो सब खुश रहते हैं।",
+  "category": "F"
  },
  {
   "id": "s055",
@@ -644,7 +698,8 @@
   ],
   "guest": "",
   "plot": "Rani forgets where she buried her seeds. In spring tiny plants sprout everywhere and Bholu helps her turn them into a forest garden.",
-  "moral": "हर गलती में कोई अच्छाई छिपी होती है।"
+  "moral": "हर गलती में कोई अच्छाई छिपी होती है।",
+  "category": "C"
  },
  {
   "id": "s056",
@@ -659,7 +714,8 @@
   ],
   "guest": "",
   "plot": "The friends plan a surprise for Dadi's 100th birthday. Each one makes a gift with their own hands, and Dadi says it is her best birthday ever.",
-  "moral": "हाथ से बना तोहफ़ा सबसे खास होता है।"
+  "moral": "हाथ से बना तोहफ़ा सबसे खास होता है।",
+  "category": "F"
  },
  {
   "id": "s057",
@@ -670,7 +726,8 @@
   ],
   "guest": "Titli, a bright orange butterfly",
   "plot": "Mithu wants to catch Titli in a jar. Rani shows him how she drinks nectar and helps flowers grow, so he lets her fly free.",
-  "moral": "जीवों को आज़ाद रहने दो।"
+  "moral": "जीवों को आज़ाद रहने दो।",
+  "category": "N"
  },
  {
   "id": "s058",
@@ -681,7 +738,8 @@
   ],
   "guest": "",
   "plot": "Chintu can't read the blackboard and hides it. When Dadi notices, the doctor gives him glasses, and suddenly everything is clear.",
-  "moral": "कोई परेशानी हो तो बड़ों को बताओ।"
+  "moral": "कोई परेशानी हो तो बड़ों को बताओ।",
+  "category": "S"
  },
  {
   "id": "s059",
@@ -693,7 +751,8 @@
   ],
   "guest": "",
   "plot": "On Makar Sankranti Bholu's kite string is made of sharp glass manja and hurts a bird. They help the bird and switch to safe cotton string.",
-  "moral": "हमारी खुशी किसी को चोट न पहुँचाए।"
+  "moral": "हमारी खुशी किसी को चोट न पहुँचाए।",
+  "category": "H"
  },
  {
   "id": "s060",
@@ -704,7 +763,8 @@
   ],
   "guest": "",
   "plot": "Golu is afraid of deep water. Step by step in the shallow river, with Chintu cheering, he learns to float and then to swim.",
-  "moral": "धीरे-धीरे सीखो, सब आ जाएगा।"
+  "moral": "धीरे-धीरे सीखो, सब आ जाएगा।",
+  "category": "C"
  },
  {
   "id": "s061",
@@ -716,7 +776,8 @@
   ],
   "guest": "",
   "plot": "Rani notices that 'please' and 'thank you' make everyone smile. She plays a game to use the magic words all day.",
-  "moral": "प्लीज़ और थैंक यू जादुई शब्द हैं।"
+  "moral": "प्लीज़ और थैंक यू जादुई शब्द हैं।",
+  "category": "H"
  },
  {
   "id": "s062",
@@ -727,7 +788,8 @@
   ],
   "guest": "",
   "plot": "Chintu wants a toy but his gullak isn't full. He does small chores, saves patiently, and finally buys it, feeling proud.",
-  "moral": "अपनी मेहनत से पाई चीज़ सबसे प्यारी होती है।"
+  "moral": "अपनी मेहनत से पाई चीज़ सबसे प्यारी होती है।",
+  "category": "C"
  },
  {
   "id": "s063",
@@ -739,7 +801,8 @@
   ],
   "guest": "",
   "plot": "At the village fair Mithu wants every toy. He learns to choose one thing he really loves and enjoys it more.",
-  "moral": "ज़रूरत और चाहत में फ़र्क समझो।"
+  "moral": "ज़रूरत और चाहत में फ़र्क समझो।",
+  "category": "G"
  },
  {
   "id": "s064",
@@ -750,7 +813,8 @@
   ],
   "guest": "",
   "plot": "Rani helps Dadi remember to take her medicine on time by making a colourful chart with suns and moons.",
-  "moral": "बुज़ुर्गों का ख़याल रखो।"
+  "moral": "बुज़ुर्गों का ख़याल रखो।",
+  "category": "H"
  },
  {
   "id": "s065",
@@ -761,7 +825,8 @@
   ],
   "guest": "",
   "plot": "Chintu accidentally spills juice on Bholu's drawing. Bholu is angry, then sees Chintu's sorry face, forgives him, and they draw a new one together.",
-  "moral": "माफ़ करने वाला बड़ा होता है।"
+  "moral": "माफ़ करने वाला बड़ा होता है।",
+  "category": "H"
  },
  {
   "id": "s066",
@@ -773,7 +838,8 @@
   ],
   "guest": "",
   "plot": "Golu thinks strength is only about being big. When a baby bird falls, it is Mithu's gentleness that helps, and Golu learns kindness is strength too.",
-  "moral": "दया सबसे बड़ी ताक़त है।"
+  "moral": "दया सबसे बड़ी ताक़त है।",
+  "category": "H"
  },
  {
   "id": "s067",
@@ -784,7 +850,8 @@
   ],
   "guest": "",
   "plot": "Chintu is always late. Dadi teaches him to read the big and small hands of the clock with a fun song.",
-  "moral": "समय की कद्र करो।"
+  "moral": "समय की कद्र करो।",
+  "category": "G"
  },
  {
   "id": "s068",
@@ -795,7 +862,8 @@
   ],
   "guest": "",
   "plot": "Clever Rani is scared of speaking on stage. Golu reminds her to look at her friends in the crowd, and she gives a great speech.",
-  "moral": "हिम्मत करो, तुम कर सकते हो।"
+  "moral": "हिम्मत करो, तुम कर सकते हो।",
+  "category": "C"
  },
  {
   "id": "s069",
@@ -807,7 +875,8 @@
   ],
   "guest": "",
   "plot": "Bholu refuses to eat vegetables. Mithu turns cucumber, carrot and tomato into a funny face salad, and Bholu gobbles it up.",
-  "moral": "हरी सब्ज़ियाँ खाओ, ताक़त पाओ।"
+  "moral": "हरी सब्ज़ियाँ खाओ, ताक़त पाओ।",
+  "category": "G"
  },
  {
   "id": "s070",
@@ -818,7 +887,8 @@
   ],
   "guest": "",
   "plot": "Bholu leaves the tap running while playing. Dadi shows him how a dripping tap wastes a whole bucket, and Bholu becomes the forest's water guard.",
-  "moral": "नल बंद रखो, पानी बचाओ।"
+  "moral": "नल बंद रखो, पानी बचाओ।",
+  "category": "N"
  },
  {
   "id": "s071",
@@ -830,7 +900,8 @@
   ],
   "guest": "",
   "plot": "Golu's balloon flies away and he cries. Mithu helps him see it is going on an adventure, and they draw where it might go.",
-  "moral": "हर बात को सकारात्मक नज़र से देखो।"
+  "moral": "हर बात को सकारात्मक नज़र से देखो।",
+  "category": "C"
  },
  {
   "id": "s072",
@@ -841,7 +912,8 @@
   ],
   "guest": "",
   "plot": "Chintu decides to do one good deed every day and writes it in a diary. By the end of the week the whole forest is happier.",
-  "moral": "हर दिन एक अच्छा काम करो।"
+  "moral": "हर दिन एक अच्छा काम करो।",
+  "category": "H"
  },
  {
   "id": "s073",
@@ -852,7 +924,8 @@
   ],
   "guest": "",
   "plot": "Mithu asks why the sun hides behind clouds. Dadi explains clouds and sunlight, and they watch a rainbow appear.",
-  "moral": "प्रकृति के रंगों को पहचानो।"
+  "moral": "प्रकृति के रंगों को पहचानो।",
+  "category": "N"
  },
  {
   "id": "s074",
@@ -864,7 +937,8 @@
   ],
   "guest": "",
   "plot": "Rani teaches shapes using the forest: round mango, triangle leaf, square stone, and the friends find shapes everywhere.",
-  "moral": "चारों ओर देखो, सीखने को बहुत कुछ है।"
+  "moral": "चारों ओर देखो, सीखने को बहुत कुछ है।",
+  "category": "L"
  },
  {
   "id": "s075",
@@ -876,7 +950,8 @@
   ],
   "guest": "",
   "plot": "Bholu says he is sick to skip school, then misses the fun picnic the class goes on. He decides not to make false excuses again.",
-  "moral": "बहाने बनाने से नुक़सान होता है।"
+  "moral": "बहाने बनाने से नुक़सान होता है।",
+  "category": "H"
  },
  {
   "id": "s076",
@@ -887,7 +962,8 @@
   ],
   "guest": "",
   "plot": "Chintu catches a cold. Golu brings him soup, reads him a story and keeps him company until he feels better.",
-  "moral": "बीमार दोस्त का साथ दो।"
+  "moral": "बीमार दोस्त का साथ दो।",
+  "category": "F"
  },
  {
   "id": "s077",
@@ -901,7 +977,8 @@
   ],
   "guest": "",
   "plot": "Mithu starts a band. Golu's trunk trumpets, Bholu drums on a log, Rani shakes seed pods and Chintu rings a bell; together they make music.",
-  "moral": "सबके अलग गुण मिलकर कमाल करते हैं।"
+  "moral": "सबके अलग गुण मिलकर कमाल करते हैं।",
+  "category": "F"
  },
  {
   "id": "s078",
@@ -912,7 +989,8 @@
   ],
   "guest": "",
   "plot": "Chintu dreams of becoming a scientist. Others laugh because he is small, but Dadi encourages him, and he invents a seed-planting cart.",
-  "moral": "बड़े सपने देखो और मेहनत करो।"
+  "moral": "बड़े सपने देखो और मेहनत करो।",
+  "category": "C"
  },
  {
   "id": "s079",
@@ -923,7 +1001,8 @@
   ],
   "guest": "",
   "plot": "Rani carries too many nuts and drops them all. Bholu helps her make two trips, and she learns not to rush.",
-  "moral": "जल्दबाज़ी में काम बिगड़ता है।"
+  "moral": "जल्दबाज़ी में काम बिगड़ता है।",
+  "category": "C"
  },
  {
   "id": "s080",
@@ -936,7 +1015,8 @@
   ],
   "guest": "",
   "plot": "Bored friends ask Dadi what she played as a child. She teaches them gilli-danda, kho-kho and lattu, and they have the best day.",
-  "moral": "पुराने खेलों में भी बहुत मज़ा है।"
+  "moral": "पुराने खेलों में भी बहुत मज़ा है।",
+  "category": "L"
  },
  {
   "id": "s081",
@@ -948,7 +1028,8 @@
   ],
   "guest": "",
   "plot": "Golu can't stop hiccuping. The friends try funny tricks until Dadi suggests slow sips of water, and everyone laughs together.",
-  "moral": "हँसी से हर मुश्किल हल्की हो जाती है।"
+  "moral": "हँसी से हर मुश्किल हल्की हो जाती है।",
+  "category": "F"
  },
  {
   "id": "s082",
@@ -959,7 +1040,8 @@
   ],
   "guest": "",
   "plot": "Bholu climbs to peek into a bird's nest and scares the mother bird. Mithu teaches him to watch quietly from far away.",
-  "moral": "जीवों के घर का सम्मान करो।"
+  "moral": "जीवों के घर का सम्मान करो।",
+  "category": "N"
  },
  {
   "id": "s083",
@@ -971,7 +1053,8 @@
   ],
   "guest": "",
   "plot": "Chintu gets one chocolate and four friends want some. He breaks it into five tiny pieces, and they learn about fractions with a smile.",
-  "moral": "बाँटकर खाओ, बराबर बाँटो।"
+  "moral": "बाँटकर खाओ, बराबर बाँटो।",
+  "category": "F"
  },
  {
   "id": "s084",
@@ -982,7 +1065,8 @@
   ],
   "guest": "",
   "plot": "Mithu shouts all the time and Dadi can't rest. He learns inside voice and outside voice through a fun game.",
-  "moral": "जगह के हिसाब से धीरे या ज़ोर से बोलो।"
+  "moral": "जगह के हिसाब से धीरे या ज़ोर से बोलो।",
+  "category": "H"
  },
  {
   "id": "s085",
@@ -993,7 +1077,8 @@
   ],
   "guest": "",
   "plot": "Rani wins the drawing competition but sees Chintu is sad. She praises his drawing and puts both on the school wall.",
-  "moral": "जीत में विनम्र रहो।"
+  "moral": "जीत में विनम्र रहो।",
+  "category": "H"
  },
  {
   "id": "s086",
@@ -1005,7 +1090,8 @@
   ],
   "guest": "",
   "plot": "Golu loses one slipper every morning. The friends help him make a 'shoe home' corner, and he learns to keep things in place.",
-  "moral": "चीज़ें जगह पर रखो तो खोती नहीं।"
+  "moral": "चीज़ें जगह पर रखो तो खोती नहीं।",
+  "category": "G"
  },
  {
   "id": "s087",
@@ -1016,7 +1102,8 @@
   ],
   "guest": "Halwai Bhalu, a bear who runs the sweet shop",
   "plot": "Halwai Bhalu gives Bholu extra change by mistake. Bholu walks back to return it, and Halwai Bhalu rewards his honesty with a smile and a laddoo.",
-  "moral": "ईमानदारी सबसे बड़ा गुण है।"
+  "moral": "ईमानदारी सबसे बड़ा गुण है।",
+  "category": "H"
  },
  {
   "id": "s088",
@@ -1027,7 +1114,8 @@
   ],
   "guest": "Jugnu, a little firefly who glows at night",
   "plot": "Lost in the evening forest, Chintu and Golu meet Jugnu, who lights their path home. They learn to always go home before dark.",
-  "moral": "अँधेरा होने से पहले घर लौटो।"
+  "moral": "अँधेरा होने से पहले घर लौटो।",
+  "category": "S"
  },
  {
   "id": "s089",
@@ -1038,7 +1126,8 @@
   ],
   "guest": "",
   "plot": "Mithu forgets to water his tulsi plant and it droops. With Rani's help he nurses it back and learns to care every day.",
-  "moral": "जिसकी ज़िम्मेदारी लो, उसे निभाओ।"
+  "moral": "जिसकी ज़िम्मेदारी लो, उसे निभाओ।",
+  "category": "H"
  },
  {
   "id": "s090",
@@ -1050,7 +1139,8 @@
   ],
   "guest": "",
   "plot": "Rani thinks Golu's big house is better than her little hole in the tree. Visiting each other, they find every home is special.",
-  "moral": "अपनी चीज़ों से संतुष्ट रहो।"
+  "moral": "अपनी चीज़ों से संतुष्ट रहो।",
+  "category": "H"
  },
  {
   "id": "s091",
@@ -1062,7 +1152,8 @@
   ],
   "guest": "",
   "plot": "Bholu thinks he can't draw. Dadi tells him there is no wrong drawing, and he makes a colourful, wobbly, wonderful picture of his friends.",
-  "moral": "कला में हर कोशिश सुंदर होती है।"
+  "moral": "कला में हर कोशिश सुंदर होती है।",
+  "category": "C"
  },
  {
   "id": "s092",
@@ -1073,7 +1164,8 @@
   ],
   "guest": "Tarru, a jumpy little frog",
   "plot": "Golu and Chintu meet Tarru the frog and learn how a tadpole grows into a frog, visiting the pond every week.",
-  "moral": "प्रकृति को ध्यान से देखो, बहुत कुछ सीखोगे।"
+  "moral": "प्रकृति को ध्यान से देखो, बहुत कुछ सीखोगे।",
+  "category": "N"
  },
  {
   "id": "s093",
@@ -1084,7 +1176,8 @@
   ],
   "guest": "",
   "plot": "Chintu insists he knows the way to the mela and gets them lost. Rani reads the signboards, and Chintu learns to ask and listen.",
-  "moral": "ग़लत हो तो मान लो।"
+  "moral": "ग़लत हो तो मान लो।",
+  "category": "H"
  },
  {
   "id": "s094",
@@ -1096,7 +1189,8 @@
   ],
   "guest": "",
   "plot": "Mithu teaches Dadi to video call her grandchildren, while Dadi teaches him to put the phone down and play outside too.",
-  "moral": "स्क्रीन कम, खेल ज़्यादा।"
+  "moral": "स्क्रीन कम, खेल ज़्यादा।",
+  "category": "G"
  },
  {
   "id": "s095",
@@ -1107,7 +1201,8 @@
   ],
   "guest": "",
   "plot": "Mithu promises to help Golu but forgets to come. Golu is hurt; Mithu apologises and keeps his next promise.",
-  "moral": "जो वादा करो, उसे निभाओ।"
+  "moral": "जो वादा करो, उसे निभाओ।",
+  "category": "H"
  },
  {
   "id": "s096",
@@ -1118,7 +1213,8 @@
   ],
   "guest": "Madhu, a busy honeybee",
   "plot": "Bholu wants to steal honey and gets chased by bees. Madhu explains how hard bees work, and Bholu helps plant flowers for them.",
-  "moral": "हर जीव की मेहनत का सम्मान करो।"
+  "moral": "हर जीव की मेहनत का सम्मान करो।",
+  "category": "N"
  },
  {
   "id": "s097",
@@ -1129,7 +1225,8 @@
   ],
   "guest": "",
   "plot": "Golu dreams of flying like Mithu. Rani reminds him he can do things birds can't, like lifting logs for the bridge.",
-  "moral": "जैसे हो, वैसे ही खास हो।"
+  "moral": "जैसे हो, वैसे ही खास हो।",
+  "category": "C"
  },
  {
   "id": "s098",
@@ -1141,7 +1238,8 @@
   ],
   "guest": "",
   "plot": "Chintu sets up a pretend vegetable shop. Friends learn to count coins and say the names of vegetables in a fun market game.",
-  "moral": "खेल-खेल में हिसाब सीखो।"
+  "moral": "खेल-खेल में हिसाब सीखो।",
+  "category": "L"
  },
  {
   "id": "s099",
@@ -1153,7 +1251,8 @@
   ],
   "guest": "",
   "plot": "Dadi teaches the friends what to do if the ground shakes: drop, cover and hold under a strong table, then go to an open space.",
-  "moral": "सुरक्षा के नियम याद रखो।"
+  "moral": "सुरक्षा के नियम याद रखो।",
+  "category": "S"
  },
  {
   "id": "s100",
@@ -1168,7 +1267,8 @@
   ],
   "guest": "",
   "plot": "A storm knocks down the banyan swing. Everyone helps rebuild it, and Dadi says the forest is strong because the friends are together.",
-  "moral": "एकता में ताक़त है।"
+  "moral": "एकता में ताक़त है।",
+  "category": "F"
  },
  {
   "id": "s101",
@@ -1180,7 +1280,8 @@
   ],
   "guest": "",
   "plot": "Golu keeps missing the ball and wants to quit. The team cheers him on, he practises, and in the last over he hits a big shot.",
-  "moral": "हार से मत डरो, कोशिश करते रहो।"
+  "moral": "हार से मत डरो, कोशिश करते रहो।",
+  "category": "C"
  },
  {
   "id": "s102",
@@ -1191,7 +1292,8 @@
   ],
   "guest": "",
   "plot": "Mithu thinks his reflection in the pond is another parrot copying him. Rani explains reflections and they play a mirror game.",
-  "moral": "जिज्ञासा से ज्ञान बढ़ता है।"
+  "moral": "जिज्ञासा से ज्ञान बढ़ता है।",
+  "category": "L"
  },
  {
   "id": "s103",
@@ -1202,7 +1304,8 @@
   ],
   "guest": "",
   "plot": "Chintu leaves the lights and fan on in an empty room. Dadi explains electricity comes from hard work, and he becomes the 'switch-off hero'.",
-  "moral": "बिजली बचाओ।"
+  "moral": "बिजली बचाओ।",
+  "category": "N"
  },
  {
   "id": "s104",
@@ -1213,7 +1316,8 @@
   ],
   "guest": "Chunmun, a little squirrel who uses a crutch",
   "plot": "Chunmun can't run as fast because of her hurt leg. Rani invents a game everyone can play together, and Chunmun wins it.",
-  "moral": "हर किसी को खेल में शामिल करो।"
+  "moral": "हर किसी को खेल में शामिल करो।",
+  "category": "F"
  },
  {
   "id": "s105",
@@ -1225,7 +1329,8 @@
   ],
   "guest": "",
   "plot": "Bholu bangs the dholak loudly during Dadi's nap time. He learns there's a time for music, and plays for everyone in the evening.",
-  "moral": "दूसरों के आराम का ध्यान रखो।"
+  "moral": "दूसरों के आराम का ध्यान रखो।",
+  "category": "H"
  },
  {
   "id": "s106",
@@ -1236,7 +1341,8 @@
   ],
   "guest": "",
   "plot": "Bholu asks Golu to help him break a neighbour's window as a prank. Golu says a firm no, and Bholu thinks again.",
-  "moral": "ग़लत काम को ना कहना सीखो।"
+  "moral": "ग़लत काम को ना कहना सीखो।",
+  "category": "S"
  },
  {
   "id": "s107",
@@ -1248,7 +1354,8 @@
   ],
   "guest": "",
   "plot": "Dadi teaches Chintu and Rani to make simple, safe lemon water and fruit chaat, and why we wash hands before cooking.",
-  "moral": "खाने से पहले हाथ धोओ।"
+  "moral": "खाने से पहले हाथ धोओ।",
+  "category": "G"
  },
  {
   "id": "s108",
@@ -1259,7 +1366,8 @@
   ],
   "guest": "",
   "plot": "Mithu learns about air by blowing balloons, making a balloon rocket on a string with Chintu.",
-  "moral": "विज्ञान मज़ेदार है।"
+  "moral": "विज्ञान मज़ेदार है।",
+  "category": "L"
  },
  {
   "id": "s109",
@@ -1271,7 +1379,8 @@
   ],
   "guest": "",
   "plot": "A new kid offers Chintu toys if he stops playing with Golu. Chintu chooses his true friend over shiny toys.",
-  "moral": "सच्चे दोस्त की कद्र करो।"
+  "moral": "सच्चे दोस्त की कद्र करो।",
+  "category": "F"
  },
  {
   "id": "s110",
@@ -1283,7 +1392,8 @@
   ],
   "guest": "",
   "plot": "Rani designs a tree house. Golu lifts planks, Bholu climbs to fix the roof, and they make sure it is safe before playing.",
-  "moral": "पहले सुरक्षा, फिर मस्ती।"
+  "moral": "पहले सुरक्षा, फिर मस्ती।",
+  "category": "S"
  },
  {
   "id": "s111",
@@ -1294,7 +1404,8 @@
   ],
   "guest": "",
   "plot": "Bholu finds a lost purse and is tempted to keep it. Dadi helps him think how the owner feels, and he returns it.",
-  "moral": "दूसरों की खोई चीज़ लौटाओ।"
+  "moral": "दूसरों की खोई चीज़ लौटाओ।",
+  "category": "H"
  },
  {
   "id": "s112",
@@ -1306,7 +1417,8 @@
   ],
   "guest": "",
   "plot": "After rain, the friends name the seven colours of the rainbow and paint their own rainbow wall.",
-  "moral": "हर रंग की अपनी सुंदरता है।"
+  "moral": "हर रंग की अपनी सुंदरता है।",
+  "category": "L"
  },
  {
   "id": "s113",
@@ -1317,7 +1429,8 @@
   ],
   "guest": "",
   "plot": "Mithu refuses to wear his warm muffler and catches a cold. Next winter he wraps up without being told.",
-  "moral": "बड़ों की बात मानो।"
+  "moral": "बड़ों की बात मानो।",
+  "category": "H"
  },
  {
   "id": "s114",
@@ -1328,7 +1441,8 @@
   ],
   "guest": "",
   "plot": "Chintu learns addition by collecting jamuns: two plus three makes five, and they share them at the end.",
-  "moral": "गिनती रोज़ के काम आती है।"
+  "moral": "गिनती रोज़ के काम आती है।",
+  "category": "L"
  },
  {
   "id": "s115",
@@ -1340,7 +1454,8 @@
   ],
   "guest": "Ramu Kisan, a hard-working farmer goat",
   "plot": "Dadi tells the story of Ramu Kisan who worked through sun and rain, and the friends visit a farm to see where food comes from.",
-  "moral": "किसान का सम्मान करो, खाना बर्बाद मत करो।"
+  "moral": "किसान का सम्मान करो, खाना बर्बाद मत करो।",
+  "category": "N"
  },
  {
   "id": "s116",
@@ -1351,7 +1466,8 @@
   ],
   "guest": "",
   "plot": "Bholu loses a race to Golu and accuses him of cheating. Later he admits Golu won fairly, and they shake hands.",
-  "moral": "हार को खुशी से स्वीकार करो।"
+  "moral": "हार को खुशी से स्वीकार करो।",
+  "category": "C"
  },
  {
   "id": "s117",
@@ -1362,7 +1478,8 @@
   ],
   "guest": "",
   "plot": "Golu is asked to look after baby birds for a day. He takes it seriously and learns how much care parents give.",
-  "moral": "ज़िम्मेदारी निभाने से हम बड़े बनते हैं।"
+  "moral": "ज़िम्मेदारी निभाने से हम बड़े बनते हैं।",
+  "category": "H"
  },
  {
   "id": "s118",
@@ -1374,7 +1491,8 @@
   ],
   "guest": "",
   "plot": "Rani plays doctor and explains that vaccines and check-ups keep us healthy, while gently checking Bholu's 'pretend fever'.",
-  "moral": "डॉक्टर हमारे दोस्त हैं।"
+  "moral": "डॉक्टर हमारे दोस्त हैं।",
+  "category": "G"
  },
  {
   "id": "s119",
@@ -1386,7 +1504,8 @@
   ],
   "guest": "",
   "plot": "On a trip to the town, Mithu explains red, yellow and green lights, and they make a traffic-light game in the forest.",
-  "moral": "ट्रैफ़िक नियम मानो।"
+  "moral": "ट्रैफ़िक नियम मानो।",
+  "category": "S"
  },
  {
   "id": "s120",
@@ -1397,7 +1516,8 @@
   ],
   "guest": "",
   "plot": "When Golu gets a thorn in his foot and cries, tiny Chintu stays calm, removes it carefully and runs for Dadi's ointment.",
-  "moral": "मुश्किल में घबराओ मत।"
+  "moral": "मुश्किल में घबराओ मत।",
+  "category": "C"
  },
  {
   "id": "s121",
@@ -1408,7 +1528,8 @@
   ],
   "guest": "",
   "plot": "Bholu wants to play all day. Rani helps him make a timetable with play time and study time, and he does both happily.",
-  "moral": "हर काम का समय तय करो।"
+  "moral": "हर काम का समय तय करो।",
+  "category": "G"
  },
  {
   "id": "s122",
@@ -1419,7 +1540,8 @@
   ],
   "guest": "",
   "plot": "Golu boasts about being the biggest. When he can't reach a tiny lost ring in a crack, little Mithu helps, and Golu learns humility.",
-  "moral": "घमंड मत करो।"
+  "moral": "घमंड मत करो।",
+  "category": "H"
  },
  {
   "id": "s123",
@@ -1431,7 +1553,8 @@
   ],
   "guest": "",
   "plot": "Dadi shows the friends the Saptarishi stars and the pole star, and how travellers used stars to find the way.",
-  "moral": "आसमान में भी सीखने को बहुत कुछ है।"
+  "moral": "आसमान में भी सीखने को बहुत कुछ है।",
+  "category": "L"
  },
  {
   "id": "s124",
@@ -1442,7 +1565,8 @@
   ],
   "guest": "Bunty, a little rabbit stuck behind a fallen branch",
   "plot": "Mithu spots Bunty stuck behind a fallen branch and flies to call Golu, who lifts it. Bunty's mother thanks them.",
-  "moral": "मदद के लिए दूसरों को भी बुलाओ।"
+  "moral": "मदद के लिए दूसरों को भी बुलाओ।",
+  "category": "F"
  },
  {
   "id": "s125",
@@ -1453,7 +1577,8 @@
   ],
   "guest": "",
   "plot": "Chintu asks why Dadi's hair is white. Dadi explains growing old, and Chintu promises to always help her.",
-  "moral": "बुज़ुर्गों से प्यार करो।"
+  "moral": "बुज़ुर्गों से प्यार करो।",
+  "category": "H"
  },
  {
   "id": "s126",
@@ -1465,7 +1590,8 @@
   ],
   "guest": "",
   "plot": "Rani is upset nobody liked her idea. Instead of sulking, she explains it calmly, and the friends love it.",
-  "moral": "अपनी बात शांति से कहो।"
+  "moral": "अपनी बात शांति से कहो।",
+  "category": "H"
  },
  {
   "id": "s127",
@@ -1476,7 +1602,8 @@
   ],
   "guest": "",
   "plot": "Bholu gets bored with everything quickly. Dadi helps him stick with gardening for a month, and he grows his first tomato.",
-  "moral": "किसी काम को पूरा करके देखो।"
+  "moral": "किसी काम को पूरा करके देखो।",
+  "category": "C"
  },
  {
   "id": "s128",
@@ -1488,7 +1615,8 @@
   ],
   "guest": "",
   "plot": "Golu goes for a morning walk and discovers dew drops, bird songs and sunrise colours. Friends join him for morning walks.",
-  "moral": "सुबह की सैर सेहत के लिए अच्छी है।"
+  "moral": "सुबह की सैर सेहत के लिए अच्छी है।",
+  "category": "G"
  },
  {
   "id": "s129",
@@ -1499,7 +1627,8 @@
   ],
   "guest": "",
   "plot": "Mithu and Rani make a rangoli with flowers and rice at Dadi's door. Rain spoils it; they smile and make an even better one.",
-  "moral": "बिगड़ जाए तो फिर से बनाओ।"
+  "moral": "बिगड़ जाए तो फिर से बनाओ।",
+  "category": "C"
  },
  {
   "id": "s130",
@@ -1510,7 +1639,8 @@
   ],
   "guest": "",
   "plot": "Chintu's school bag is too heavy with toys. Golu helps him pack only what he needs, and Chintu learns to plan the night before.",
-  "moral": "पहले से तैयारी करो।"
+  "moral": "पहले से तैयारी करो।",
+  "category": "G"
  },
  {
   "id": "s131",
@@ -1522,7 +1652,8 @@
   ],
   "guest": "",
   "plot": "Dadi teaches the friends to make clay toys. Bholu's breaks, but he learns to shape it slowly, and makes a little elephant like Golu.",
-  "moral": "धीरज से हर हुनर आता है।"
+  "moral": "धीरज से हर हुनर आता है।",
+  "category": "C"
  },
  {
   "id": "s132",
@@ -1534,7 +1665,8 @@
   ],
   "guest": "",
   "plot": "Bholu's milk tooth falls out and he gets scared. Dadi explains a new strong tooth will grow, and the friends celebrate.",
-  "moral": "बदलाव से मत डरो।"
+  "moral": "बदलाव से मत डरो।",
+  "category": "C"
  },
  {
   "id": "s133",
@@ -1546,7 +1678,8 @@
   ],
   "guest": "",
   "plot": "Golu is too heavy for the small swing. Instead of feeling bad, he pushes his friends and laughs the loudest.",
-  "moral": "दूसरों की खुशी में भी खुशी है।"
+  "moral": "दूसरों की खुशी में भी खुशी है।",
+  "category": "F"
  },
  {
   "id": "s134",
@@ -1558,7 +1691,8 @@
   ],
   "guest": "",
   "plot": "Mithu learns English words for fruits from a traveller and teaches them: mango is aam, banana is kela, in a fun song.",
-  "moral": "नई भाषा सीखना मज़ेदार है।"
+  "moral": "नई भाषा सीखना मज़ेदार है।",
+  "category": "L"
  },
  {
   "id": "s135",
@@ -1569,7 +1703,8 @@
   ],
   "guest": "",
   "plot": "Chintu wants dinner right now and makes a fuss. Dadi gives him a small job helping in the kitchen, and the wait flies by.",
-  "moral": "इंतज़ार करना भी एक हुनर है।"
+  "moral": "इंतज़ार करना भी एक हुनर है।",
+  "category": "C"
  },
  {
   "id": "s136",
@@ -1581,7 +1716,8 @@
   ],
   "guest": "",
   "plot": "Woodcutters plan to cut the old banyan tree. Rani and friends show how many creatures live in it, and the tree is saved.",
-  "moral": "पेड़ हमारे घर हैं।"
+  "moral": "पेड़ हमारे घर हैं।",
+  "category": "N"
  },
  {
   "id": "s137",
@@ -1592,7 +1728,8 @@
   ],
   "guest": "",
   "plot": "Bholu's room is a mess and he can't find his ball. Mithu turns tidying into a race, and the room sparkles.",
-  "moral": "सफ़ाई को खेल बना लो।"
+  "moral": "सफ़ाई को खेल बना लो।",
+  "category": "G"
  },
  {
   "id": "s138",
@@ -1604,7 +1741,8 @@
   ],
   "guest": "",
   "plot": "The village well dries up. Golu remembers Dadi's lesson about rainwater, and the friends dig a small pond to save the next rain.",
-  "moral": "आज की बचत कल काम आती है।"
+  "moral": "आज की बचत कल काम आती है।",
+  "category": "G"
  },
  {
   "id": "s139",
@@ -1616,7 +1754,8 @@
   ],
   "guest": "",
   "plot": "Mithu wants a cap like Golu's and copies everyone. Friends help him find his own style, his purple bow tie.",
-  "moral": "खुद जैसे बनो।"
+  "moral": "खुद जैसे बनो।",
+  "category": "C"
  },
  {
   "id": "s140",
@@ -1627,7 +1766,8 @@
   ],
   "guest": "",
   "plot": "Chintu throws away half his food. Rani shows him how many hands grew it, and they share leftovers with hungry birds.",
-  "moral": "खाना बर्बाद मत करो।"
+  "moral": "खाना बर्बाद मत करो।",
+  "category": "N"
  },
  {
   "id": "s141",
@@ -1640,7 +1780,8 @@
   ],
   "guest": "",
   "plot": "Dadi opens her old trunk of memories: her school slate, a first coin, a photo. The friends learn about how life used to be.",
-  "moral": "अपनी विरासत को जानो।"
+  "moral": "अपनी विरासत को जानो।",
+  "category": "L"
  },
  {
   "id": "s142",
@@ -1651,7 +1792,8 @@
   ],
   "guest": "Guest teacher Mor Madam, an elegant peacock",
   "plot": "Bholu forgets to greet the new teacher, Mor Madam. Rani shows how a warm namaste makes a great first impression.",
-  "moral": "बड़ों का अभिवादन करो।"
+  "moral": "बड़ों का अभिवादन करो।",
+  "category": "H"
  },
  {
   "id": "s143",
@@ -1662,7 +1804,8 @@
   ],
   "guest": "",
   "plot": "Bholu is home alone and someone knocks. He remembers not to open the door to strangers and calls Dadi on the phone.",
-  "moral": "अकेले हो तो अजनबी के लिए दरवाज़ा मत खोलो।"
+  "moral": "अकेले हो तो अजनबी के लिए दरवाज़ा मत खोलो।",
+  "category": "S"
  },
  {
   "id": "s144",
@@ -1674,7 +1817,8 @@
   ],
   "guest": "",
   "plot": "Golu's giant sneeze blows Mithu's feathers everywhere. Everyone learns to cover sneezes with an elbow.",
-  "moral": "छींकते समय मुँह ढको।"
+  "moral": "छींकते समय मुँह ढको।",
+  "category": "G"
  },
  {
   "id": "s145",
@@ -1685,7 +1829,8 @@
   ],
   "guest": "",
   "plot": "On Sharad Purnima night, Dadi makes kheer and tells Mithu about the brightest full moon of the year.",
-  "moral": "त्योहारों के पीछे की कहानी जानो।"
+  "moral": "त्योहारों के पीछे की कहानी जानो।",
+  "category": "L"
  },
  {
   "id": "s146",
@@ -1696,7 +1841,8 @@
   ],
   "guest": "",
   "plot": "Chintu learns to search for answers on the school computer with Rani, and both learn to ask a grown-up before clicking unknown things.",
-  "moral": "इंटरनेट पर सावधान रहो।"
+  "moral": "इंटरनेट पर सावधान रहो।",
+  "category": "S"
  },
  {
   "id": "s147",
@@ -1708,7 +1854,8 @@
   ],
   "guest": "",
   "plot": "Rani finishes her project early, while Bholu waits till the last night and panics. Next time they plan together.",
-  "moral": "काम को कल पर मत टालो।"
+  "moral": "काम को कल पर मत टालो।",
+  "category": "G"
  },
  {
   "id": "s148",
@@ -1720,7 +1867,8 @@
   ],
   "guest": "",
   "plot": "Bholu has the last banana and a hungry baby monkey looks at it. He gives it away and feels warm inside.",
-  "moral": "देने में भी खुशी है।"
+  "moral": "देने में भी खुशी है।",
+  "category": "F"
  },
  {
   "id": "s149",
@@ -1732,7 +1880,8 @@
   ],
   "guest": "",
   "plot": "Golu makes thank-you cards for everyone who helps the forest: the postman, the doctor, the teacher and the farmer.",
-  "moral": "धन्यवाद कहना सीखो।"
+  "moral": "धन्यवाद कहना सीखो।",
+  "category": "H"
  },
  {
   "id": "s150",
@@ -1747,6 +1896,7 @@
   ],
   "guest": "",
   "plot": "The friends organise a forest fair with games for everyone, and the money they collect buys books for the little school.",
-  "moral": "मिलकर अच्छा काम करो।"
+  "moral": "मिलकर अच्छा काम करो।",
+  "category": "F"
  }
 ]

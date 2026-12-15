@@ -161,7 +161,41 @@ def set_channel_seo(cfg, log):
     c["keywords"] = " ".join(f'"{k}"' if " " in k else k for k in want["keywords"])
     c["country"] = want["country"]
     c["defaultLanguage"] = want["default_language"]
+    from googleapiclient.http import MediaFileUpload
+    banner = ROOT / "assets" / "banner.png"
+    if banner.exists():
+        try:
+            url = yt.channelBanners().insert(media_body=MediaFileUpload(str(banner), mimetype="image/png")).execute()["url"]
+            b.setdefault("image", {})["bannerExternalUrl"] = url
+            log.info("  banner upload ✓")
+        except Exception as e:
+            log.info(f"  banner नहीं हुआ: {str(e)[:200]}")
     yt.channels().update(part="brandingSettings", body={"id": ch["id"], "brandingSettings": b}).execute()
+    wm = ROOT / "assets" / "watermark.png"
+    if wm.exists():
+        try:
+            yt.watermarks().set(channelId=ch["id"], media_body=MediaFileUpload(str(wm), mimetype="image/png"), body={
+                "timing": {"type": "offsetFromStart", "offsetMs": "0"},
+                "position": {"type": "corner", "cornerPosition": "bottomRight"},
+                "targetChannelId": ch["id"]}).execute()
+            log.info("  watermark ✓")
+        except Exception as e:
+            log.info(f"  watermark नहीं हुआ: {str(e)[:200]}")
+    try:
+        state = json.loads((ROOT / "state.json").read_text(encoding="utf-8"))
+        have = {pid for sec in yt.channelSections().list(part="contentDetails", mine=True).execute().get("items", [])
+                for pid in sec.get("contentDetails", {}).get("playlists", [])}
+        order = [cfg["playlist_title"]] + [f"{v} | {cfg['channel_name']}" for v in cfg["categories"].values()]
+        for title in order:
+            pid = state.get("playlists", {}).get(title)
+            if not pid or pid in have:
+                continue
+            yt.channelSections().insert(part="snippet,contentDetails", body={
+                "snippet": {"type": "singlePlaylist", "style": "horizontalRow"},
+                "contentDetails": {"playlists": [pid]}}).execute()
+            log.info(f"  Home tab section ✓ {title}")
+    except Exception as e:
+        log.info(f"  Home tab sections नहीं हुए: {str(e)[:200]}")
     got = yt.channels().list(part="brandingSettings,snippet", mine=True).execute()["items"][0]
     gc = got["brandingSettings"]["channel"]
     log.info(f"✅ channel: {got['snippet']['title']} ({got['snippet'].get('customUrl', '')})")

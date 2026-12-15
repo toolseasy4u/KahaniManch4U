@@ -4,9 +4,49 @@
       "title": "गोलू का बड़ा दिल 🐘 | माफ़ी माँगने की सीख | हिंदी कहानी",
       "made": "2026-12-15",
       "video_id": "d01WYH4yfWs",
-      "privacy": "public"
+      "privacy": "public",
+      "playlists_ok": true
+    },
+    "s002": {
+      "title": "मीठू का गाना 🦜 | डर को कैसे भगाएँ | हिंदी कहानी",
+      "made": "2026-12-15",
+      "category": "C",
+      "video_id": "g2KW5BTKjEM",
+      "privacy": "public",
+      "playlists_ok": true
+    },
+    "s003": {
+      "title": "भोलू और आम का पेड़ 🥭 | धैर्य का मीठा फल | हिंदी कहानी",
+      "made": "2026-12-15",
+      "category": "C",
+      "video_id": "FZcvzA1j_rE",
+      "privacy": "public",
+      "playlists_ok": true
+    },
+    "s004": {
+      "title": "रानी की बचत गुल्लक 🐿️ | बचत की सीख | हिंदी कहानी",
+      "made": "2026-12-15",
+      "category": "G",
+      "video_id": "3d0e9_34sek",
+      "privacy": "public",
+      "playlists_ok": true
+    },
+    "s005": {
+      "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
+      "made": "2026-12-15",
+      "category": "L",
+      "video_id": "mTRjSNH_vPE",
+      "privacy": "public",
+      "playlists_ok": true
     }
   },
-  "last_success": 1797327750.5326076,
-  "playlist_id": "PLRRSJ1J2pLvc"
+  "last_success": 1797329623.7406895,
+  "playlists": {
+    "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
+    "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
+    "हिम्मत और मेहनत की कहानियाँ | KahaniManch4U": "PLSw9Y41QbVKs",
+    "अच्छी आदतें और सेहत की कहानियाँ | KahaniManch4U": "PLOa5nfjih_PI",
+    "सीखो और जानो कहानियाँ | KahaniManch4U": "PLTTRQIyVe-U4"
+  },
+  "backlog": 11
 }

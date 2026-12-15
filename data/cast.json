@@ -2,11 +2,185 @@
   "world": "Hariyali Van, a bright, friendly forest village in India with a big banyan tree (the meeting place), a small river with stepping stones, a mango orchard, a little school under a neem tree, and colourful mud houses with rangoli at the doors.",
   "art_style": "Original 2D children's cartoon, soft rounded shapes, thick clean outlines, bright cheerful pastel colours, warm sunlight, simple painted backgrounds, big expressive eyes, friendly faces, Indian countryside details, storybook look, no text or letters in the image, 16:9 wide frame, safe and gentle for toddlers.",
   "characters": {
-    "chintu": {"name": "Chintu Chooha", "hindi": "चिंटू चूहा", "look": "small curious grey mouse, big round pink ears, light-blue kurta with a yellow button, carries a tiny red satchel, round glasses pushed up on his head", "voice_note": "curious, fast talker, loves asking why"},
-    "golu": {"name": "Golu Haathi", "hindi": "गोलू हाथी", "look": "chubby baby elephant, soft light-grey skin, orange cap worn backwards, green shorts, tiny tusks, very kind smile", "voice_note": "gentle giant, slow and kind, sometimes clumsy"},
-    "mithu": {"name": "Mithu Tota", "hindi": "मीठू तोता", "look": "bright green parrot with a red beak and a yellow neck ring, wears a small purple bow tie, very expressive wings", "voice_note": "chatty, funny, loves songs and rhymes"},
-    "bholu": {"name": "Bholu Bandar", "hindi": "भोलू बंदर", "look": "playful brown monkey with a cream face, long curly tail, red-and-white striped T-shirt, always grinning", "voice_note": "naughty but good-hearted, learns lessons"},
-    "rani": {"name": "Rani Gilahri", "hindi": "रानी गिलहरी", "look": "smart little squirrel with a fluffy striped tail, pink frock with white dots, a small flower clipped behind one ear", "voice_note": "clever planner, helpful, a little bossy"},
-    "dadi": {"name": "Dadi Kachhua", "hindi": "दादी कछुआ", "look": "wise old grandmother tortoise with a moss-green patterned shell, round spectacles, a white shawl with a red border, walking stick", "voice_note": "warm, patient, tells the moral"}
+    "chintu": {
+      "name": "Chintu Chooha",
+      "hindi": "चिंटू चूहा",
+      "look": "small curious grey mouse, big round pink ears, light-blue kurta with a yellow button, carries a tiny red satchel, round glasses pushed up on his head",
+      "voice_note": "curious, fast talker, loves asking why"
+    },
+    "golu": {
+      "name": "Golu Haathi",
+      "hindi": "गोलू हाथी",
+      "look": "chubby baby elephant, soft light-grey skin, orange cap worn backwards, green shorts, tiny tusks, very kind smile",
+      "voice_note": "gentle giant, slow and kind, sometimes clumsy"
+    },
+    "mithu": {
+      "name": "Mithu Tota",
+      "hindi": "मीठू तोता",
+      "look": "bright green parrot with a red beak and a yellow neck ring, wears a small purple bow tie, very expressive wings",
+      "voice_note": "chatty, funny, loves songs and rhymes"
+    },
+    "bholu": {
+      "name": "Bholu Bandar",
+      "hindi": "भोलू बंदर",
+      "look": "playful brown monkey with a cream face, long curly tail, red-and-white striped T-shirt, always grinning",
+      "voice_note": "naughty but good-hearted, learns lessons"
+    },
+    "rani": {
+      "name": "Rani Gilahri",
+      "hindi": "रानी गिलहरी",
+      "look": "smart little squirrel with a fluffy striped tail, pink frock with white dots, a small flower clipped behind one ear",
+      "voice_note": "clever planner, helpful, a little bossy"
+    },
+    "dadi": {
+      "name": "Dadi Kachhua",
+      "hindi": "दादी कछुआ",
+      "look": "wise old grandmother tortoise with a moss-green patterned shell, round spectacles, a white shawl with a red border, walking stick",
+      "voice_note": "warm, patient, tells the moral"
+    },
+    "krishna": {
+      "name": "Bal Krishna",
+      "hindi": "बाल कृष्ण",
+      "look": "cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash",
+      "voice_note": "naughty, sweet, laughs a lot, calls everyone lovingly"
+    },
+    "yashoda": {
+      "name": "Maiya Yashoda",
+      "hindi": "माँ यशोदा",
+      "look": "kind young mother with warm brown skin in a simple orange saree with a green border, hair in a bun with white flowers, red bindi, gentle smile",
+      "voice_note": "loving, pretends to be strict but always forgives"
+    },
+    "krishna_raja": {
+      "name": "King Krishna of Dwarka",
+      "hindi": "राजा कृष्ण",
+      "look": "kind young king with soft blue skin, a golden crown with a peacock feather, yellow silk dhoti, golden ornaments, a flute at his waist, warm welcoming smile",
+      "voice_note": "warm, humble, emotional when meeting an old friend"
+    },
+    "sudama": {
+      "name": "Sudama",
+      "hindi": "सुदामा",
+      "look": "thin gentle man with warm brown skin, a simple patched white dhoti and shawl, a small sandal-paste tilak, carries a tiny cloth bundle of rice",
+      "voice_note": "shy, polite, very humble"
+    },
+    "ganesh": {
+      "name": "Bal Ganesh",
+      "hindi": "बाल गणेश",
+      "look": "chubby cheerful little boy with a small friendly elephant head and one short tusk, soft peach skin, yellow dhoti, red sash, tiny golden crown, two arms, often holding a round sweet modak",
+      "voice_note": "playful, wise beyond his age, loves modak"
+    },
+    "kartikeya": {
+      "name": "Kartikeya",
+      "hindi": "कार्तिकेय",
+      "look": "slim energetic boy with warm brown skin, small golden crown, red dhoti, a big friendly blue-green peacock he rides",
+      "voice_note": "quick, sporty, competitive but loving"
+    },
+    "shiv": {
+      "name": "Bhagwan Shiv",
+      "hindi": "भगवान शिव",
+      "look": "calm smiling father with pale blue-grey skin, hair in a tall bun with a little crescent moon and a tiny stream of water, light brown cloth, rudraksha bead necklace, a gentle trident standing beside him",
+      "voice_note": "calm, gentle, speaks slowly and kindly"
+    },
+    "parvati": {
+      "name": "Mata Parvati",
+      "hindi": "माता पार्वती",
+      "look": "kind mother with warm skin in a bright red saree with a golden border, golden ornaments, red bindi, flowers in her hair, loving smile",
+      "voice_note": "loving, fair, encouraging"
+    },
+    "chandra": {
+      "name": "Chandra Dev",
+      "hindi": "चंद्र देव",
+      "look": "friendly young moon spirit with a glowing pearly-white round face, silver-white clothes, sitting on a big shining crescent moon",
+      "voice_note": "proud at first, later sorry and kind"
+    },
+    "hanuman": {
+      "name": "Bal Hanuman",
+      "hindi": "बाल हनुमान",
+      "look": "cute little monkey boy with a soft reddish-orange face, golden-brown fur, a small golden crown, red dhoti, and a tiny golden toy mace",
+      "voice_note": "full of energy, brave, curious, very loving"
+    },
+    "anjana": {
+      "name": "Mata Anjana",
+      "hindi": "माता अंजना",
+      "look": "gentle mother with a kind monkey face and soft golden-brown fur, simple green saree, flowers in her hair",
+      "voice_note": "caring, a little worried, sweet"
+    },
+    "surya": {
+      "name": "Surya Dev",
+      "hindi": "सूर्य देव",
+      "look": "the friendly Sun: a big warm smiling golden face with soft glowing rays, riding a small golden chariot pulled by seven gentle white horses",
+      "voice_note": "warm, patient, laughs kindly"
+    },
+    "ram": {
+      "name": "Bhagwan Ram",
+      "hindi": "भगवान राम",
+      "look": "gentle young prince with soft blue-green skin, calm smile, golden crown, yellow dhoti and shawl, a bow on his shoulder",
+      "voice_note": "calm, kind, thankful to everyone"
+    },
+    "sita": {
+      "name": "Mata Sita",
+      "hindi": "माता सीता",
+      "look": "gentle young woman in a yellow-orange saree with a red border, golden ornaments, long braid with flowers, kind smile",
+      "voice_note": "soft-spoken, kind"
+    },
+    "lakshman": {
+      "name": "Lakshman",
+      "hindi": "लक्ष्मण",
+      "look": "young prince with warm light skin, golden crown, orange dhoti, a bow on his shoulder, loyal and alert",
+      "voice_note": "loyal, a little impatient, loving brother"
+    },
+    "shabri": {
+      "name": "Mata Shabri",
+      "hindi": "माता शबरी",
+      "look": "kind old woman with white hair in a bun, simple light-brown saree, wrinkled smiling face, carries a small leaf basket of red ber berries",
+      "voice_note": "sweet, emotional, full of devotion"
+    },
+    "gilahari": {
+      "name": "Nanhi Gilahari",
+      "hindi": "नन्ही गिलहरी",
+      "look": "small plain brown squirrel with a big bushy tail and bright eyes (no stripes on its back until Ram strokes it in the story)",
+      "voice_note": "tiny voice, eager, never gives up"
+    },
+    "prahlad": {
+      "name": "Bhakt Prahlad",
+      "hindi": "भक्त प्रह्लाद",
+      "look": "small calm boy with warm skin, a tilak on his forehead, white dhoti and orange shawl, often folds his hands in prayer, peaceful smile",
+      "voice_note": "calm, brave, always says Narayan's name"
+    },
+    "hiranyakashipu": {
+      "name": "King Hiranyakashipu",
+      "hindi": "राजा हिरण्यकशिपु",
+      "look": "proud cartoon king with a big curly moustache, tall golden crown, purple-and-gold robes, comical frowning face (never scary)",
+      "voice_note": "proud, loud, grumpy"
+    },
+    "dhruv": {
+      "name": "Dhruv",
+      "hindi": "ध्रुव",
+      "look": "small determined boy about five with a tilak, saffron dhoti, hair tied on top, big hopeful eyes",
+      "voice_note": "determined, sincere, patient"
+    },
+    "narad": {
+      "name": "Narad Muni",
+      "hindi": "नारद मुनि",
+      "look": "cheerful sage with a white beard and top-knot, saffron clothes, carries a veena (string instrument), floats on a little cloud",
+      "voice_note": "jolly, wise, often says नारायण नारायण"
+    },
+    "vishnu": {
+      "name": "Bhagwan Vishnu",
+      "hindi": "भगवान विष्णु",
+      "look": "calm smiling god with soft blue skin, golden crown, yellow silk dhoti, four arms holding a conch, a lotus, a golden disc and a mace, standing on a pink lotus",
+      "voice_note": "loving, calm, blesses gently"
+    },
+    "shravan": {
+      "name": "Shravan Kumar",
+      "hindi": "श्रवण कुमार",
+      "look": "kind young man with warm skin, simple white dhoti and orange gamchha, carries his old parents in two baskets hanging from a wooden pole on his shoulder",
+      "voice_note": "caring, cheerful, respectful"
+    },
+    "eklavya": {
+      "name": "Eklavya",
+      "hindi": "एकलव्य",
+      "look": "forest boy with warm brown skin, simple brown dhoti, a headband with one feather, a small bow and arrows for target practice",
+      "voice_note": "hardworking, humble, focused"
+    }
   }
 }

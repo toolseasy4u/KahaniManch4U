@@ -1898,5 +1898,191 @@
   "plot": "The friends organise a forest fair with games for everyone, and the money they collect buys books for the little school.",
   "moral": "मिलकर अच्छा काम करो।",
   "category": "F"
+ },
+ {
+  "id": "s151",
+  "title": "माखन चोर कान्हा",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "",
+  "plot": "Little Krishna and his friends quietly make a pyramid to reach the butter pot hanging from the roof; butter everywhere, the monkeys get some too. Maiya Yashoda catches him with butter on his face; he tries silly excuses, then says sorry with a big smile and she hugs him.",
+  "moral": "सच मान लो, माँ का प्यार हर गलती माफ़ कर देता है।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s152",
+  "title": "कान्हा और साफ़ यमुना",
+  "characters": [
+   "krishna"
+  ],
+  "guest": "Kaliya, a big five-headed river serpent drawn as a grumpy cartoon (never scary)",
+  "plot": "The Yamuna water near Gokul has turned dirty and the cows feel sick. Krishna jumps in, dances playfully on the grumpy serpent's heads to the sound of his flute until Kaliya agrees to leave and live in the sea. The river becomes clean and sparkling again.",
+  "moral": "नदी और पानी को साफ़ रखो।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s153",
+  "title": "गोवर्धन पर्वत",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "Indra Dev, the rain king on a white elephant in the clouds, drawn kindly",
+  "plot": "Heavy rain floods Gokul. Little Krishna lifts the Govardhan hill on his little finger like an umbrella and asks everyone to help hold it with their sticks. All the villagers and cows stay safe and dry together until the rain stops and Indra smiles and makes peace.",
+  "moral": "मिलकर रहें तो हर मुश्किल छोटी हो जाती है।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s154",
+  "title": "सुदामा और कृष्ण की दोस्ती",
+  "characters": [
+   "krishna_raja",
+   "sudama"
+  ],
+  "guest": "",
+  "plot": "Poor Sudama walks to Dwarka with a tiny bundle of rice for his childhood friend Krishna, feeling shy. King Krishna runs barefoot to hug him, washes his tired feet, happily eats the rice and they remember their school days. When Sudama returns home he finds his family happy and his hut a nice home.",
+  "moral": "सच्ची दोस्ती में अमीर-गरीब नहीं होता।",
+  "category": "D",
+  "world": "Gokul and the golden palace city of Dwarka by the sea, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s155",
+  "title": "गणेश जी की परिक्रमा",
+  "characters": [
+   "ganesh",
+   "kartikeya",
+   "shiv",
+   "parvati"
+  ],
+  "guest": "",
+  "plot": "Shiv-Parvati announce a race: whoever goes around the world three times first wins a special fruit. Kartikeya zooms off on his peacock. Ganesh on his little mouse thinks, then walks three times around his parents saying 'you are my whole world'. Kartikeya returns and happily agrees Ganesh was wise.",
+  "moral": "माता-पिता ही हमारी पूरी दुनिया हैं।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s156",
+  "title": "गणेश जी और चंदा मामा",
+  "characters": [
+   "ganesh",
+   "chandra"
+  ],
+  "guest": "",
+  "plot": "After a big modak feast Ganesh rides home on his little mouse at night, slips and his tummy bounces; the Moon laughs at him. Ganesh gently teaches the Moon that laughing at someone hurts. The Moon says sorry and they become friends; that is why the moon grows small and big again.",
+  "moral": "किसी का मज़ाक मत उड़ाओ।",
+  "category": "D",
+  "world": "Mount Kailash and the starry night sky with a big glowing moon, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s157",
+  "title": "बाल हनुमान और सूरज",
+  "characters": [
+   "hanuman",
+   "anjana",
+   "surya"
+  ],
+  "guest": "",
+  "plot": "Hungry little Hanuman sees the bright morning sun and thinks it is a big ripe mango. He flies higher and higher towards it, the clouds and birds are amazed. Surya Dev laughs kindly and tells him he is the sun, not a fruit. Mata Anjana hugs him and explains to listen to elders before rushing off.",
+  "moral": "जिज्ञासा अच्छी है, पर बड़ों की बात भी सुनो।",
+  "category": "D",
+  "world": "A green forest mountain home of the monkey family, with fruit trees and a bright morning sky, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s158",
+  "title": "हनुमान जी की राम भक्ति",
+  "characters": [
+   "hanuman",
+   "ram",
+   "sita",
+   "lakshman"
+  ],
+  "guest": "",
+  "plot": "At a celebration in Ayodhya Mata Sita gives Hanuman a pearl necklace. He looks inside each pearl for Ram and Sita. When friends ask why, he says Ram and Sita live in his heart, and a soft golden glow on his chest shows their smiling faces (gentle light only). Ram hugs him.",
+  "moral": "सच्चा प्यार और भक्ति दिल में रहती है।",
+  "category": "D",
+  "world": "A peaceful forest ashram and royal Ayodhya, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s159",
+  "title": "शबरी के बेर",
+  "characters": [
+   "shabri",
+   "ram",
+   "lakshman"
+  ],
+  "guest": "",
+  "plot": "Old Shabri waits years for Ram, sweeping the path with flowers every day. When Ram and Lakshman finally come, she tastes each ber first so only the sweet ones reach Ram. Lakshman is surprised, but Ram happily eats them, saying fruits given with love are the sweetest.",
+  "moral": "प्यार से दी गई चीज़ सबसे कीमती होती है।",
+  "category": "D",
+  "world": "Shabri's small leaf hut in a green forest full of ber trees and flowers, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s160",
+  "title": "गिलहरी और राम सेतु",
+  "characters": [
+   "gilahari",
+   "ram"
+  ],
+  "guest": "friendly monkey and bear builders carrying big stones",
+  "plot": "Monkeys and bears are building a stone bridge across the sea. A tiny squirrel rolls in the sand and shakes it onto the bridge again and again to fill the gaps. Some laugh, but Ram lifts her lovingly and strokes her back with three fingers, leaving three soft stripes, saying every help matters.",
+  "moral": "कोई भी मदद छोटी नहीं होती।",
+  "category": "D",
+  "world": "A sunny seashore where friendly monkeys and bears build a stone bridge across the blue sea, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s161",
+  "title": "भक्त प्रह्लाद",
+  "characters": [
+   "prahlad",
+   "hiranyakashipu"
+  ],
+  "guest": "Holika, the king's sister in a dark shawl, drawn as a comical cartoon (never scary)",
+  "plot": "Little Prahlad keeps saying Narayan's name even when the proud king tells him to stop. The king's sister Holika tries to trick him at a bonfire, but Prahlad stays calm and safe in a soft glow while the trick fails and she runs away. Everyone celebrates with colours — that is why we celebrate Holi.",
+  "moral": "सच्चाई और विश्वास की हमेशा जीत होती है।",
+  "category": "D",
+  "world": "A grand but cartoonish golden palace with gardens and a festival of colours, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s162",
+  "title": "ध्रुव तारा",
+  "characters": [
+   "dhruv",
+   "narad",
+   "vishnu"
+  ],
+  "guest": "",
+  "plot": "Little Dhruv wants his father's love and goes to the forest. Narad Muni teaches him to pray patiently. Dhruv sits calmly through rain and sun with full focus until Bhagwan Vishnu appears and blesses him to shine forever as the Dhruv Tara, the pole star that never moves.",
+  "moral": "मेहनत और धैर्य से सब मिलता है।",
+  "category": "D",
+  "world": "A royal palace garden and a quiet forest with a big tree and a starry sky, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s163",
+  "title": "श्रवण कुमार की सेवा",
+  "characters": [
+   "shravan"
+  ],
+  "guest": "his old blind parents, a kind elderly couple in simple white clothes riding in the two baskets",
+  "plot": "Shravan's old parents wish to see the holy places. Shravan makes two baskets on a pole and carries them on his shoulder on a long joyful pilgrimage, describing every river, temple and sunrise to them, fetching water and singing bhajans. The parents bless him with happy tears.",
+  "moral": "माता-पिता की सेवा सबसे बड़ा धर्म है।",
+  "category": "D",
+  "world": "Indian countryside roads, temples, rivers and villages on a pilgrimage journey, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s164",
+  "title": "एकलव्य की लगन",
+  "characters": [
+   "eklavya"
+  ],
+  "guest": "Guru Dronacharya, a wise teacher with a white beard and saffron clothes, and a little dog",
+  "plot": "Eklavya wants to learn archery but has no teacher. He makes a clay statue of Guru Drona, bows to it each morning and practises every day — missing many times, then slowly getting better. One day his skill amazes even the Guru, who smiles at his dedication.",
+  "moral": "लगन और रोज़ के अभ्यास से हुनर आता है।",
+  "category": "D",
+  "world": "A green forest clearing with a practice target on a tree and a small clay statue of a teacher, in a gentle devotional storybook style."
  }
 ]

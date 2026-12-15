@@ -123,11 +123,14 @@ def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
         mock(path, W, H)
         return
     ids = scene["characters"]
-    prompt = (f"{cast['art_style']}\nSetting: {cast['world']}\n"
+    devout = ("\nThis is a respectful devotional story for children: draw any god or goddess with traditional, "
+              "correct features, gentle and graceful, with a soft divine glow; nothing silly or disrespectful."
+              if story.get("category") == "D" else "")
+    prompt = (f"{cast['art_style']}\nSetting: {story.get('world') or cast['world']}\n"
               f"Keep each character exactly like its reference image (same colours, clothes, proportions).\n"
               f"Characters: {describe(ids, cast, story.get('guest'))}.\nScene: {scene['image_prompt']}"
               + (f"\n{SHOTS[shot % len(SHOTS)]} Same moment of the story, same characters and place."
-                 if shot else ""))
+                 if shot else "") + devout)
     generate(cfg, prompt, path, refs=[refs[c] for c in ids if c in refs], log=log)
 
 

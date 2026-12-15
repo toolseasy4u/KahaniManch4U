@@ -19,12 +19,15 @@ def build_prompt(story, cast, cfg):
     lines = [f"- {cid}: {cast['characters'][cid]['name']} ({cast['characters'][cid]['hindi']}), "
              f"{cast['characters'][cid]['voice_note']}" for cid in story["characters"]]
     guest = f"\nGuest character (id 'guest'): {story['guest']}" if story.get("guest") else ""
+    dharmik = story.get("category") == "D"
+    ending = ("the last scene is a warm narrator telling the moral and saying goodbye; this is a respectful "
+              "devotional (dharmik) story — tell it with love and devotion, gentle and never scary"
+              if dharmik else "the last scene is Dadi Kachhua telling the moral and saying goodbye")
     return (f"Write the episode \"{story['title']}\" for the kids channel \"{cfg['channel_name']}\".\n"
-            f"World: {cast['world']}\nCast:\n" + "\n".join(lines) + guest +
+            f"World: {story.get('world') or cast['world']}\nCast:\n" + "\n".join(lines) + guest +
             f"\nOutline: {story['plot']}\nMoral: {story['moral']}\n\n"
             f"{cfg['scenes_min']}-{cfg['scenes_max']} scenes, 480-650 Hindi words in total, 30-60 words of narration per "
-            "scene with lively dialogue. Scene 1 greets the children (\"नमस्ते बच्चों!\"); the last scene is Dadi Kachhua "
-            "telling the moral and saying goodbye. image_prompt is English, one illustration, no text in image. "
+            "scene with lively dialogue. Scene 1 greets the children (\"नमस्ते बच्चों!\"); " + ending + ". image_prompt is English, one illustration, no text in image. "
             "characters lists the cast ids visible in that scene. yt_title in Hindi, max 90 chars, ending with "
             "\"| हिंदी कहानी\". yt_description: 3 short Hindi paragraphs (story, moral, channel) + 6-10 hashtags. "
             "yt_tags: 12-18 Hindi/English tags.\n" + SCHEMA_HELP)

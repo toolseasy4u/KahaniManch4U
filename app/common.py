@@ -44,7 +44,9 @@ DEFAULTS = {
         "S": "सुरक्षा की सीख वाली कहानियाँ",
         "N": "प्रकृति और पर्यावरण की कहानियाँ",
         "L": "सीखो और जानो कहानियाँ",
+        "D": "धार्मिक कहानियाँ",
     },
+    "dharmik_privacy": "private",   # dharmik videos wait in YouTube Studio until checked; set "public" to skip
 }
 
 

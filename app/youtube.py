@@ -52,7 +52,7 @@ def add_to_playlists(yt, vid, titles, state, log):
 
 
 def playlist_titles(story, cfg):
-    titles = [cfg["playlist_title"]]
+    titles = [] if story.get("category") == "D" else [cfg["playlist_title"]]
     cat = cfg["categories"].get(story.get("category", ""))
     if cat:
         titles.append(f"{cat} | {cfg['channel_name']}")
@@ -72,7 +72,7 @@ def sync_playlists(cfg, state, stories, log):
             rec["playlists_ok"] = True
 
 
-def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
+def upload(video, thumb, srt, script, cfg, state, log, playlists=(), privacy_status=None):
     from googleapiclient.http import MediaFileUpload
 
     yt = service(cfg)
@@ -83,7 +83,7 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
         "snippet": {"title": script["yt_title"], "description": script["yt_description"],
                     "tags": script.get("yt_tags", []), "categoryId": "1",
                     "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
-        "status": {"privacyStatus": cfg["privacy_status"], "selfDeclaredMadeForKids": True,
+        "status": {"privacyStatus": privacy_status or cfg["privacy_status"], "selfDeclaredMadeForKids": True,
                    "embeddable": True, "license": "youtube"},
     }
     req = yt.videos().insert(part="snippet,status", body=body,
@@ -97,7 +97,7 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
     vid = resp["id"]
     privacy = resp.get("status", {}).get("privacyStatus")
     log.info(f"  ✅ अपलोड: https://youtu.be/{vid}  ({privacy})")
-    if cfg["privacy_status"] == "public" and privacy != "public":
+    if (privacy_status or cfg["privacy_status"]) == "public" and privacy != "public":
         log.info("  ⚠ Google API audit होने तक वीडियो private रहेगा — YouTube Studio में Public कर दो।")
     for what, fn in [
         ("thumbnail", lambda: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb),

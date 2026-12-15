@@ -92,7 +92,11 @@ def run(force=False, count=0):
         return 0
     made = 0
     while made < want:
-        story = next((s for s in stories if s["id"] not in state["done"]), None)
+        # daily mix: 1st video from the Hariyali Van stories, 2nd from the dharmik stories (whichever is left)
+        pools = [[s for s in stories if s.get("category") != "D"], [s for s in stories if s.get("category") == "D"]]
+        if made % 2:
+            pools.reverse()
+        story = next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
         if not story:
             log.info("🎉 सारी कहानियाँ पूरी! data/stories.json में नई जोड़ो।")
             state["backlog"] = 0
@@ -107,7 +111,8 @@ def run(force=False, count=0):
         if not cfg["mock_mode"]:
             from youtube import playlist_titles, upload
             vid, privacy, pl_ok = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state,
-                                         log, playlist_titles(story, cfg))
+                                         log, playlist_titles(story, cfg),
+                                         cfg["dharmik_privacy"] if story.get("category") == "D" else None)
             record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
                            "thumb_ok": state.pop("_last_thumb_ok", False)})
         state["done"][story["id"]] = record

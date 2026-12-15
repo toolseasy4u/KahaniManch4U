@@ -56,6 +56,10 @@ def run(force=False):
     if not cfg["mock_mode"] and not (cfg["cf_account_id"] and cfg["cf_api_token"]):
         log.info("❌ CF_ACCOUNT_ID / CF_API_TOKEN secrets नहीं मिले")
         return 1
+    if not cfg["mock_mode"] and not (cfg["yt_client_id"] and cfg["yt_client_secret"] and cfg["yt_refresh_token"]):
+        log.info("❌ YouTube secrets (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN) GitHub में नहीं डले — "
+                 "वीडियो नहीं बनाया ताकि Cloudflare की फ्री limit बचे। README का step 2-4 पूरा करो।")
+        return 1
     hours = (time.time() - state.get("last_success", 0)) / 3600
     if not force and hours < cfg["interval_hours"] - 3:
         log.info(f"अभी वीडियो का समय नहीं ({cfg['interval_hours'] - hours:.0f} घंटे बाकी)।")

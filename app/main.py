@@ -67,11 +67,12 @@ def run(force=False, count=0):
         state["backlog"] = count
         log.info(f"📦 {count} वीडियो की लाइन लगाई — रोज़ Cloudflare की फ्री limit तक बनेंगे")
     if not cfg["mock_mode"]:
-        from youtube import sync_playlists
-        try:
-            sync_playlists(cfg, state, stories, log)
-        except Exception as e:
-            log.info(f"  playlists sync नहीं हुआ: {str(e)[:200]}")
+        from youtube import sync_playlists, sync_thumbnails
+        for fn in (sync_playlists, sync_thumbnails):
+            try:
+                fn(cfg, state, stories, log)
+            except Exception as e:
+                log.info(f"  {fn.__name__} नहीं हुआ: {str(e)[:200]}")
         save_state(state)
     hours = (time.time() - state.get("last_success", 0)) / 3600
     backlog = state.get("backlog", 0)
@@ -100,7 +101,8 @@ def run(force=False, count=0):
             from youtube import playlist_titles, upload
             vid, privacy, pl_ok = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state,
                                          log, playlist_titles(story, cfg))
-            record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok})
+            record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
+                           "thumb_ok": state.pop("_last_thumb_ok", False)})
         state["done"][story["id"]] = record
         state["last_success"] = time.time()
         if state.get("backlog"):

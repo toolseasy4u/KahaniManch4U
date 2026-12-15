@@ -76,6 +76,7 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
     from googleapiclient.http import MediaFileUpload
 
     yt = service(cfg)
+    state["_last_thumb_ok"] = False
     if state.get("playlist_id"):
         state.setdefault("playlists", {}).setdefault(cfg["playlist_title"], state.pop("playlist_id"))
     body = {
@@ -108,6 +109,39 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=()):
         try:
             fn()
             log.info(f"  {what} ✓")
+            if what == "thumbnail":
+                state["_last_thumb_ok"] = True
         except Exception as e:
             log.info(f"  {what} नहीं हुआ: {str(e)[:200]}")
     return vid, privacy, add_to_playlists(yt, vid, playlists, state, log)
+
+
+def sync_thumbnails(cfg, state, stories, log):
+    """Set the thumbnail on earlier uploads where it failed (e.g. before the channel was phone-verified)."""
+    from googleapiclient.http import MediaFileUpload
+    import json
+    import imagegen
+    from common import OUTPUT, SCRIPTS, load_cast
+    todo = [(sid, r) for sid, r in state.get("done", {}).items() if r.get("video_id") and not r.get("thumb_ok")]
+    if not todo:
+        return
+    yt, cast, by_id = service(cfg), load_cast(), {s["id"]: s for s in stories}
+    for sid, rec in todo:
+        script_file = SCRIPTS / f"{sid}.json"
+        if sid not in by_id or not script_file.exists():
+            continue
+        story, folder = by_id[sid], OUTPUT / sid
+        folder.mkdir(exist_ok=True)
+        try:
+            log.info(f"  पुराने वीडियो {sid} का thumbnail बना रहे हैं")
+            script = json.loads(script_file.read_text(encoding="utf-8"))
+            refs = imagegen.ensure_character_refs(story, cfg, cast, folder, log)
+            thumb = imagegen.thumbnail(script, story, folder, cfg, cast, refs, log)
+            yt.thumbnails().set(videoId=rec["video_id"],
+                                media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
+            rec["thumb_ok"] = True
+            log.info(f"  thumbnail ✓ {sid}")
+        except Exception as e:
+            log.info(f"  thumbnail नहीं हुआ ({sid}): {str(e)[:200]}")
+            if "QuotaExceeded" in type(e).__name__ or "403" in str(e):
+                break

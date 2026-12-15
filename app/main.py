@@ -4,6 +4,7 @@
   python app/main.py run --force    -> make + upload now
   python app/main.py preview s005   -> make one story's video without uploading
   python app/main.py check          -> show progress and which scripts are ready
+  python app/main.py doctor         -> test the secrets (Cloudflare + YouTube) and tell what is wrong
 """
 import json
 import sys
@@ -94,6 +95,54 @@ def check():
     return 0
 
 
+def doctor():
+    """Check every secret and say clearly, in Hindi, what to fix. Uses almost no free quota."""
+    import requests
+    from common import cf_token_ok
+    cfg, bad = load_config(), 0
+    if not cfg["cf_account_id"]:
+        print("❌ CF_ACCOUNT_ID secret खाली है"); bad += 1
+    elif len(cfg["cf_account_id"]) != 32:
+        print("⚠️  CF_ACCOUNT_ID 32 अक्षर का नहीं लगता — Cloudflare dashboard से Account ID दोबारा कॉपी करें")
+    if not cfg["cf_api_token"]:
+        print("❌ CF_API_TOKEN secret खाली है"); bad += 1
+    else:
+        ok = cf_token_ok(cfg["cf_api_token"], cfg["cf_account_id"])
+        print({True: "✅ Cloudflare token active है", False: "❌ Cloudflare token गलत/expired है — नया token बनाएँ "
+               "(template: Workers AI) और CF_API_TOKEN secret में सिर्फ़ वही पेस्ट करें",
+               None: "⚠️  Cloudflare से token जाँच नहीं पाए (network)"}[ok])
+        bad += ok is False
+        if ok and cfg["cf_account_id"]:
+            try:
+                r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{cfg['cf_account_id']}/ai/run/"
+                                  f"{cfg['text_model']}", headers={"Authorization": f"Bearer {cfg['cf_api_token']}"},
+                                  json={"messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 3},
+                                  timeout=60)
+                if r.status_code == 200:
+                    print("✅ Workers AI चल रहा है (Account ID + token सही)")
+                else:
+                    print(f"❌ Workers AI ने मना किया ({r.status_code}): {r.text[:200]} — token में 'Workers AI' "
+                          "permission और सही Account ID चाहिए"); bad += 1
+            except Exception as e:
+                print(f"⚠️  Workers AI जाँच नहीं पाए: {e}")
+    if not (cfg["yt_client_id"] and cfg["yt_client_secret"] and cfg["yt_refresh_token"]):
+        print("❌ YouTube secrets (YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN) में से कोई खाली है"); bad += 1
+    else:
+        r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
+            "client_id": cfg["yt_client_id"], "client_secret": cfg["yt_client_secret"],
+            "refresh_token": cfg["yt_refresh_token"], "grant_type": "refresh_token"})
+        if r.status_code == 200:
+            print("✅ YouTube login (refresh token) सही है")
+        else:
+            err = r.json().get("error", r.status_code) if r.headers.get("content-type", "").startswith(
+                "application/json") else r.status_code
+            print(f"❌ YouTube login नहीं हुआ ({err}). invalid_grant = refresh token expire/रद्द (OAuth app 'Testing' "
+                  "में हो तो 7 दिन में expire होता है — 'In production' करें और नया token बनाएँ); "
+                  "invalid_client = Client ID/Secret गलत"); bad += 1
+    print("सब ठीक ✅" if not bad else f"{bad} चीज़ें ठीक करनी हैं")
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     cmd = a[0] if a else "run"
@@ -103,4 +152,6 @@ if __name__ == "__main__":
         sys.exit(preview(a[1]))
     if cmd == "check":
         sys.exit(check())
+    if cmd == "doctor":
+        sys.exit(doctor())
     print(__doc__)

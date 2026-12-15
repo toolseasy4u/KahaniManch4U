@@ -2,6 +2,7 @@
 import json
 import logging
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -41,13 +42,72 @@ def load_config():
     if SETTINGS_FILE.exists():
         cfg.update(json.loads(SETTINGS_FILE.read_text(encoding="utf-8")))
     env = os.environ
-    cfg["cf_account_id"] = env.get("CF_ACCOUNT_ID", "")
-    cfg["cf_api_token"] = env.get("CF_API_TOKEN", "")
-    cfg["yt_client_id"] = env.get("YT_CLIENT_ID", "")
-    cfg["yt_client_secret"] = env.get("YT_CLIENT_SECRET", "")
-    cfg["yt_refresh_token"] = env.get("YT_REFRESH_TOKEN", "")
     cfg["mock_mode"] = env.get("KCS_MOCK") == "1"
+    cfg["cf_account_id"] = _clean_account_id(env.get("CF_ACCOUNT_ID", ""))
+    cfg["cf_api_token"] = _pick_cf_token(_candidates(env.get("CF_API_TOKEN", "")), cfg["cf_account_id"],
+                                         check=not cfg["mock_mode"])
+    for key in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        cands = _candidates(env.get(key, ""))
+        cfg[key.lower()] = cands[0] if cands else ""
+        if len(cands) > 1:
+            print(f"⚠️  {key} secret में {len(cands)} हिस्से हैं (नई लाइन/स्पेस)। पहला इस्तेमाल कर रहे हैं — secret ठीक कर दें।")
     return cfg
+
+
+def _candidates(raw):
+    """Secrets pasted with extra lines/spaces/quotes/'Bearer ' break HTTP headers. Split into clean pieces."""
+    out = []
+    for piece in re.split(r"\s+", raw or ""):
+        piece = piece.strip().strip("'\"`,;")
+        for prefix in ("Bearer", "bearer", "CF_API_TOKEN=", "CF_ACCOUNT_ID=", "token=", "Token:", "token:"):
+            if piece.startswith(prefix):
+                piece = piece[len(prefix):]
+        if piece and piece.lower() not in ("bearer", "token", "token:") and piece not in out:
+            out.append(piece)
+    return out
+
+
+def _clean_account_id(raw):
+    m = re.search(r"\b[0-9a-f]{32}\b", raw or "")
+    if m:
+        return m.group(0)
+    cands = _candidates(raw)
+    return cands[0] if cands else ""
+
+
+def cf_token_ok(token, account_id):
+    """True/False if Cloudflare says the token is active; None if we could not ask."""
+    import requests
+    urls = ["https://api.cloudflare.com/client/v4/user/tokens/verify"]
+    if account_id:
+        urls.insert(0, f"https://api.cloudflare.com/client/v4/accounts/{account_id}/tokens/verify")
+    seen = False
+    for url in urls:
+        try:
+            r = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=20)
+        except Exception:
+            continue
+        seen = True
+        try:
+            if r.status_code == 200 and r.json().get("result", {}).get("status") == "active":
+                return True
+        except Exception:
+            pass
+    return False if seen else None
+
+
+def _pick_cf_token(cands, account_id, check=True):
+    if not cands:
+        return ""
+    if len(cands) == 1 or not check:
+        return cands[0]
+    print(f"⚠️  CF_API_TOKEN secret में {len(cands)} हिस्से हैं (नई लाइन/स्पेस) — सही वाला ढूँढ रहे हैं…")
+    for i, tok in enumerate(cands, 1):
+        if cf_token_ok(tok, account_id):
+            print(f"   हिस्सा {i} सही Cloudflare token है ✅ (secret में सिर्फ़ यही रखें)")
+            return tok
+    print("   कोई हिस्सा Cloudflare ने active नहीं बताया — सबसे लंबा इस्तेमाल कर रहे हैं")
+    return max(cands, key=len)
 
 
 def load_state():

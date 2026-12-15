@@ -34,7 +34,8 @@ DEFAULTS = {
     "music_volume": 0.12,
     "scenes_min": 10,
     "scenes_max": 14,
-    "max_per_run": 2,
+    "max_per_run": 3,
+    "daily_mix": "SSD",   # order of each day's videos: S = Hariyali Van story, D = dharmik story
     "images_per_video": 25,
     "categories": {
         "F": "दोस्ती और मदद की कहानियाँ",

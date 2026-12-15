@@ -92,9 +92,10 @@ def run(force=False, count=0):
         return 0
     made = 0
     while made < want:
-        # daily mix: 1st video from the Hariyali Van stories, 2nd from the dharmik stories (whichever is left)
+        # daily mix (settings "daily_mix", e.g. "SSD"): S = Hariyali Van story, D = dharmik; falls back to the other
         pools = [[s for s in stories if s.get("category") != "D"], [s for s in stories if s.get("category") == "D"]]
-        if made % 2:
+        mix = cfg.get("daily_mix") or "S"
+        if mix[made % len(mix)] == "D":
             pools.reverse()
         story = next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
         if not story:

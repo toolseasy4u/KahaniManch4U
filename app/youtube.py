@@ -145,3 +145,25 @@ def sync_thumbnails(cfg, state, stories, log):
             log.info(f"  thumbnail नहीं हुआ ({sid}): {str(e)[:200]}")
             if "QuotaExceeded" in type(e).__name__ or "403" in str(e):
                 break
+
+
+def set_channel_seo(cfg, log):
+    """Write data/channel.json (description, keywords, country, language) to the channel's settings."""
+    import json
+    from common import ROOT
+    want = json.loads((ROOT / "data" / "channel.json").read_text(encoding="utf-8"))
+    yt = service(cfg)
+    ch = yt.channels().list(part="brandingSettings,snippet", mine=True).execute()["items"][0]
+    b = ch.get("brandingSettings", {})
+    c = b.setdefault("channel", {})
+    c.setdefault("title", ch["snippet"]["title"])
+    c["description"] = want["description"]
+    c["keywords"] = " ".join(f'"{k}"' if " " in k else k for k in want["keywords"])
+    c["country"] = want["country"]
+    c["defaultLanguage"] = want["default_language"]
+    yt.channels().update(part="brandingSettings", body={"id": ch["id"], "brandingSettings": b}).execute()
+    got = yt.channels().list(part="brandingSettings,snippet", mine=True).execute()["items"][0]
+    gc = got["brandingSettings"]["channel"]
+    log.info(f"✅ channel: {got['snippet']['title']} ({got['snippet'].get('customUrl', '')})")
+    log.info(f"   country={gc.get('country')} language={gc.get('defaultLanguage')} "
+             f"keywords={len(gc.get('keywords', ''))} chars, description={len(gc.get('description', ''))} chars")

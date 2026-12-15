@@ -201,6 +201,10 @@ if __name__ == "__main__":
         sys.exit(run(force="--force" in a, count=n))
     if cmd == "preview":
         sys.exit(preview(a[1]))
+    if cmd == "channel":
+        from youtube import set_channel_seo
+        set_channel_seo(load_config(), log)
+        sys.exit(0)
     if cmd == "check":
         sys.exit(check())
     if cmd == "doctor":

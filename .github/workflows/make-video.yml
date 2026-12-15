@@ -13,6 +13,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      channel_seo:
+        description: "Sirf channel ki description/keywords (data/channel.json) YouTube pe set karo"
+        type: boolean
+        default: false
       preview_story:
         description: "Sirf preview (upload nahi): story id jaise s005. Khaali chhodo normal run ke liye"
         type: string
@@ -63,7 +67,9 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          if [ -n "${{ inputs.preview_story }}" ]; then
+          if [ "${{ inputs.channel_seo }}" = "true" ]; then
+            python app/main.py channel
+          elif [ -n "${{ inputs.preview_story }}" ]; then
             python app/main.py preview "${{ inputs.preview_story }}"
           elif [ "${{ inputs.count }}" != "" ] && [ "${{ inputs.count }}" != "0" ]; then
             python app/main.py run --count "${{ inputs.count }}"

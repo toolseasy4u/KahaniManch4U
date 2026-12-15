@@ -33,13 +33,20 @@ def make_video(story, cfg):
     (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
     log.info(f"  {len(script['scenes'])} scenes, {script['word_count']} शब्द")
     refs = imagegen.ensure_character_refs(story, cfg, cast, folder, log)
-    clips, durs = [], []
-    for i, scene in enumerate(script["scenes"], 1):
-        log.info(f"  🎨 scene {i}/{len(script['scenes'])}")
-        img, aud, clip = folder / f"scene{i:02d}.png", folder / f"scene{i:02d}.mp3", folder / f"scene{i:02d}.mp4"
-        imagegen.scene_image(scene, img, story, cfg, cast, refs, log)
+    clips, durs, n = [], [], len(script["scenes"])
+    auds = [folder / f"scene{i:02d}.mp3" for i in range(1, n + 1)]
+    for scene, aud in zip(script["scenes"], auds):
         tts.narrate(scene["narration"], aud, cfg, log)
-        durs.append(video.scene_clip(i - 1, img, aud, clip))
+    from common import media_duration
+    shots = video.shots_per_scene([media_duration(a) for a in auds], cfg["images_per_video"])
+    log.info(f"  {sum(shots)} तस्वीरें ({n} scenes)")
+    for i, (scene, aud, k) in enumerate(zip(script["scenes"], auds, shots), 1):
+        log.info(f"  🎨 scene {i}/{n} ({k} shots)")
+        imgs = [folder / (f"scene{i:02d}.png" if j == 0 else f"scene{i:02d}_{j}.png") for j in range(k)]
+        for j, img in enumerate(imgs):
+            imagegen.scene_image(scene, img, story, cfg, cast, refs, log, shot=j)
+        clip = folder / f"scene{i:02d}.mp4"
+        durs.append(video.scene_clip(i - 1, imgs, aud, clip))
         clips.append(clip)
     final = folder / "final.mp4"
     if not final.exists():
@@ -79,7 +86,7 @@ def run(force=False, count=0):
     if backlog:
         want = min(backlog, cfg["max_per_run"])
     elif force or hours >= cfg["interval_hours"] - 8:
-        want = 1
+        want = 1 if force else cfg["max_per_run"]
     else:
         log.info(f"अभी वीडियो का समय नहीं ({cfg['interval_hours'] - hours:.0f} घंटे बाकी)।")
         return 0

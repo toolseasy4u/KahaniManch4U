@@ -106,7 +106,17 @@ def describe(ids, cast, guest):
     return "; ".join(parts) or "only the scenery"
 
 
-def scene_image(scene, path, story, cfg, cast, refs, log):
+SHOTS = [
+    "",
+    "Different camera angle: a medium shot that focuses on what the characters are doing.",
+    "Different camera angle: a close-up of the main character's face showing the feeling of this moment.",
+    "Different camera angle: a wide shot showing the whole place around them.",
+    "Different camera angle: a playful low-angle view from the ground.",
+    "Different camera angle: a close-up on the most important object or detail in this moment.",
+]
+
+
+def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
     if Path(path).exists():
         return
     if cfg["mock_mode"]:
@@ -115,7 +125,9 @@ def scene_image(scene, path, story, cfg, cast, refs, log):
     ids = scene["characters"]
     prompt = (f"{cast['art_style']}\nSetting: {cast['world']}\n"
               f"Keep each character exactly like its reference image (same colours, clothes, proportions).\n"
-              f"Characters: {describe(ids, cast, story.get('guest'))}.\nScene: {scene['image_prompt']}")
+              f"Characters: {describe(ids, cast, story.get('guest'))}.\nScene: {scene['image_prompt']}"
+              + (f"\n{SHOTS[shot % len(SHOTS)]} Same moment of the story, same characters and place."
+                 if shot else ""))
     generate(cfg, prompt, path, refs=[refs[c] for c in ids if c in refs], log=log)
 
 

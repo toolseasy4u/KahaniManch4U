@@ -74,7 +74,7 @@
 ## Settings बदलनी हों
 Repo में `settings.json` बनाओ, जैसे:
 ```json
-{"channel_name": "KahaniManch4U", "voice": "hi-IN-MadhurNeural", "privacy_status": "public", "interval_hours": 48}
+{"channel_name": "KahaniManch4U", "voice": "hi-IN-MadhurNeural", "privacy_status": "public", "interval_hours": 24, "max_per_run": 2, "images_per_video": 44}
 ```
 
 ## गड़बड़ हो तो

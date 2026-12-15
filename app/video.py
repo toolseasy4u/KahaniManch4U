@@ -21,20 +21,55 @@ def _motion(i, frames):
     return moves[i % len(moves)]
 
 
-def scene_clip(i, image, audio, out):
+XF = 0.4  # crossfade between shots inside one scene
+
+
+def scene_clip(i, images, audio, out):
+    """One scene: its narration over one or more shots, each with a gentle camera move, crossfading."""
     if Path(out).exists():
         return media_duration(out)
+    images = [images] if isinstance(images, (str, Path)) else list(images)
     dur = LEAD + media_duration(audio) + TAIL
-    frames = int(round(dur * FPS))
-    z, x, y = _motion(i, frames)
-    vf = (f"[0:v]scale=2880:1620,zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s=1920x1080:fps={FPS},"
-          f"fade=t=in:st=0:d=0.35,fade=t=out:st={dur - 0.35:.2f}:d=0.35,format=yuv420p[v];"
-          f"[1:a]adelay={int(LEAD * 1000)}|{int(LEAD * 1000)},apad,atrim=0:{dur:.2f},"
-          f"aresample=44100,aformat=channel_layouts=stereo[a]")
-    run_ffmpeg(["-i", image, "-i", audio, "-filter_complex", vf, "-map", "[v]", "-map", "[a]",
-                "-frames:v", frames, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                "-c:a", "aac", "-b:a", "160k", out])
+    k = len(images)
+    seg = dur / k
+    parts, args = [], []
+    for j, img in enumerate(images):
+        length = seg + (XF if j < k - 1 else 0)
+        frames = int(round(length * FPS))
+        z, x, y = _motion(i + j, frames)
+        args += ["-i", img]
+        parts.append(f"[{j}:v]scale=2880:1620,zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s=1920x1080:fps={FPS},"
+                     f"trim=end_frame={frames},setpts=PTS-STARTPTS,format=yuv420p[s{j}]")
+    last, t = "s0", seg
+    for j in range(1, k):
+        parts.append(f"[{last}][s{j}]xfade=transition=fade:duration={XF}:offset={t:.3f}[x{j}]")
+        last, t = f"x{j}", t + seg
+    total_frames = int(round(dur * FPS))
+    parts.append(f"[{last}]fade=t=in:st=0:d=0.35,fade=t=out:st={dur - 0.35:.2f}:d=0.35,format=yuv420p[v]")
+    parts.append(f"[{k}:a]adelay={int(LEAD * 1000)}|{int(LEAD * 1000)},apad,atrim=0:{dur:.2f},"
+                 f"aresample=44100,aformat=channel_layouts=stereo[a]")
+    run_ffmpeg(args + ["-i", audio, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "[a]",
+                       "-frames:v", total_frames, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                       "-c:a", "aac", "-b:a", "160k", out])
     return dur
+
+
+def shots_per_scene(durations, total):
+    """Spread `total` pictures over the scenes by narration length (at least 1 each)."""
+    n = len(durations)
+    total = max(total, n)
+    whole = sum(durations) or 1
+    raw = [total * d / whole for d in durations]
+    k = [max(1, int(r)) for r in raw]
+    order = sorted(range(n), key=lambda i: raw[i] - int(raw[i]), reverse=True)
+    i = 0
+    while sum(k) < total:
+        k[order[i % n]] += 1
+        i += 1
+    while sum(k) > total:
+        j = max(range(n), key=lambda i: k[i])
+        k[j] -= 1
+    return k
 
 
 def assemble(clips, out, cfg, log):

@@ -84,5 +84,6 @@ jobs:
         run: |
           git config user.name "cartoon-bot"
           git config user.email "cartoon-bot@users.noreply.github.com"
-          git add state.json refs/ 2>/dev/null || true
+          git add refs/ || true
+          if [ -f state.json ]; then git add state.json; fi
           git diff --cached --quiet || (git commit -m "Progress: $(date -u +%F)" && git push)

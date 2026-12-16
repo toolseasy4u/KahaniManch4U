@@ -52,16 +52,48 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true
+    },
+    "s007": {
+      "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
+      "made": "2026-12-16",
+      "category": "C",
+      "video_id": "El1Ie_3M1oo",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true
+    },
+    "s008": {
+      "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
+      "made": "2026-12-16",
+      "category": "H",
+      "video_id": "gTvlqM7OT_E",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true
+    },
+    "s151": {
+      "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
+      "made": "2026-12-16",
+      "category": "D",
+      "video_id": "EdWdWypuQyg",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true
     }
   },
-  "last_success": 1797332276.775012,
+  "last_success": 1797425003.1267908,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
     "हिम्मत और मेहनत की कहानियाँ | KahaniManch4U": "PLSw9Y41QbVKs",
     "अच्छी आदतें और सेहत की कहानियाँ | KahaniManch4U": "PLOa5nfjih_PI",
     "सीखो और जानो कहानियाँ | KahaniManch4U": "PLTTRQIyVe-U4",
-    "प्रकृति और पर्यावरण की कहानियाँ | KahaniManch4U": "PLZDpAjOhEGXw"
+    "प्रकृति और पर्यावरण की कहानियाँ | KahaniManch4U": "PLZDpAjOhEGXw",
+    "धार्मिक कहानियाँ | KahaniManch4U": "PLAejqbq3Fr54"
   },
-  "backlog": 0
+  "backlog": 0,
+  "day": {
+    "date": "2026-12-16",
+    "n": 3
+  }
 }

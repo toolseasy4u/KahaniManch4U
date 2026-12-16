@@ -182,6 +182,9 @@ def doctor():
     import requests
     from common import cf_token_ok
     cfg, bad = load_config(), 0
+    import shorts
+    print("✅ Hindi लिखावट (Shorts/thumbnail) ठीक बनेगी" if shorts.can_shape_hindi()
+          else "⚠️  Hindi text shaping (libraqm) नहीं मिली — Shorts पर लिखावट नहीं आएगी")
     if not cfg["cf_account_id"]:
         print("❌ CF_ACCOUNT_ID secret खाली है"); bad += 1
     elif len(cfg["cf_account_id"]) != 32:

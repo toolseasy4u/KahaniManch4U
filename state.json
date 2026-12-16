@@ -6,7 +6,9 @@
       "video_id": "d01WYH4yfWs",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true,
+      "compiled": true
     },
     "s002": {
       "title": "मीठू का गाना 🦜 | डर को कैसे भगाएँ | हिंदी कहानी",
@@ -15,7 +17,9 @@
       "video_id": "g2KW5BTKjEM",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true,
+      "compiled": true
     },
     "s003": {
       "title": "भोलू और आम का पेड़ 🥭 | धैर्य का मीठा फल | हिंदी कहानी",
@@ -24,7 +28,9 @@
       "video_id": "FZcvzA1j_rE",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true,
+      "compiled": true
     },
     "s004": {
       "title": "रानी की बचत गुल्लक 🐿️ | बचत की सीख | हिंदी कहानी",
@@ -33,7 +39,9 @@
       "video_id": "3d0e9_34sek",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true,
+      "compiled": true
     },
     "s005": {
       "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
@@ -42,7 +50,9 @@
       "video_id": "mTRjSNH_vPE",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true,
+      "compiled": true
     },
     "s006": {
       "title": "बारिश की पहली बूँद 🌧️ | पानी बचाने की सीख | हिंदी कहानी",
@@ -51,7 +61,8 @@
       "video_id": "dygoRTbA4aI",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true
     },
     "s007": {
       "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
@@ -60,7 +71,8 @@
       "video_id": "El1Ie_3M1oo",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true
     },
     "s008": {
       "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
@@ -69,7 +81,8 @@
       "video_id": "gTvlqM7OT_E",
       "privacy": "public",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true
     },
     "s151": {
       "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
@@ -78,7 +91,8 @@
       "video_id": "EdWdWypuQyg",
       "privacy": "private",
       "playlists_ok": true,
-      "thumb_ok": true
+      "thumb_ok": true,
+      "stored": true
     }
   },
   "last_success": 1797425003.1267908,
@@ -89,11 +103,28 @@
     "अच्छी आदतें और सेहत की कहानियाँ | KahaniManch4U": "PLOa5nfjih_PI",
     "सीखो और जानो कहानियाँ | KahaniManch4U": "PLTTRQIyVe-U4",
     "प्रकृति और पर्यावरण की कहानियाँ | KahaniManch4U": "PLZDpAjOhEGXw",
-    "धार्मिक कहानियाँ | KahaniManch4U": "PLAejqbq3Fr54"
+    "धार्मिक कहानियाँ | KahaniManch4U": "PLAejqbq3Fr54",
+    "कहानियों का गुलदस्ता (लंबी वीडियो) | KahaniManch4U": "PLaGsCR3hn1uI"
   },
   "backlog": 0,
   "day": {
     "date": "2026-12-16",
     "n": 3
-  }
+  },
+  "compilations": [
+    {
+      "ids": [
+        "s001",
+        "s002",
+        "s003",
+        "s004",
+        "s005"
+      ],
+      "made": "2026-12-16",
+      "minutes": 26,
+      "video_id": "AnjLpzGEdbY",
+      "privacy": "public"
+    }
+  ],
+  "last_compile": "2026-12-16"
 }

@@ -8,7 +8,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "WWJ6_S_KV_4"
     },
     "s002": {
       "title": "मीठू का गाना 🦜 | डर को कैसे भगाएँ | हिंदी कहानी",
@@ -19,7 +20,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "JNWGknuIt6U"
     },
     "s003": {
       "title": "भोलू और आम का पेड़ 🥭 | धैर्य का मीठा फल | हिंदी कहानी",
@@ -30,7 +32,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "6WPDamtL22M"
     },
     "s004": {
       "title": "रानी की बचत गुल्लक 🐿️ | बचत की सीख | हिंदी कहानी",
@@ -41,7 +44,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "NV0UaAsPxiY"
     },
     "s005": {
       "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
@@ -52,7 +56,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "0np4afr6WnQ"
     },
     "s006": {
       "title": "बारिश की पहली बूँद 🌧️ | पानी बचाने की सीख | हिंदी कहानी",
@@ -62,7 +67,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "short_id": "SQH_kQweZbg"
     },
     "s007": {
       "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
@@ -126,5 +132,6 @@
       "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-16"
+  "last_compile": "2026-12-16",
+  "_last_thumb_ok": false
 }

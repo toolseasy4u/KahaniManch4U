@@ -1,0 +1,86 @@
+{
+  "title": "मीठू और झूठी कहानी",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में दोपहर बड़ी चहल-पहल वाली है। खरगोश गाजर धो रहे हैं, हिरन घास चर रहे हैं, बत्तखें नदी में छप-छप तैर रही हैं। और बरगद की सबसे ऊँची डाल पर बैठा है हमारा मीठू तोता, एकदम बोर। \"उफ़्फ़! आज कुछ मज़ेदार क्यों नहीं हो रहा?\"",
+      "image_prompt": "Wide sunny afternoon view of Hariyali Van: rabbits washing carrots at the river, deer grazing in a meadow, ducks swimming, and Mithu the green parrot slumped lazily on the highest branch of the giant banyan tree with a bored face.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "तभी मीठू के दिमाग में एक शरारती बात आई। उसने पंख फड़फड़ाए और ज़ोर से चिल्लाया, \"भागो-भागो! पहाड़ के पीछे से एक बहुत बड़ा दैत्य आ रहा है! उसके जूते नाव जितने बड़े हैं और उसकी छींक से पेड़ हिल जाते हैं!\" मीठू गोल-गोल उड़ता रहा, \"भागो, भागो!\"",
+      "image_prompt": "Mithu the parrot flying in fast circles over the meadow with wings spread wide and a mischievous grin, beak open as if shouting, puffy white clouds behind; low-angle shot looking up at him.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "बस फिर क्या था! खरगोश अपनी टोकरी में घुस गए, हिरन झाड़ी के पीछे छुप गए, और एक बत्तख ने तो बाल्टी उल्टी करके अपने सिर पर रख ली। धड़-धड़, छप-छप, खड़-खड़! गाजरें लुढ़क गईं, खिलौने नदी में बह गए। पूरे वन में हड़बड़ी मच गई।",
+      "image_prompt": "Funny chaotic meadow scene: little rabbits peeking out of a woven basket, a deer hiding badly behind a tiny bush with its antlers showing, a duck wearing an upside-down bucket on its head, carrots rolling on the grass; bright daylight, comedic mood.",
+      "characters": []
+    },
+    {
+      "narration": "मीठू डाल पर बैठकर पेट पकड़कर हँसने लगा। \"हा हा हा! कोई दैत्य-वैत्य नहीं है! मैंने तो मज़ाक किया था!\" सब धीरे-धीरे बाहर निकले। नन्हा खरगोश अपनी गिरी हुई गाजरें उठाते हुए बोला, \"मीठू भैया, ये अच्छा मज़ाक नहीं था। हम सच में डर गए थे।\"",
+      "image_prompt": "Mithu the parrot laughing and holding his tummy with one wing on a branch, while below a little rabbit sadly picks up scattered carrots and the duck lifts the bucket off its head with an annoyed look.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "अगले दिन शाम को मीठू बादलों के पास उड़ रहा था। अचानक उसने देखा, पहाड़ के पीछे से काले-काले बादल तेज़ी से आ रहे हैं। हवा सूँ-सूँ करने लगी। \"अरे बाप रे! ये तो आँधी है! सबको बताना होगा!\" मीठू तीर की तरह नीचे उड़ा।",
+      "image_prompt": "Mithu the parrot high in the sky at evening, eyes wide with surprise, looking at big dark-grey rain clouds rolling over distant green hills; wind blowing his feathers; wide sky shot.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "\"सब घर जाओ! आँधी आ रही है! सच में आ रही है!\" पर किसी ने उसकी बात नहीं सुनी। हिरन बोला, \"अच्छा? आज कौन-सा दैत्य है, मीठू?\" बत्तखें हँसकर तैरती रहीं, और खरगोश कपड़े सुखाता रहा। मीठू के पंख ढीले पड़ गए। \"कोई मेरी बात क्यों नहीं मान रहा?\"",
+      "image_prompt": "Mithu the parrot standing on a fence post with drooping wings and a worried face, while a deer turns away smiling doubtfully, ducks keep swimming and a rabbit calmly hangs tiny clothes on a line; sky getting cloudy.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "मीठू उड़कर सीधे दादी कछुआ के पास पहुँचा। \"दादी, आँधी आ रही है, पर कोई मानता ही नहीं!\" दादी ने चश्मा ठीक किया और प्यार से बोलीं, \"बेटा, कल तुमने झूठी कहानी सुनाई थी ना? जो एक बार झूठ बोलता है, लोग उसका सच भी मुश्किल से मानते हैं।\"",
+      "image_prompt": "Close two-shot outside a mud house: Mithu the parrot landing anxiously in front of Dadi the wise old tortoise, who adjusts her round spectacles and listens with a gentle, serious face; breezy evening light.",
+      "characters": ["mithu", "dadi"]
+    },
+    {
+      "narration": "मीठू की आँखें भर आईं। \"दादी, मुझसे बड़ी गलती हो गई। अब क्या करूँ?\" दादी ने छड़ी उठाई। \"पहले सच्चे दिल से माफ़ी माँगो। फिर मैं तुम्हारे साथ चलूँगी।\" मीठू दादी की पीठ पर बैठ गया, और दादी जितनी तेज़ चल सकती थीं, उतनी तेज़ चल पड़ीं। टक-टक-टक!",
+      "image_prompt": "Mithu the parrot riding on top of Dadi the tortoise's moss-green shell as she hurries along a forest path with her walking stick, both with determined faces; leaves swirling in the wind.",
+      "characters": ["mithu", "dadi"]
+    },
+    {
+      "narration": "मैदान में पहुँचकर मीठू ने सिर झुकाया। \"दोस्तों, कल मैंने झूठ बोला था। मुझे माफ़ कर दो। पर आज मैं सच कह रहा हूँ, ऊपर देखो!\" दादी बोलीं, \"बच्चों, मीठू सच कह रहा है। सुनो, हवा कैसे सूँ-सूँ कर रही है।\" सबने आसमान देखा। सचमुच काले बादल!",
+      "image_prompt": "Meadow gathering: Mithu the parrot bowing his head humbly beside Dadi the tortoise pointing her stick at the dark sky; rabbits, deer and ducks look up at the clouds with surprised faces; medium shot.",
+      "characters": ["mithu", "dadi"]
+    },
+    {
+      "narration": "अब सब जल्दी-जल्दी घर की ओर चले। मीठू ने भी खूब मदद की। उसने खरगोश के कपड़े उतारे, बत्तखों के खिलौने उठाए और हर घर के ऊपर उड़कर गिनती की। \"एक, दो, तीन... सब अंदर हैं!\" फिर टप-टप-टप बारिश शुरू हुई और हवा ज़ोर से चली।",
+      "image_prompt": "Busy evening scene with first raindrops: Mithu the parrot carrying small clothes in his beak from a washing line, rabbits hopping into a cosy mud house, ducks waddling home with toys; Dadi the tortoise watching from a doorway.",
+      "characters": ["mithu", "dadi"]
+    },
+    {
+      "narration": "थोड़ी देर बाद आँधी चली गई, और आसमान में सतरंगी इंद्रधनुष निकल आया। सब बाहर आए। नन्हा खरगोश बोला, \"शुक्रिया मीठू भैया, तुमने समय पर बताया।\" मीठू शरमाया। \"और मेरा वादा, अब कोई झूठी कहानी नहीं! मज़ाक करूँगा, पर सच्चे गानों वाला। टें-टें-टें!\"",
+      "image_prompt": "After the rain: a bright rainbow over the wet sparkling forest, Mithu the parrot happily singing on a low branch, rabbits, deer and ducks smiling up at him, puddles reflecting the colourful sky.",
+      "characters": ["mithu"]
+    },
+    {
+      "narration": "दादी कछुआ मुस्कुराईं। \"शाबाश मीठू! बच्चों, झूठ बोलकर हँसना एक पल को मज़ेदार लगता है, पर उससे भरोसा टूट जाता है। और जब भरोसा टूटता है, तो सच्ची बात भी कोई नहीं सुनता।\" तो बच्चों, याद रखना: हमेशा सच बोलो। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm golden evening under the rainbow: Dadi Kachhua, a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border and a walking stick, smiling with Mithu the parrot perched on her stick; both wave goodbye toward the viewer.",
+      "characters": ["dadi", "mithu"]
+    }
+  ],
+  "yt_title": "मीठू और झूठी कहानी 🦜 | हमेशा सच बोलो | हिंदी कहानी",
+  "yt_description": "शरारती मीठू तोता पूरे हरियाली वन को एक झूठी दैत्य की कहानी सुनाकर डरा देता है। पर जब सच में आँधी आती है, तो कोई उसकी बात नहीं मानता। अब मीठू क्या करेगा?\n\nइस कहानी की सीख: हमेशा सच बोलो। झूठ से भरोसा टूट जाता है, और फिर सच्ची बात भी कोई नहीं सुनता।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #सचबोलो #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "moral stories for kids",
+    "honesty story",
+    "सच बोलो कहानी",
+    "jhoothi kahani",
+    "parrot story hindi",
+    "तोते की कहानी",
+    "hindi cartoon",
+    "bedtime stories hindi",
+    "kids story hindi",
+    "hariyali van",
+    "naitik kahaniyan",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Mithu the green parrot with a sheepish guilty grin, one wing over his beak, in front of a forest with dark storm clouds on one side and a bright rainbow on the other, Dadi the tortoise raising an eyebrow beside him."
+}

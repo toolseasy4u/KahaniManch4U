@@ -1,0 +1,86 @@
+{
+  "title": "गोलू का दाँत",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में मिठाई मेला लगा है। रंग-बिरंगी झंडियाँ, गरम-गरम जलेबी, गोल-गोल लड्डू और नरम-नरम गुलाब जामुन! सबसे आगे खड़ा है गोलू हाथी, सूँड़ हिलाते हुए। \"वाह! आज तो मैं सारी मिठाइयाँ चखूँगा!\"",
+      "image_prompt": "Wide cheerful shot of a small sweets fair in Hariyali Van: colourful bunting, stalls with jalebis, laddoos and gulab jamuns, and Golu the baby elephant at the front with his trunk raised in delight; bright late-morning sun.",
+      "characters": ["golu"]
+    },
+    {
+      "narration": "गोलू ने एक लड्डू खाया, फिर दो, फिर पाँच! फिर जलेबी की पूरी प्लेट, सुड़प-सुड़प! चिंटू चूहा बोला, \"गोलू, इतनी मिठाई क्यों खा रहे हो? पेट में जगह कैसे बनती है? और दाँतों को क्या लगता होगा?\" गोलू हँसा, \"अरे, हाथी का पेट बड़ा होता है!\"",
+      "image_prompt": "Golu the baby elephant happily stuffing a laddoo into his mouth with a stack of empty plates beside him, Chintu the mouse standing on the stall counter looking up with a curious, puzzled face; medium shot.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "रात को सब सो रहे थे, तभी आवाज़ आई, \"ऊँ-ऊँ-ऊँ! आह!\" गोलू अपना गाल पकड़कर बैठा था। उसका एक पिछला दाँत टीस-टीस कर रहा था। चिंटू आँखें मलता हुआ आया। \"क्या हुआ गोलू? पेट में दर्द? सिर में? कान में?\" \"नहीं चिंटू, दाँत में!\"",
+      "image_prompt": "Night inside Golu's cosy mud house lit by a small oil lamp: Golu the baby elephant sitting on his bed holding his swollen cheek with a sad face, Chintu the mouse in pyjamas rubbing sleepy eyes at the doorway.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "चिंटू दौड़कर दादी कछुआ को बुला लाया। दादी ने लालटेन ऊपर करके देखा। \"हम्म, मिठाई ज़्यादा, सफ़ाई कम! आज रात लौंग वाला गुनगुना पानी पीकर कुल्ला करो। सुबह हम डॉक्टर भालू के पास चलेंगे।\" गोलू ने धीरे से पूछा, \"दादी, क्या डॉक्टर सुई लगाएँगे?\"",
+      "image_prompt": "Dadi the wise old tortoise holding up a lantern to look at Golu's cheek, Golu rinsing his mouth from a small clay cup, Chintu holding the cup for him; warm lantern glow, close framing.",
+      "characters": ["dadi", "golu", "chintu"]
+    },
+    {
+      "narration": "सुबह तीनों पहुँचे डॉक्टर भालू के छोटे-से दवाखाने में। डॉक्टर भालू ने गोल चश्मा लगाया और मुस्कुराए। \"डरो मत गोलू, आज सुई नहीं, बस देखेंगे। चलो, मुँह खोलो... आआआ!\" गोलू ने मुँह खोला। इतना बड़ा कि चिंटू टॉर्च लेकर अंदर झाँकने लगा!",
+      "image_prompt": "Bright little clinic under a tree: a kind big brown bear doctor in a white coat with a stethoscope and round glasses smiling, Golu the baby elephant sitting on a wide stool with his mouth open very wide, Chintu the mouse peeking in with a tiny torch, Dadi the tortoise watching.",
+      "characters": ["golu", "chintu", "dadi"]
+    },
+    {
+      "narration": "\"अरे वाह! ये तो गुफा जैसी है!\" चिंटू की आवाज़ गूँजी, गुफा-गुफा-गुफा! सब हँस पड़े, गोलू भी। डॉक्टर भालू बोले, \"देखो, यहाँ मिठाई के चिपके टुकड़े हैं। इन पर नन्हे कीटाणु पार्टी करते हैं और दाँत में छोटा-सा छेद बना देते हैं। इसीलिए दर्द होता है।\"",
+      "image_prompt": "Funny close-up: Chintu the mouse standing at the edge of Golu's wide-open mouth shining a tiny torch inside, his voice echoing, Golu's eyes squinting with laughter; the bear doctor in a white coat pointing with a small mirror tool.",
+      "characters": ["chintu", "golu"]
+    },
+    {
+      "narration": "डॉक्टर भालू ने धीरे-धीरे दाँत साफ़ किया और उसमें दवा भर दी। \"बस हो गया!\" गोलू हैरान था, \"इतनी जल्दी? दर्द भी नहीं हुआ!\" फिर डॉक्टर ने एक बड़ा-सा टूथब्रश निकाला। गोलू की आँखें गोल हो गईं। \"इतना बड़ा ब्रश? ये तो झाड़ू जैसा है!\"",
+      "image_prompt": "The kind bear doctor in a white coat proudly holding up an extra-large toothbrush almost as tall as Chintu, Golu the baby elephant staring at it with round surprised eyes, Chintu laughing beside him; clinic shelves with jars in the background.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "डॉक्टर भालू ने सिखाया, \"ऊपर-नीचे, गोल-गोल, आगे-पीछे, हर दाँत को बोलो हेलो! सुबह उठकर एक बार, और रात को सोने से पहले एक बार।\" चिंटू तुरंत बोला, \"और रात को क्यों? रात में तो हम कुछ खाते ही नहीं!\" डॉक्टर हँसे, \"ताकि कीटाणु रात भर पार्टी न करें!\"",
+      "image_prompt": "The bear doctor demonstrating brushing on a big model of teeth, Golu copying the up-down motion with his giant brush in the air, Chintu raising his hand with a question; cheerful classroom-like framing inside the clinic.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "\"और गोलू,\" डॉक्टर भालू ने एक टोकरी आगे की, \"मिठाई कभी-कभी, थोड़ी-सी। पर सेब, गाजर और अमरूद रोज़! ये कुरकुरे फल दाँतों को मज़बूत बनाते हैं।\" गोलू ने गाजर चबाई, कुर्र-कुर्र-कुर्र! \"अरे, ये तो जलेबी से भी मज़ेदार आवाज़ करती है!\"",
+      "image_prompt": "Golu the baby elephant happily crunching a carrot from a basket full of apples, carrots and guavas, crumbs flying, Chintu nibbling a small apple slice; the bear doctor in a white coat smiling with a thumbs up.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "अगली सुबह नदी किनारे एक मज़ेदार नज़ारा था। गोलू अपना बड़ा ब्रश चला रहा था, और चिंटू अपना नन्हा-सा ब्रश। दोनों गाना गा रहे थे, \"ऊपर-नीचे, गोल-गोल, चमको मेरे दाँत अनमोल!\" झाग के बुलबुले उड़-उड़कर हवा में तैरने लगे। पप-पप-पप!",
+      "image_prompt": "Sunny morning at the river with stepping stones: Golu the baby elephant brushing with his huge toothbrush and Chintu the mouse with a tiny one, side by side, foamy bubbles floating in the air, birds watching; wide shot.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "कुछ ही दिनों में गोलू का दर्द बिल्कुल ग़ायब हो गया। जब वो मुस्कुराया, तो उसके दाँत चमक उठे, टिंग! चिंटू ने आँखों पर हाथ रख लिया। \"अरे गोलू, धीरे मुस्कुराओ, मेरी आँखें चौंधिया गईं!\" दोनों खिलखिलाकर हँस पड़े।",
+      "image_prompt": "Golu the baby elephant giving a huge bright smile with a playful sparkle on his clean teeth, Chintu the mouse comically shielding his eyes with both hands, both laughing in front of the mango orchard; close-up.",
+      "characters": ["golu", "chintu"]
+    },
+    {
+      "narration": "दादी कछुआ ने प्यार से गोलू की पीठ थपथपाई। \"शाबाश बच्चों! मिठाई खाना मना नहीं है, पर दाँतों की सफ़ाई ज़रूरी है। सुबह और रात ब्रश करो, और खूब सारे फल खाओ।\" तो बच्चों, याद रखना: रोज़ दाँत साफ़ करो। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset under the giant banyan tree: Dadi Kachhua, a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border and a walking stick, patting Golu the baby elephant, Chintu the mouse holding his tiny toothbrush; all three wave goodbye toward the viewer.",
+      "characters": ["dadi", "golu", "chintu"]
+    }
+  ],
+  "yt_title": "गोलू का दाँत 🐘🦷 | रोज़ ब्रश करने की सीख | हिंदी कहानी",
+  "yt_description": "मिठाई मेले में गोलू हाथी ने ढेर सारे लड्डू और जलेबियाँ खा लीं, और रात को उसका दाँत दर्द करने लगा! डॉक्टर भालू के दवाखाने में गोलू क्या नया सीखेगा?\n\nइस कहानी की सीख: रोज़ सुबह और रात दाँत साफ़ करो, मिठाई कम और फल ज़्यादा खाओ।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #goodhabits #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "moral stories for kids",
+    "brushing teeth story",
+    "दाँत साफ़ करो",
+    "good habits for kids",
+    "अच्छी आदतें",
+    "elephant story",
+    "हाथी की कहानी",
+    "hindi cartoon",
+    "kids story hindi",
+    "bedtime stories hindi",
+    "hariyali van",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Golu the baby elephant holding a giant toothbrush and smiling with sparkling clean teeth, Chintu the mouse beside him holding a tiny toothbrush, bubbles floating around, bright blue sky."
+}

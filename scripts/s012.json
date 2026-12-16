@@ -1,0 +1,86 @@
+{
+  "title": "चिंटू का पहला स्कूल दिन",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में सुबह-सुबह मुर्गे ने कुकड़ूँ-कूँ किया। आज बहुत खास दिन है, क्योंकि आज चिंटू चूहे का स्कूल में पहला दिन है! नया लाल बस्ता तैयार है, नई पेंसिल तैयार है। पर चिंटू? चिंटू दरवाज़े पर खड़ा है, कान नीचे लटकाए।",
+      "image_prompt": "Early morning outside Chintu's small colourful mud house with rangoli at the door: Chintu the mouse standing at the doorstep with his red satchel, ears drooping and a nervous face, a rooster crowing on the roof, soft golden sunrise.",
+      "characters": ["chintu"]
+    },
+    {
+      "narration": "तभी फुदकती हुई आई रानी गिलहरी। \"चलो चिंटू, आज मैं तुम्हें स्कूल ले चलती हूँ!\" चिंटू ने एक साँस में पूछा, \"रानी दीदी, वहाँ कौन होगा? अगर किसी ने मुझसे बात न की तो? अगर मुझे जवाब न आया तो? अगर मैं रास्ता भूल गया तो?\"",
+      "image_prompt": "Rani the squirrel in her pink polka-dot frock arriving with a cheerful wave, Chintu the mouse talking very fast with worried eyes and hands raised; medium two-shot on the village path.",
+      "characters": ["rani", "chintu"]
+    },
+    {
+      "narration": "रानी हँस पड़ी। \"अरे, इतने सारे अगर-मगर! सुनो, रास्ता मैं याद करवाती हूँ। पहले बड़ा बरगद, फिर पत्थरों वाली नदी, फिर आम का बगीचा, और फिर... नीम का पेड़!\" चिंटू उँगलियों पर गिनता गया, \"बरगद, नदी, आम, नीम। बरगद, नदी, आम, नीम!\"",
+      "image_prompt": "Rani the squirrel pointing ahead like a tour guide as she walks, Chintu the mouse counting on his tiny fingers beside her, passing the giant banyan tree with the river and mango orchard visible ahead; wide walking shot.",
+      "characters": ["rani", "chintu"]
+    },
+    {
+      "narration": "और ये रहा नीम के पेड़ के नीचे हमारा प्यारा स्कूल! ज़मीन पर रंगीन चटाइयाँ बिछी थीं, एक तरफ़ पानी का मटका था, और डाल से झूला लटक रहा था। वहाँ नन्हे खरगोश, बत्तख के बच्चे और एक छोटा हिरन बैठे थे। चिंटू झट से रानी के पीछे छुप गया।",
+      "image_prompt": "Wide view of the little open-air school under a big neem tree: colourful mats on the ground, a clay water pot, a wooden swing hanging from a branch, a blank slate board on an easel, baby rabbits, ducklings and a small fawn sitting; Chintu the mouse peeking shyly from behind Rani the squirrel.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "रानी ने धीरे से उसे आगे किया। \"देखो, ये है किताबों का कोना, यहाँ चित्रों वाली किताबें हैं। ये है झूला, छुट्टी में झूलेंगे। और ये तुम्हारी जगह, मेरे बिल्कुल पास।\" चिंटू चटाई पर बैठा, पर उसका दिल अब भी धक्-धक् कर रहा था।",
+      "image_prompt": "Rani the squirrel showing Chintu the mouse a cosy reading corner with a stack of colourful picture books without any lettering, Chintu holding his satchel strap tightly and looking around with wide eyes; close medium shot.",
+      "characters": ["rani", "chintu"]
+    },
+    {
+      "narration": "चिंटू ने अपनी स्लेट निकाली, तो वो हाथ से फिसल गई। खटाक! चिंटू घबरा गया। तभी बत्तख के एक बच्चे ने स्लेट उठाकर दी। \"लो! मेरी भी कल गिर गई थी, और परसों भी, और उससे पहले भी!\" चिंटू की हँसी छूट गई। पहली बार उसके कान ऊपर उठे।",
+      "image_prompt": "A cute fluffy yellow duckling handing a small slate back to Chintu the mouse on the mat, both starting to giggle, Chintu's ears perking up; close-up at mat level with the neem tree blurred behind.",
+      "characters": ["chintu"]
+    },
+    {
+      "narration": "तभी फर्र-फर्र करता मीठू तोता नीम की डाल पर आ बैठा। \"सुप्रभात बच्चों! आज की कविता का समय!\" सब बच्चों ने ताली बजाई। मीठू ने पंख हिलाकर गाया, \"नीम के नीचे बैठे हम, पढ़ते-लिखते कभी न कम! हँसते-गाते सीखें रोज़, दोस्त बनाएँ नए हर रोज़!\"",
+      "image_prompt": "Mithu the green parrot with his purple bow tie perched on a low neem branch, conducting with his wings like a music teacher, the little animal students clapping on their mats below, Chintu and Rani among them; low-angle shot.",
+      "characters": ["mithu", "chintu", "rani"]
+    },
+    {
+      "narration": "दूसरी बार गाने में चिंटू भी साथ गाने लगा, और तीसरी बार तो सबसे ज़ोर से वही गा रहा था! मीठू बोला, \"वाह! नए बच्चे ने तो कमाल कर दिया!\" चिंटू ने हाथ उठाया, \"मीठू भैया, एक सवाल? तोते हरे क्यों होते हैं? और आप इतना अच्छा कैसे गाते हैं?\"",
+      "image_prompt": "Chintu the mouse standing up on his mat singing happily with his arms open, then raising his hand eagerly; Mithu the parrot on the branch looking delighted and a bit flattered; classmates smiling around them.",
+      "characters": ["chintu", "mithu"]
+    },
+    {
+      "narration": "मीठू हँसा, \"हरे इसलिए, ताकि पत्तों में छुपकर खेल सकूँ! और गाना? रोज़ अभ्यास करने से!\" फिर खाने की छुट्टी हुई। चिंटू ने अपनी मूँगफली निकाली और बत्तख के बच्चे और छोटे हिरन के साथ बाँट ली। कुट-कुट-कुट! खाना मिलकर और भी स्वादिष्ट लगा।",
+      "image_prompt": "Lunch break picnic under the neem tree: Chintu the mouse sharing peanuts from a small cloth bundle with the yellow duckling and a little fawn, all three munching and laughing, Rani the squirrel nearby eating a nut; warm midday light.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "छुट्टी में सब झूले पर गए। चिंटू, बत्तख का बच्चा और हिरन, तीनों एक साथ झूले पर! ऊपर-नीचे, ऊपर-नीचे, वूऽऽऽ! रानी झूला धकेलते हुए बोली, \"देखा चिंटू? सुबह तो तुम मेरे पीछे छुप रहे थे!\" चिंटू शरमा गया। \"वो तो... सुबह की बात थी!\"",
+      "image_prompt": "Playful swing scene: Chintu the mouse, the yellow duckling and the little fawn sitting together on a wooden swing hanging from the neem tree, mid-swing and laughing, Rani the squirrel pushing them from behind; dynamic side angle.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "शाम को घर लौटते हुए चिंटू उछल-उछलकर चल रहा था। \"रानी दीदी, कल स्कूल कितने बजे खुलेगा? क्या मैं अभी से बस्ता तैयार कर लूँ? और कल कौन-सी कविता होगी?\" रानी ने माथा पकड़ लिया। \"अरे बाबा, अब तो तुम्हें घर भेजना मुश्किल हो गया!\"",
+      "image_prompt": "Golden evening walk home past the mango orchard: Chintu the mouse skipping and bouncing with excitement, satchel swinging, Rani the squirrel laughing and playfully holding her forehead; long shadows, warm sunset sky.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "बरगद के नीचे दादी कछुआ ने सारी बात सुनी और मुस्कुराईं। \"देखा चिंटू? नई जगह पहले अनजानी लगती है, पर एक दोस्त, एक गाना और एक मुस्कान, और सब अपना-सा लगने लगता है।\" तो बच्चों, याद रखना: नई जगह पर दोस्त बनाओ, डर अपने आप चला जाएगा। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm dusk under the giant banyan tree: Dadi Kachhua, a wise old grandmother tortoise with a moss-green patterned shell, round spectacles, white shawl with a red border and a walking stick, smiling at Chintu the mouse with his red satchel, Rani the squirrel beside him and Mithu the parrot on a low branch; all wave goodbye toward the viewer.",
+      "characters": ["chintu", "rani", "mithu"]
+    }
+  ],
+  "yt_title": "चिंटू का पहला स्कूल दिन 🐭🎒 | नए दोस्त बनाओ | हिंदी कहानी",
+  "yt_description": "आज चिंटू चूहे का स्कूल में पहला दिन है, और उसके मन में ढेर सारे अगर-मगर हैं! क्या रानी दीदी और मीठू भैया की मदद से चिंटू का डर भाग जाएगा?\n\nइस कहानी की सीख: नई जगह पर दोस्त बनाओ, डर अपने आप चला जाएगा। एक मुस्कान और एक दोस्त सब कुछ आसान बना देते हैं।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #firstdayofschool #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "moral stories for kids",
+    "first day of school story",
+    "स्कूल का पहला दिन",
+    "making friends story",
+    "नए दोस्त",
+    "mouse story hindi",
+    "चूहे की कहानी",
+    "school rhyme hindi",
+    "hindi cartoon",
+    "bedtime stories hindi",
+    "hariyali van",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Chintu the mouse with his red satchel grinning happily on a wooden swing under a big neem tree, Rani the squirrel waving and Mithu the parrot singing on a branch above, bright cheerful morning colours."
+}

@@ -1,0 +1,86 @@
+{
+  "title": "कान्हा और साफ़ यमुना",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज फिर चलते हैं गोकुल, यमुना नदी के किनारे। पर आज कुछ ठीक नहीं है। यमुना का पानी, जो हमेशा नीला और चमकीला रहता था, आज मटमैला और काला-सा हो गया है। पानी पर झाग तैर रहा है, और मछलियाँ भी उदास हैं।",
+      "image_prompt": "Wide morning shot of the Yamuna riverbank at Gokul: the river water looks murky dark and foamy instead of blue, kadamb trees drooping a little, sad cartoon fish peeking out, mud houses in the distance; slightly grey sky.",
+      "characters": []
+    },
+    {
+      "narration": "गायें पानी पीने आईं, पर सूँघकर पीछे हट गईं। \"मूँ-ऊँ,\" उनका पेट गड़बड़ हो गया था। ग्वाल-बाल परेशान थे। एक दोस्त बोला, \"कान्हा, नदी के अंदर कालिया नाग रहता है। उसी के कारण पानी गंदा हो गया है। अब हम क्या करें?\"",
+      "image_prompt": "Cows and calves stepping back from the murky river with unhappy faces, little cowherd boys gathered around Little Krishna with worried expressions, Krishna listening thoughtfully with his flute in his sash; medium shot on the bank.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "कान्हा ने अपनी बाँसुरी उठाई और मुस्कुराए। \"चिंता मत करो दोस्तों! यमुना मैया हमें रोज़ पानी देती हैं। आज हम यमुना मैया की मदद करेंगे।\" दोस्तों ने पूछा, \"पर कैसे?\" कान्हा ने आँख मारी, \"देखते जाओ!\" और वो कदंब के पेड़ पर चढ़ गए।",
+      "image_prompt": "Little Krishna with soft blue skin and a peacock feather confidently climbing a tall kadamb tree by the river, smiling down at his friends who look up in wonder; low-angle shot with sunlight through the leaves.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "सबसे ऊँची डाल से कान्हा ने हाथ फैलाए, और... छपाक! सीधे यमुना में! किनारे पर सबकी साँस रुक गई। पर पानी के अंदर कान्हा के चारों ओर एक प्यारी-सी सुनहरी रोशनी चमक रही थी। कान्हा मज़े से तैरते हुए नीचे गए।",
+      "image_prompt": "Little Krishna mid-air leaping joyfully from a kadamb branch toward the river with arms spread wide, a big splash below, his friends on the bank gasping with hands on their cheeks; a soft golden glow surrounding Krishna.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "नदी के बीच से बुलबुले उठे, बुल-बुल-बुल! और बाहर निकला कालिया नाग, पाँच फनों वाला, पर गुस्से में मुँह फुलाए। \"कौन है? मेरे घर में कौन कूदा? मेरी नींद खराब कर दी!\" उसके पाँचों सिर एक साथ बोले, जैसे पाँच शिकायती बच्चे एक साथ बोल रहे हों!",
+      "image_prompt": "A big five-headed river serpent drawn as a grumpy round-faced cartoon with puffed cheeks and comical frowns (not scary at all), rising out of the murky water with bubbles, all five heads talking at once; Little Krishna floating calmly nearby inside a soft golden glow.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "कान्हा ने प्यार से कहा, \"कालिया, तुम्हारी वजह से पानी गंदा हो गया है। गायें प्यासी हैं, बच्चे खेल नहीं पा रहे।\" कालिया ने मुँह बनाया, \"हुँह! मैं कहीं नहीं जाऊँगा!\" कान्हा मुस्कुराए, \"ठीक है, तो पहले थोड़ा नाच हो जाए!\" और कान्हा उछलकर उसके फन पर जा चढ़े।",
+      "image_prompt": "Little Krishna hopping lightly up onto one of the grumpy cartoon serpent's heads with a playful grin, the serpent's five heads looking cross-eyed and surprised; river ripples, gentle mid-morning light; medium shot.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "कान्हा ने बाँसुरी बजाई, तू-रू-रू-रू! और एक फन से दूसरे फन पर छम-छम नाचने लगे। एक फन ऊपर, एक नीचे, एक दाएँ, एक बाएँ! कालिया के सिर गोल-गोल घूमने लगे। \"अरे-अरे, ये क्या हो रहा है? मुझे तो चक्कर आ रहे हैं!\"",
+      "image_prompt": "Joyful dance scene: Little Krishna playing his bamboo flute while dancing gracefully from one serpent head to the next, the grumpy cartoon serpent's five heads bobbing up and down with dizzy swirly eyes, musical sparkles and a golden glow in the air; dynamic wide shot over the river.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "किनारे पर ग्वाल-बाल ताली बजाने लगे, \"वाह कान्हा, वाह!\" गायें भी पूँछ हिलाने लगीं। बाँसुरी की धुन इतनी मीठी थी कि मछलियाँ भी पानी से उछल-उछलकर नाचने लगीं, छप-छप-छप! आसमान से फूल बरसने लगे। पूरी यमुना में संगीत भर गया।",
+      "image_prompt": "Cheerful riverbank: little cowherd boys clapping and dancing, cows swishing their tails happily, cartoon fish jumping out of the water in an arc, soft flower petals drifting down from the sky; Little Krishna dancing on the serpent in the background.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "आखिर में कालिया के पाँचों सिर थककर एक साथ बोले, \"बस-बस, कान्हा! मैं मान गया! मुझसे गलती हुई। बताओ, मैं क्या करूँ?\" कान्हा फन से उतरे और प्यार से बोले, \"तुम समुद्र में जाकर रहो। वहाँ बहुत बड़ा घर है, और यमुना सबके लिए साफ़ रहेगी।\"",
+      "image_prompt": "The grumpy cartoon serpent now looking tired and sorry, all five heads bowing politely, Little Krishna standing on the water in a soft golden glow, gently raising his hand in blessing with a kind smile; calm close-up.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "कालिया बोला, \"पर रास्ते में कोई मुझे परेशान करे तो?\" कान्हा हँसे, \"मेरे पैरों के निशान तुम्हारे फन पर चमक रहे हैं। जो भी इन्हें देखेगा, तुम्हें कुछ नहीं कहेगा।\" कालिया खुश हो गया। \"धन्यवाद कान्हा!\" और वो अपने परिवार के साथ समुद्र की ओर तैर गया।",
+      "image_prompt": "The serpent, now smiling, swimming away down the river toward the distant sea with tiny glowing footprints shining on its heads, waving goodbye with its tail; Little Krishna waving back from the water; wide shot along the river.",
+      "characters": ["krishna", "guest"]
+    },
+    {
+      "narration": "और फिर कमाल हो गया! यमुना का पानी धीरे-धीरे फिर से नीला और चमकीला हो गया। मछलियाँ खुश, चिड़ियाँ खुश, और गायें मज़े से पानी पीने लगीं, सुड़प-सुड़प! ग्वाल-बालों ने कान्हा को कंधे पर उठा लिया। \"जय हो कान्हा की!\"",
+      "image_prompt": "The Yamuna river sparkling clean and blue again in bright sunshine, cows happily drinking, birds flying, fish smiling in clear water, little cowherd boys lifting Little Krishna on their shoulders and cheering on the bank; wide joyful shot.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "तो बच्चों, कान्हा ने यमुना मैया को साफ़ किया। हमें भी अपनी नदी, तालाब और पानी को साफ़ रखना है, उसमें कभी कचरा या प्लास्टिक नहीं फेंकना है। याद रखना: नदी और पानी को साफ़ रखो। बोलो, जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Golden sunset over the clean sparkling Yamuna: Little Krishna sitting on a low kadamb branch above the water playing his flute, cows resting on the bank, soft golden glow around him, Krishna smiling and waving gently toward the viewer.",
+      "characters": ["krishna"]
+    }
+  ],
+  "yt_title": "कान्हा और साफ़ यमुना 🦚🌊 | कालिया नाग की कहानी | धार्मिक कहानी",
+  "yt_description": "गोकुल में यमुना का पानी गंदा हो गया और गायें प्यासी रह गईं। नन्हे कान्हा ने बाँसुरी बजाकर कालिया नाग के फनों पर कैसा मज़ेदार नाच किया, और यमुना फिर से कैसे चमकी?\n\nइस कहानी की सीख: नदी और पानी को साफ़ रखो। पानी में कभी कचरा मत फेंको।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ। जय श्री कृष्ण!\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #krishnastory #कालियानाग #KahaniManch4U",
+  "yt_tags": [
+    "कालिया नाग",
+    "kaliya naag story",
+    "krishna kaliya",
+    "krishna story for kids",
+    "बाल कृष्ण की कहानी",
+    "धार्मिक कहानी",
+    "dharmik kahani",
+    "bhakti kahani",
+    "हिंदी कहानी",
+    "hindi kahani",
+    "बच्चों की कहानी",
+    "yamuna river story",
+    "save water story",
+    "mythology for kids hindi",
+    "kids story hindi",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Little Krishna with soft blue skin and a peacock feather playing his flute while dancing on the heads of a grumpy round-faced cartoon five-headed river serpent, sparkling blue water, golden glow, flower petals in the air."
+}

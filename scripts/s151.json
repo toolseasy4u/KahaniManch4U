@@ -1,0 +1,86 @@
+{
+  "title": "माखन चोर कान्हा",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हम चलते हैं गोकुल गाँव, जहाँ नीली-नीली यमुना नदी बहती है, गायें रंभाती हैं, मूँ-मूँ, और कदंब के पेड़ों पर चिड़ियाँ गाती हैं। इसी गाँव में रहते हैं हमारे प्यारे नन्हे कान्हा, अपनी मैया यशोदा के साथ।",
+      "image_prompt": "Wide peaceful morning view of Gokul village on the bank of the blue Yamuna river: mud houses, cows and calves grazing, kadamb trees with birds, clay pots hanging from ropes inside an open courtyard; soft devotional storybook light.",
+      "characters": []
+    },
+    {
+      "narration": "सुबह-सुबह मैया यशोदा मथानी से दही मथ रही थीं, घर्र-घर्र, घर्र-घर्र। ताज़ा पीला माखन निकला! मैया ने उसे मटकी में भरा और ऊँचे छींके पर लटका दिया। \"ये माखन शाम के लिए है, और मेरा कान्हा इसे छू भी नहीं पाएगा!\" मैया मुस्कुराईं।",
+      "image_prompt": "Maiya Yashoda in her orange saree with a green border churning curd in a big clay pot with a wooden churner, then lifting a pot of fresh butter toward a rope sling hanging from the high roof beam; warm kitchen courtyard, gentle smile.",
+      "characters": ["yashoda"]
+    },
+    {
+      "narration": "दरवाज़े के पीछे से दो बड़ी-बड़ी आँखें सब देख रही थीं। वो थे नन्हे कान्हा! जैसे ही मैया पानी भरने गईं, कान्हा ने धीरे से अपने दोस्तों को बुलाया। \"श्श्श! सब चुपके से आओ। आज माखन की दावत है!\" ग्वाल-बाल दबे पाँव अंदर आ गए।",
+      "image_prompt": "Little Krishna with soft blue skin and a peacock feather in his curly hair peeking from behind a wooden door with a finger on his lips, a few little cowherd boys in simple dhotis tiptoeing in behind him; playful close shot.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "पर छींका बहुत ऊँचा था। कान्हा ने हाथ बढ़ाया, फिर उचककर देखा, फिर कूदकर भी देखा। ना-ना-ना, नहीं पहुँचे! तब कान्हा ने आँख मटकाई, \"एक काम करो, तुम नीचे झुको, तुम उसके ऊपर, और सबसे ऊपर मैं!\" दोस्तों ने एक-दूसरे के कंधों पर चढ़कर मीनार बना ली।",
+      "image_prompt": "Funny moment in the courtyard: little cowherd boys forming a wobbly human pyramid on each other's shoulders, Little Krishna climbing to the very top with arms stretched toward the hanging butter pot, all giggling; low-angle shot looking up.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "मीनार डगमग-डगमग करने लगी! \"संभालो, संभालो!\" कान्हा ने मटकी पकड़ी और... ठक! मटकी हल्की-सी झुकी, और माखन छलककर सबके हाथों में आ गया। कान्हा ने अपने दोस्तों को खिलाया, और एक बड़ा गोला अपने मुँह में भी रखा। \"वाह! कितना मीठा माखन!\"",
+      "image_prompt": "Little Krishna on top of the wobbly pyramid tipping the clay pot so soft butter spills gently into his friends' hands, everyone laughing, butter smudges on cheeks; dynamic medium shot with sunlight streaming through the window.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "तभी खिड़की पर कूदकर आए नटखट बंदर। \"हूप-हूप!\" उन्होंने भी हाथ फैलाए। कान्हा हँसे, \"आओ-आओ, तुम भी खाओ! गोकुल में कोई भूखा नहीं रहेगा!\" कान्हा ने बंदरों को भी माखन बाँटा। अब तो आँगन में माखन की पूरी दावत चल रही थी, चप-चप-चप!",
+      "image_prompt": "Cheerful courtyard feast: cute little monkeys sitting on the window ledge holding out their hands, Little Krishna happily sharing butter with them, his friends licking their fingers; butter on the floor, warm bright colours.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "तभी पायल की छन-छन सुनाई दी। मैया यशोदा लौट आईं! सब दोस्त फुर्र से भाग गए, बंदर भी उछलकर पेड़ पर। बस बचे नन्हे कान्हा, बीच आँगन में खड़े, गालों पर माखन, हाथों में माखन, और नाक पर भी माखन! मैया ने कमर पर हाथ रखा। \"कान्हा!\"",
+      "image_prompt": "Maiya Yashoda standing at the courtyard doorway with hands on her hips and a pretend-stern face, Little Krishna alone in the middle with butter all over his cheeks, hands and nose, looking up with innocent wide eyes; friends running out of frame, monkeys scampering up a tree.",
+      "characters": ["yashoda", "krishna"]
+    },
+    {
+      "narration": "कान्हा ने भोला-सा मुँह बनाया। \"मैया, मैंने माखन नहीं खाया! ये तो बंदरों ने मेरे मुँह पर लगा दिया!\" मैया ने भौंहें उठाईं। \"अच्छा? और ये हाथ?\" \"मैया, मेरे हाथ तो इतने छोटे हैं, इतना ऊँचा छींका मैं कैसे छूता?\" मैया को हँसी आने लगी, पर उन्होंने हँसी रोक ली।",
+      "image_prompt": "Close two-shot: Little Krishna with butter on his face spreading his tiny hands and making silly innocent excuses, Maiya Yashoda bending down with one raised eyebrow, trying hard not to smile; soft afternoon light.",
+      "characters": ["krishna", "yashoda"]
+    },
+    {
+      "narration": "\"कान्हा, सच-सच बताओ,\" मैया ने प्यार से कहा। कान्हा ने ज़मीन की ओर देखा, फिर पैर का अँगूठा घुमाया। फिर धीरे से बोले, \"मैया... हाँ, माखन मैंने ही खाया। दोस्तों को भी खिलाया, और बंदरों को भी। मुझे माफ़ कर दो ना, मैया!\" और कान्हा ने सबसे प्यारी मुस्कान दी।",
+      "image_prompt": "Little Krishna looking down shyly and twisting his toe on the floor, then looking up with folded hands and the sweetest big smile, butter still on his cheeks; Maiya Yashoda's face softening with love; gentle close-up.",
+      "characters": ["krishna", "yashoda"]
+    },
+    {
+      "narration": "मैया का सारा गुस्सा पिघल गया, जैसे धूप में माखन पिघलता है। उन्होंने कान्हा को गोद में उठा लिया और गले से लगा लिया। \"मेरे नटखट लल्ला! सच बोलने वाला बच्चा मुझे सबसे प्यारा लगता है।\" फिर मैया ने अपने आँचल से कान्हा का माखन वाला मुँह पोंछ दिया।",
+      "image_prompt": "Heartwarming moment: Maiya Yashoda lifting Little Krishna into a loving hug and wiping his buttery face with the end of her orange saree, Krishna giggling with closed eyes; a soft golden glow around them, courtyard flowers in the background.",
+      "characters": ["yashoda", "krishna"]
+    },
+    {
+      "narration": "कान्हा ने मैया के कान में फुसफुसाया, \"मैया, अगली बार मैं पूछकर माखन खाऊँगा, और सबको बाँटूँगा भी!\" मैया हँसीं, \"ठीक है, और शाम को तुम्हारे सारे दोस्तों के लिए मैं और माखन बनाऊँगी।\" खिड़की से बंदरों ने भी झाँककर ताली बजाई, हूप-हूप!",
+      "image_prompt": "Little Krishna whispering into Maiya Yashoda's ear while sitting on her hip, both smiling; in the background the little monkeys peek through the window clapping happily; warm late-afternoon light.",
+      "characters": ["krishna", "yashoda"]
+    },
+    {
+      "narration": "तो बच्चों, देखा? कान्हा ने गलती की, पर जब सच मान लिया, तो मैया ने प्यार से गले लगा लिया। याद रखना: सच मान लो, माँ का प्यार हर गलती माफ़ कर देता है। बोलो, जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Golden sunset over Gokul by the Yamuna: Maiya Yashoda and Little Krishna sitting together on the courtyard step, Krishna playing his little flute, both smiling and waving gently toward the viewer, cows resting nearby, soft divine golden glow.",
+      "characters": ["yashoda", "krishna"]
+    }
+  ],
+  "yt_title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
+  "yt_description": "नन्हे कान्हा ने दोस्तों के साथ मीनार बनाकर ऊँचे छींके से माखन चुरा लिया, और बंदरों को भी खिलाया! जब मैया यशोदा ने पकड़ा, तो कान्हा ने कौन-से मज़ेदार बहाने बनाए?\n\nइस कहानी की सीख: सच मान लो, माँ का प्यार हर गलती माफ़ कर देता है।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ। जय श्री कृष्ण!\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #krishnastory #माखनचोर #KahaniManch4U",
+  "yt_tags": [
+    "माखन चोर कान्हा",
+    "makhan chor krishna",
+    "krishna story for kids",
+    "बाल कृष्ण की कहानी",
+    "bal krishna",
+    "धार्मिक कहानी",
+    "dharmik kahani",
+    "bhakti kahani",
+    "हिंदी कहानी",
+    "hindi kahani",
+    "बच्चों की कहानी",
+    "yashoda krishna",
+    "gokul story",
+    "mythology for kids hindi",
+    "kids story hindi",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Little Krishna with soft blue skin and a peacock feather, cheeks smeared with butter, giving a big innocent smile while holding a clay butter pot, Maiya Yashoda peeking behind with a pretend-stern loving face, bright Gokul courtyard."
+}

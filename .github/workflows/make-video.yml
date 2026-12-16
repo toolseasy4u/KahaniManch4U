@@ -2,9 +2,13 @@ name: Make cartoon video
 
 on:
   schedule:
-    - cron: "7 4 * * *"    # 09:37 IST — the day's videos (main slot)
-    - cron: "17 7 * * *"   # 12:47 IST — catch-up if GitHub delayed/skipped the first slot
-    - cron: "37 10 * * *"  # 16:07 IST — second catch-up; the app makes only what today still lacks
+    # The app makes only what today's (IST) 3 videos still lack, so extra slots are cheap (~1 min when nothing to do).
+    # Cloudflare's free 10,000 neurons behave like a rolling 24h window, so later slots pick up what frees up.
+    - cron: "7 4 * * *"    # 09:37 IST — main slot
+    - cron: "17 7 * * *"   # 12:47 IST
+    - cron: "37 10 * * *"  # 16:07 IST
+    - cron: "7 14 * * *"   # 19:37 IST
+    - cron: "37 17 * * *"  # 23:07 IST
   workflow_dispatch:
     inputs:
       force:

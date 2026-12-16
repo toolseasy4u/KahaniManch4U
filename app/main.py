@@ -154,6 +154,13 @@ def run(force=False, count=0):
             state["backlog"] -= 1
         save_state(state)
         made += 1
+    if made and cfg.get("shorts") and not cfg["mock_mode"]:
+        try:  # Shorts still missing for older videos (e.g. YouTube's daily upload cap stopped them): 2 a day
+            import shorts
+            shorts.backfill_shorts(cfg, state, stories, log, limit=2)
+        except Exception as e:
+            log.info(f"  पुराने Shorts नहीं बने: {str(e)[:200]}")
+        save_state(state)
     weekday = time.gmtime(time.time() + 5.5 * 3600).tm_wday  # 6 = Sunday (IST)
     if weekday == cfg.get("compile_weekday", 6) and state.get("last_compile") != today:
         try:

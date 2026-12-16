@@ -33,7 +33,8 @@ on:
         default: ""
 
 permissions:
-  contents: write
+  contents: write   # save progress + keep finished videos in the "videos" release
+  actions: read     # copy older videos from recent run artifacts (compilation backfill)
 
 concurrency:
   group: make-video

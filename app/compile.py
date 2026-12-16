@@ -48,7 +48,10 @@ def collage(thumbs, path, label):
 
 def make(cfg, state, stories, log):
     if len(candidates(state)) < PER_VIDEO and not cfg["mock_mode"]:
-        store.backfill(state, log)
+        try:
+            store.backfill(state, log)
+        except Exception as e:
+            log.info(f"  पुराने वीडियो नहीं मिले: {str(getattr(e, 'stderr', '') or e)[:200]}")
     ids = candidates(state)[:PER_VIDEO]
     if len(ids) < PER_VIDEO:
         log.info(f"Compilation के लिए अभी {len(ids)} कहानियाँ हैं, {PER_VIDEO} चाहिए।")

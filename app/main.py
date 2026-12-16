@@ -8,6 +8,7 @@
   python app/main.py doctor         -> test the secrets (Cloudflare + YouTube) and tell what is wrong
 """
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -81,7 +82,7 @@ def run(force=False, count=0):
             except Exception as e:
                 log.info(f"  {fn.__name__} नहीं हुआ: {str(e)[:200]}")
         save_state(state)
-    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))  # IST date
+    today = os.environ.get("KCS_TODAY") or time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))  # IST
     day = state.get("day") or {}
     done_today = day.get("n", 0) if day.get("date") == today else 0
     backlog = state.get("backlog", 0)
@@ -98,11 +99,19 @@ def run(force=False, count=0):
     made = 0
     while made < want:
         # daily mix (settings "daily_mix", e.g. "SSD"): S = Hariyali Van story, D = dharmik; falls back to the other
-        pools = [[s for s in stories if s.get("category") != "D"], [s for s in stories if s.get("category") == "D"]]
+        # a festival story goes first when its festival is 0..festival_lead_days away (IST)
+        lead = cfg.get("festival_lead_days", 2)
+        fest = [s for s in stories if s.get("festival_date") and s["id"] not in state["done"]
+                and 0 <= (time.mktime(time.strptime(s["festival_date"], "%Y-%m-%d"))
+                          - time.mktime(time.strptime(today, "%Y-%m-%d"))) / 86400 <= lead]
+        regular = [s for s in stories if not s.get("festival_date")]
+        pools = [[s for s in regular if s.get("category") != "D"], [s for s in regular if s.get("category") == "D"]]
         mix = cfg.get("daily_mix") or "S"
         if mix[(done_today + made) % len(mix)] == "D":
             pools.reverse()
-        story = next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
+        story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
+        if fest:
+            log.info(f"🎉 त्योहार की कहानी: {story.get('festival')} ({story['festival_date']})")
         if not story:
             log.info("🎉 सारी कहानियाँ पूरी! data/stories.json में नई जोड़ो।")
             state["backlog"] = 0
@@ -174,6 +183,12 @@ def check():
     ready = [s["id"] for s in pending if (SCRIPTS / f"{s['id']}.json").exists()]
     print(f"Done: {len(state['done'])}/{len(stories)}  Next: {pending[0]['id'] if pending else '-'}  "
           f"Scripts ready ahead: {len(ready)} {ready[:8]}")
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
+    soon = [s for s in pending if s.get("festival_date") and today <= s["festival_date"] <= time.strftime(
+        "%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600 + 10 * 86400))]
+    for s in soon:
+        print(f"Festival soon: {s['id']} {s['festival']} {s['festival_date']} — script "
+              f"{'ready' if (SCRIPTS / (s['id'] + '.json')).exists() else 'MISSING'}")
     return 0
 
 

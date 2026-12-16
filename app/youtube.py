@@ -56,6 +56,8 @@ def playlist_titles(story, cfg):
     cat = cfg["categories"].get(story.get("category", ""))
     if cat:
         titles.append(f"{cat} | {cfg['channel_name']}")
+    if story.get("festival"):
+        titles.append(f"त्योहारों की कहानियाँ | {cfg['channel_name']}")
     return titles
 
 

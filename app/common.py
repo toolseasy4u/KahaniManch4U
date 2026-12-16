@@ -38,7 +38,8 @@ DEFAULTS = {
     "daily_mix": "SSD",   # order of each day's videos: S = Hariyali Van story, D = dharmik story
     "images_per_video": 25,
     "shorts": True,
-    "compile_weekday": 6,      # Sunday: 5 earlier stories joined into one long video            # also upload a vertical Short of each Hariyali Van story
+    "compile_weekday": 6,
+    "festival_lead_days": 2,   # festival stories are made this many days before the festival      # Sunday: 5 earlier stories joined into one long video            # also upload a vertical Short of each Hariyali Van story
     "categories": {
         "F": "दोस्ती और मदद की कहानियाँ",
         "H": "सच्चाई और अच्छे संस्कार की कहानियाँ",

@@ -2084,5 +2084,276 @@
   "moral": "लगन और रोज़ के अभ्यास से हुनर आता है।",
   "category": "D",
   "world": "A green forest clearing with a practice target on a tree and a small clay statue of a teacher, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s165",
+  "title": "हरियाली वन का क्रिसमस पेड़",
+  "characters": [
+   "chintu",
+   "golu",
+   "mithu",
+   "rani",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "The friends decorate a big pine tree with fireflies, pine cones and paper stars. Each one secretly makes a small handmade gift for another friend (a 'secret friend' game). Golu worries his gift is too small, but Rani loves it most because he made it himself.",
+  "moral": "सबसे अच्छा तोहफ़ा प्यार से बनाया गया होता है।",
+  "category": "F",
+  "festival": "क्रिसमस",
+  "festival_date": "2026-12-25"
+ },
+ {
+  "id": "s166",
+  "title": "नए साल का वादा",
+  "characters": [
+   "chintu",
+   "bholu",
+   "mithu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "On New Year's eve Dadi Kachhua asks each friend for one small promise for the new year. Bholu promises to wake up early, Mithu to share his berries, Chintu to finish his homework first. A month later they check a promise board together and cheer each other on.",
+  "moral": "छोटे-छोटे अच्छे वादे रोज़ निभाओ, तो पूरा साल अच्छा बनता है।",
+  "category": "G",
+  "festival": "नया साल",
+  "festival_date": "2027-01-01"
+ },
+ {
+  "id": "s167",
+  "title": "चिंटू की पतंग",
+  "characters": [
+   "chintu",
+   "golu",
+   "mithu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "On Makar Sankranti the friends fly colourful kites and eat til-gud laddoos. A kite string gets tangled around a little bird on a branch. Mithu calms the bird and Golu gently untangles it with his trunk. They decide to fly kites only in open fields, with plain cotton string, away from birds' trees.",
+  "moral": "त्योहार मनाओ, पर पक्षियों और दूसरों का भी ध्यान रखो।",
+  "category": "N",
+  "festival": "मकर संक्रांति",
+  "festival_date": "2027-01-14"
+ },
+ {
+  "id": "s168",
+  "title": "हरियाली वन का गणतंत्र दिवस",
+  "characters": [
+   "golu",
+   "rani",
+   "bholu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "For Republic Day the animals of Hariyali Van write their own 'van ke niyam' together: queue at the pond, no littering, quiet time for the little ones. Everyone, big or small, gets a say. Bholu learns that rules made together are for everyone, even for him. They end with a happy parade and the tricolour.",
+  "moral": "नियम सबके लिए बराबर होते हैं और मिलकर बनाए नियम सब निभाते हैं।",
+  "category": "H",
+  "festival": "गणतंत्र दिवस",
+  "festival_date": "2027-01-26"
+ },
+ {
+  "id": "s169",
+  "title": "गोलू की पहली किताब",
+  "characters": [
+   "golu",
+   "chintu",
+   "rani",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "On Vasant Panchami everyone wears yellow, the mustard fields are blooming, and Dadi Kachhua starts a little school under the banyan tree. Golu is shy because he cannot read yet. With patient friends and a picture book, he reads his first word by the end of the day.",
+  "moral": "सीखने की शुरुआत कभी भी हो सकती है, बस मन लगाओ।",
+  "category": "L",
+  "festival": "वसंत पंचमी",
+  "festival_date": "2027-02-11"
+ },
+ {
+  "id": "s170",
+  "title": "नीलकंठ महादेव",
+  "characters": [
+   "shiv",
+   "parvati"
+  ],
+  "guest": "devas and friendly asuras pulling a huge rope wrapped around a mountain in the ocean (cartoon, gentle)",
+  "plot": "When the gods and asuras churn the ocean of milk, along with treasures a dark cloud of poison rises and everyone is afraid. Bhagwan Shiv calmly takes the poison in his throat to keep the whole world safe; Mata Parvati gently holds his throat so it stays there, and his throat turns blue - Neelkanth. Shown only as a soft glow, nothing scary.",
+  "moral": "जो दूसरों की भलाई के लिए आगे आता है, वही सच्चा महान है।",
+  "category": "D",
+  "festival": "महाशिवरात्रि",
+  "festival_date": "2027-03-06",
+  "world": "The great ocean of milk with Mount Mandara, and snowy Kailash, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s171",
+  "title": "फूलों वाली होली",
+  "characters": [
+   "chintu",
+   "golu",
+   "mithu",
+   "rani",
+   "bholu"
+  ],
+  "guest": "",
+  "plot": "The friends plan Holi. Bholu wants to throw shiny chemical colours, but Rani shows how to make soft colours from marigold, beetroot and spinach. They ask before putting colour on anyone, keep colour away from eyes, and save water. The shy new rabbit joins in when they ask her kindly.",
+  "moral": "होली प्यार से खेलो — पूछकर रंग लगाओ और प्राकृतिक रंग चुनो।",
+  "category": "G",
+  "festival": "होली",
+  "festival_date": "2027-03-22"
+ },
+ {
+  "id": "s172",
+  "title": "राम जी का जन्मदिन",
+  "characters": [
+   "ram"
+  ],
+  "guest": "King Dasharatha and Mata Kaushalya, kind royal parents in golden clothes, and the happy people of Ayodhya",
+  "plot": "Ayodhya celebrates the birth of baby Ram: bells, flowers and happy songs. As little Ram grows he is kind to everyone — he shares his food, helps an old man carry water, and keeps every promise. The story ends with the people of Ayodhya celebrating Ram Navami today.",
+  "moral": "राम जी की तरह सच बोलो, वादा निभाओ और सबसे प्यार करो।",
+  "category": "D",
+  "festival": "राम नवमी",
+  "festival_date": "2027-04-15",
+  "world": "Royal Ayodhya decorated with flowers, diyas and rangoli, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s173",
+  "title": "हनुमान जी और संजीवनी बूटी",
+  "characters": [
+   "lakshman",
+   "ram"
+  ],
+  "guest": "adult Hanuman ji: strong kind monkey god with a golden crown, orange-red skin, red dhoti and a golden mace; Sushen Vaidya, a wise old healer",
+  "plot": "Lakshman is very tired and unwell. The healer says only the Sanjeevani herb from the far Himalaya can help before sunrise. Hanuman ji flies through the night; on the mountain he cannot find which plant it is, so he lifts the whole mountain and brings it. Lakshman gets well and everyone hugs Hanuman ji.",
+  "moral": "सच्ची लगन और भक्ति से कोई काम मुश्किल नहीं।",
+  "category": "D",
+  "festival": "हनुमान जयंती",
+  "festival_date": "2027-04-20",
+  "world": "A forest camp near the sea and the Himalayan mountains at night, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s174",
+  "title": "हरियाली वन का आज़ादी उत्सव",
+  "characters": [
+   "chintu",
+   "mithu",
+   "golu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "On Independence Day the friends ask Dadi Kachhua what freedom means. She explains that freedom comes with duty. They celebrate by cleaning the river bank together, planting saplings and singing, and Mithu flies a tiny tricolour high in the sky.",
+  "moral": "आज़ादी के साथ ज़िम्मेदारी भी आती है।",
+  "category": "H",
+  "festival": "स्वतंत्रता दिवस",
+  "festival_date": "2027-08-15"
+ },
+ {
+  "id": "s175",
+  "title": "रानी की राखी",
+  "characters": [
+   "rani",
+   "chintu",
+   "golu"
+  ],
+  "guest": "",
+  "plot": "Rani makes a rakhi from flowers and leaves for her brother-like friend Chintu. Chintu has no money for a gift and feels sad, so he promises to help Rani with her heavy acorn basket every day. Later Rani protects Chintu from getting lost in the rain — protecting each other goes both ways.",
+  "moral": "भाई-बहन एक-दूसरे का ख़्याल रखते हैं — यही राखी का धागा है।",
+  "category": "F",
+  "festival": "रक्षाबंधन",
+  "festival_date": "2027-08-17"
+ },
+ {
+  "id": "s176",
+  "title": "कान्हा का जन्म",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "Vasudev ji carrying baby Krishna in a little basket on his head, Sheshnaag the gentle many-hooded serpent making an umbrella over them",
+  "plot": "On a rainy midnight baby Krishna is born. The doors open by themselves and Vasudev ji carries the baby in a basket across the Yamuna; the river gently lowers and Sheshnaag spreads his hoods like an umbrella. In Gokul, Maiya Yashoda welcomes baby Kanha, and the whole village celebrates with songs and makhan.",
+  "moral": "जहाँ भगवान का साथ हो, वहाँ हर मुश्किल रास्ता आसान हो जाता है। जय श्री कृष्ण!",
+  "category": "D",
+  "festival": "जन्माष्टमी",
+  "festival_date": "2027-08-25",
+  "world": "Mathura at midnight in heavy rain, the Yamuna river and Gokul village, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s177",
+  "title": "मिट्टी के गणेश जी",
+  "characters": [
+   "golu",
+   "chintu",
+   "rani",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "For Ganesh Chaturthi the friends want a big shiny plastic-paint idol, but Dadi Kachhua shows them how to make a little Ganesh ji from riverside clay with seeds inside. They decorate it with flowers, pray, and on visarjan day dissolve it in a tub of water — later the seeds sprout into a plant.",
+  "moral": "त्योहार ऐसे मनाओ कि प्रकृति भी मुस्कुराए। गणपति बप्पा मोरया!",
+  "category": "N",
+  "festival": "गणेश चतुर्थी",
+  "festival_date": "2027-09-04"
+ },
+ {
+  "id": "s178",
+  "title": "हरियाली वन का गरबा",
+  "characters": [
+   "mithu",
+   "bholu",
+   "rani",
+   "golu"
+  ],
+  "guest": "",
+  "plot": "For Navratri the friends practise garba for the big night. Golu keeps stepping on toes and wants to quit, but the friends practise slowly with him, counting steps with Mithu's song. On the night they dance in a big happy circle under lanterns.",
+  "moral": "दोस्त साथ दें तो हर कदम आसान हो जाता है।",
+  "category": "F",
+  "festival": "नवरात्रि",
+  "festival_date": "2027-09-30"
+ },
+ {
+  "id": "s179",
+  "title": "बुरी आदतों का रावण",
+  "characters": [
+   "bholu",
+   "chintu",
+   "mithu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "For Dussehra Dadi Kachhua tells the friends that Ram ji won because good wins over bad. Each friend writes one bad habit on a paper leaf — Bholu: snatching, Chintu: lying about homework, Mithu: shouting — and sticks it on a small paper effigy. They promise to drop those habits and celebrate with a fair.",
+  "moral": "अपनी बुरी आदतों को जीतना ही सबसे बड़ी जीत है।",
+  "category": "G",
+  "festival": "दशहरा",
+  "festival_date": "2027-10-09"
+ },
+ {
+  "id": "s180",
+  "title": "दीयों वाली दिवाली",
+  "characters": [
+   "chintu",
+   "golu",
+   "rani",
+   "mithu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "Before Diwali the friends clean their homes, make clay diyas and rangoli from flower petals. Bholu wants loud crackers, but the little birds and the old dog get scared. The friends choose diyas and a light show with fireflies, and share sweets with a poor family of rabbits.",
+  "moral": "दिवाली रोशनी और प्यार बाँटने का त्योहार है, शोर का नहीं।",
+  "category": "N",
+  "festival": "दिवाली",
+  "festival_date": "2027-10-29"
+ },
+ {
+  "id": "s181",
+  "title": "बाल दिवस का मेला",
+  "characters": [
+   "chintu",
+   "golu",
+   "mithu",
+   "rani",
+   "bholu",
+   "dadi"
+  ],
+  "guest": "",
+  "plot": "On Children's Day Dadi Kachhua organises a fair where every little animal shows a special talent: Mithu sings, Rani paints, Golu tells jokes. Shy Chintu thinks he has no talent, until everyone notices he is the best at helping others.",
+  "moral": "हर बच्चा ख़ास है, बस अपना हुनर पहचानो।",
+  "category": "F",
+  "festival": "बाल दिवस",
+  "festival_date": "2027-11-14"
  }
 ]

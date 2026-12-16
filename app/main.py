@@ -31,13 +31,18 @@ def make_video(story, cfg):
     folder.mkdir(exist_ok=True)
     log.info(f"📖 {story['id']}: {story['title']}")
     script = scriptgen.get_script(story, cfg, cast, log)
+    branding = cfg.get("branding", True)
+    if branding:
+        import brand
+        script["scenes"][-1]["narration"] = brand.split_goodbye(script["scenes"][-1]["narration"])
     (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
     log.info(f"  {len(script['scenes'])} scenes, {script['word_count']} शब्द")
     refs = imagegen.ensure_character_refs(story, cfg, cast, folder, log)
     clips, durs, n = [], [], len(script["scenes"])
     auds = [folder / f"scene{i:02d}.mp3" for i in range(1, n + 1)]
     for scene, aud in zip(script["scenes"], auds):
-        tts.narrate(scene["narration"], aud, cfg, log)
+        tts.narrate(scene["narration"], aud, cfg, log, cast=cast,
+                    ids=scene.get("characters") or story["characters"])
     from common import media_duration
     shots = video.shots_per_scene([media_duration(a) for a in auds], cfg["images_per_video"])
     log.info(f"  {sum(shots)} तस्वीरें ({n} scenes)")
@@ -49,11 +54,23 @@ def make_video(story, cfg):
         clip = folder / f"scene{i:02d}.mp4"
         durs.append(video.scene_clip(i - 1, imgs, aud, clip))
         clips.append(clip)
+    srt_scenes, srt_durs, all_clips = list(script["scenes"]), list(durs), list(clips)
+    if branding:
+        intro = brand.intro(log)
+        q_text = (script.get("question") or brand.DEFAULT_QUESTION).strip()
+        q_clip, q_d = brand.question(folder, q_text, folder / f"scene{n:02d}.png", cfg, log)
+        o_clip, o_d = brand.outro(cfg, log)
+        i_d = media_duration(intro)
+        all_clips = [intro] + clips + [q_clip, o_clip]
+        srt_scenes = [{"narration": ""}] + srt_scenes + [{"narration": "बच्चों, अब एक सवाल! " + q_text},
+                                                         {"narration": brand.OUTRO_LINE}]
+        srt_durs = [i_d] + srt_durs + [q_d, o_d]
+        script["_intro_s"], script["_outro_s"] = round(i_d, 3), round(o_d, 3)
     final = folder / "final.mp4"
     if not final.exists():
         log.info("  🎬 वीडियो जोड़ रहे हैं…")
-        video.assemble(clips, final, cfg, log, story)
-    video.write_srt(script["scenes"], durs, folder / "captions.srt")
+        video.assemble(all_clips, final, cfg, log, story)
+    video.write_srt(srt_scenes, srt_durs, folder / "captions.srt")
     thumb = imagegen.thumbnail(script, story, folder, cfg, cast, refs, log)
     total = sum(durs)
     log.info(f"  ✅ वीडियो तैयार ({int(total // 60)}:{int(total % 60):02d} मिनट)")
@@ -124,6 +141,8 @@ def run(force=False, count=0):
             break
         record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d"),
                   "category": story.get("category", "")}
+        if script.get("_intro_s"):
+            record.update({"intro_s": script["_intro_s"], "outro_s": script["_outro_s"]})
         if not cfg["mock_mode"]:
             from youtube import playlist_titles, upload
             vid, privacy, pl_ok = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state,
@@ -204,6 +223,16 @@ def doctor():
     import requests
     from common import cf_token_ok
     cfg, bad = load_config(), 0
+    try:
+        import tempfile
+        import tts
+        cast = load_cast()
+        with tempfile.TemporaryDirectory() as d:
+            tts.narrate('गोलू बोला, "नमस्ते बच्चों!" मीठू ने कहा, "टें-टें!"', Path(d) / "v.mp3", cfg, log,
+                        cast=cast, ids=["golu", "mithu"])
+        print("✅ character voices (अलग-अलग आवाज़ें) काम कर रही हैं")
+    except Exception as e:
+        print(f"⚠️  character voice test नहीं चला: {str(e)[:150]}")
     import shorts
     print("✅ Hindi लिखावट (Shorts/thumbnail) ठीक बनेगी" if shorts.can_shape_hindi()
           else "⚠️  Hindi text shaping (libraqm) नहीं मिली — Shorts पर लिखावट नहीं आएगी")

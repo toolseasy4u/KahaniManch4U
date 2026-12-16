@@ -66,15 +66,25 @@ def make(cfg, state, stories, log):
         vids.append(v.resolve())
         thumbs.append(t)
     lst = folder / "list.txt"
-    lst.write_text("".join(f"file '{v.as_posix()}'\n" for v in vids), encoding="utf-8")
+    lines = []
+    for i, (sid, v) in enumerate(zip(ids, vids)):  # one intro at the start and one outro at the end only
+        r = state["done"][sid]
+        lines.append(f"file '{v.as_posix()}'")
+        if i > 0 and r.get("intro_s"):
+            lines.append(f"inpoint {r['intro_s']}")
+        if i < len(ids) - 1 and r.get("outro_s"):
+            lines.append(f"outpoint {media_duration(v) - r['outro_s']:.3f}")
+    lst.write_text("\n".join(lines) + "\n", encoding="utf-8")
     out = folder / "compilation.mp4"
     run_ffmpeg(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", out])
     by_id = {s["id"]: s for s in stories}
     titles = [state["done"][sid]["title"].split("|")[0].strip() for sid in ids]
     chapters, t = [], 0.0
-    for sid, v, ttl in zip(ids, vids, titles):
+    for i, (sid, v, ttl) in enumerate(zip(ids, vids, titles)):
+        r = state["done"][sid]
         chapters.append(f"{_hms(t)} {ttl}")
-        t += media_duration(v)
+        t += media_duration(v) - (r.get("intro_s", 0) if i > 0 else 0) - \
+            (r.get("outro_s", 0) if i < len(ids) - 1 else 0)
     minutes = int(round(t / 60))
     thumb = folder / "thumbnail.jpg"
     collage(thumbs, thumb, f"{PER_VIDEO} कहानियाँ • {minutes} मिनट")

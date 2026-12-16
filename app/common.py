@@ -38,6 +38,8 @@ DEFAULTS = {
     "daily_mix": "SSD",   # order of each day's videos: S = Hariyali Van story, D = dharmik story
     "images_per_video": 25,
     "shorts": True,
+    "branding": True,          # logo intro + question card + subscribe outro around each story
+    "character_voices": True,  # dialogue in each character's own voice
     "compile_weekday": 6,
     "festival_lead_days": 2,   # festival stories are made this many days before the festival      # Sunday: 5 earlier stories joined into one long video            # also upload a vertical Short of each Hariyali Van story
     "categories": {

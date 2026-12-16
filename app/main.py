@@ -109,8 +109,9 @@ def run(force=False, count=0):
             break
         try:
             folder, script, thumb = make_video(story, cfg)
-        except QuotaExceeded:
+        except QuotaExceeded as e:
             log.info("⏸  Cloudflare की आज की फ्री limit खत्म — बाकी वीडियो कल सुबह अपने-आप बनेंगे।")
+            log.info(f"   Cloudflare ने कहा: {str(e)[:300]}")
             break
         record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d"),
                   "category": story.get("category", "")}

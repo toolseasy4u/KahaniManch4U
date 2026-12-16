@@ -51,7 +51,7 @@ def make_video(story, cfg):
     final = folder / "final.mp4"
     if not final.exists():
         log.info("  🎬 वीडियो जोड़ रहे हैं…")
-        video.assemble(clips, final, cfg, log)
+        video.assemble(clips, final, cfg, log, story)
     video.write_srt(script["scenes"], durs, folder / "captions.srt")
     thumb = imagegen.thumbnail(script, story, folder, cfg, cast, refs, log)
     total = sum(durs)
@@ -122,6 +122,18 @@ def run(force=False, count=0):
                                          cfg["dharmik_privacy"] if story.get("category") == "D" else None)
             record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
                            "thumb_ok": state.pop("_last_thumb_ok", False)})
+        if cfg.get("shorts") and story.get("category") != "D":
+            try:
+                import shorts
+                short = shorts.make_short(folder, script, story, cfg, log)
+                if short and not cfg["mock_mode"]:
+                    from youtube import upload as yt_upload
+                    sid, _, _ = yt_upload(short, None, None, shorts.short_meta(script, record.get("video_id")), cfg,
+                                          state, log)
+                    state.pop("_last_thumb_ok", None)
+                    record["short_id"] = sid
+            except Exception as e:
+                log.info(f"  Short नहीं बना/अपलोड हुआ: {str(e)[:200]}")
         state["done"][story["id"]] = record
         state["last_success"] = time.time()
         if not force and not backlog:

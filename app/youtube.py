@@ -99,13 +99,13 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=(), privacy_sta
     log.info(f"  ✅ अपलोड: https://youtu.be/{vid}  ({privacy})")
     if (privacy_status or cfg["privacy_status"]) == "public" and privacy != "public":
         log.info("  ⚠ Google API audit होने तक वीडियो private रहेगा — YouTube Studio में Public कर दो।")
-    for what, fn in [
+    for what, fn in [x for x in [
         ("thumbnail", lambda: yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb),
                                                                                           mimetype="image/jpeg")).execute()),
         ("captions", lambda: yt.captions().insert(part="snippet", body={"snippet": {
             "videoId": vid, "language": "hi", "name": "हिंदी"}}, media_body=MediaFileUpload(
             str(srt), mimetype="application/octet-stream")).execute()),
-    ]:
+    ] if (x[0] == "thumbnail" and thumb) or (x[0] == "captions" and srt)]:
         try:
             fn()
             log.info(f"  {what} ✓")

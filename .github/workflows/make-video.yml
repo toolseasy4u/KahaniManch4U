@@ -50,7 +50,7 @@ jobs:
       - name: Install ffmpeg + Hindi font
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-freefont-ttf > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-freefont-ttf libraqm0 libfribidi0 libharfbuzz0b > /dev/null
 
       - name: Install Python packages
         run: pip install -q -r requirements.txt
@@ -92,6 +92,7 @@ jobs:
           name: video
           path: |
             output/*/final.mp4
+            output/*/short.mp4
             output/*/thumbnail.jpg
             output/*/script.json
           if-no-files-found: ignore

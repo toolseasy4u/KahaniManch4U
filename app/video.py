@@ -72,25 +72,37 @@ def shots_per_scene(durations, total):
     return k
 
 
-def assemble(clips, out, cfg, log):
+def pick_music(story):
+    """Dharmik stories get music/bhakti/*, others one of music/*.mp3 (same story -> same track)."""
+    folder = MUSIC / "bhakti" if story and story.get("category") == "D" else MUSIC
+    tracks = sorted(p for p in folder.glob("*") if p.suffix.lower() in (".mp3", ".m4a", ".wav", ".ogg"))
+    if not tracks:
+        return None
+    key = sum(ord(c) for c in (story or {}).get("id", "x"))
+    return tracks[key % len(tracks)]
+
+
+def assemble(clips, out, cfg, log, story=None):
     folder = Path(out).parent
     listfile = folder / "clips.txt"
     listfile.write_text("".join(f"file '{Path(c).as_posix()}'\n" for c in clips), encoding="utf-8")
     joined = folder / "joined.mp4"
     run_ffmpeg(["-f", "concat", "-safe", "0", "-i", listfile, "-c", "copy", joined])
-    tracks = sorted([p for p in MUSIC.iterdir() if p.suffix.lower() in (".mp3", ".m4a", ".wav", ".ogg")])
-    if not tracks:
+    track = pick_music(story)
+    if not track:
         joined.replace(out)
         log.info("  (music/ फ़ोल्डर खाली है, बिना background music के वीडियो बना)")
         return
-    track = random.choice(tracks)
     total = media_duration(joined)
-    fc = (f"[1:a]volume={cfg['music_volume']},afade=t=in:st=0:d=2,afade=t=out:st={max(total - 4, 0):.2f}:d=4[m];"
-          f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
+    # music loops under the narration and ducks (gets quieter) whenever someone speaks
+    fc = (f"[0:a]asplit=2[nar][key];"
+          f"[1:a]volume={cfg['music_volume']},afade=t=in:st=0:d=2,afade=t=out:st={max(total - 4, 0):.2f}:d=4[m];"
+          f"[m][key]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[md];"
+          f"[nar][md]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
     run_ffmpeg(["-i", joined, "-stream_loop", "-1", "-i", track, "-filter_complex", fc,
                 "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out])
     joined.unlink(missing_ok=True)
-    log.info(f"  background music: {track.name}")
+    log.info(f"  background music: {track.relative_to(MUSIC)}")
 
 
 def _ts(t):

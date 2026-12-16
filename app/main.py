@@ -251,6 +251,12 @@ if __name__ == "__main__":
         sys.exit(run(force="--force" in a, count=n))
     if cmd == "preview":
         sys.exit(preview(a[1]))
+    if cmd == "oldshorts":
+        import shorts
+        cfg, state, stories = load_config(), load_state(), load_stories()
+        shorts.backfill_shorts(cfg, state, stories, log)
+        save_state(state)
+        sys.exit(0)
     if cmd == "compile":
         import compile as comp
         cfg, state, stories = load_config(), load_state(), load_stories()

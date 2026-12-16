@@ -170,6 +170,69 @@ def make_short(folder, script, story, cfg, log):
     return out
 
 
+def make_short_from_final(final, thumb, title, folder, log, seconds=50):
+    """Short from an already-finished video (music already mixed in): its first ~50 s + end card."""
+    folder = Path(folder).resolve()
+    hindi_ok = can_shape_hindi()
+    ov = folder / "short_overlay.png"
+    overlay(title, ov, hindi_ok)
+    card = folder / "short_end.jpg"
+    end_card(title, card, hindi_ok, thumb)
+    body = folder / "short_body.mp4"
+    fc = ("[0:v]split=2[a][b];"
+          f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,"
+          "eq=brightness=-0.12:saturation=1.1[bg];"
+          f"[b]scale={W}:-2[fg];"
+          "[bg][fg]overlay=(W-w)/2:(H-h)/2[v1];[v1][1:v]overlay=0:0,format=yuv420p[v];"
+          f"[0:a]afade=t=out:st={seconds - 1.2}:d=1.2[a]")
+    run_ffmpeg(["-t", str(seconds), "-i", final, "-i", ov, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "25", "-c:a", "aac", "-ar", "44100",
+                "-ac", "2", "-b:a", "160k", body])
+    end = folder / "short_endcard.mp4"
+    run_ffmpeg(["-loop", "1", "-t", "3", "-i", card, "-f", "lavfi", "-t", "3", "-i",
+                "anullsrc=channel_layout=stereo:sample_rate=44100", "-vf", "fade=t=in:st=0:d=0.4,format=yuv420p",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "25", "-c:a", "aac", "-b:a", "160k",
+                "-shortest", end])
+    lst = folder / "short_parts.txt"
+    lst.write_text(f"file '{body.as_posix()}'\nfile '{end.as_posix()}'\n", encoding="utf-8")
+    out = folder / "short.mp4"
+    run_ffmpeg(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
+    for p in (body, end, lst):
+        Path(p).unlink(missing_ok=True)
+    log.info(f"  📱 Short तैयार ({media_duration(out):.0f} सेकंड)")
+    return out
+
+
+def backfill_shorts(cfg, state, stories, log, limit=10):
+    """Shorts for earlier Hariyali Van uploads that were made before Shorts existed."""
+    import store
+    from common import OUTPUT, SCRIPTS
+    by_id = {s["id"]: s for s in stories}
+    todo = [sid for sid, r in state.get("done", {}).items()
+            if r.get("video_id") and r.get("stored") and not r.get("short_id") and r.get("privacy") == "public"
+            and by_id.get(sid, {}).get("category") != "D"][:limit]
+    made = 0
+    for sid in todo:
+        folder = OUTPUT / f"oldshort_{sid}"
+        try:
+            final, thumb = store.fetch(sid, folder)
+            sc_file = SCRIPTS / f"{sid}.json"
+            script = json.loads(sc_file.read_text(encoding="utf-8")) if sc_file.exists() else \
+                {"title": by_id[sid]["title"], "yt_description": "", "yt_tags": []}
+            log.info(f"📱 पुराने वीडियो का Short: {sid} {script['title']}")
+            out = make_short_from_final(final, thumb, script["title"], folder, log)
+            if not cfg["mock_mode"]:
+                from youtube import upload
+                vid, _, _ = upload(out, None, None, short_meta(script, state["done"][sid]["video_id"]), cfg, state, log)
+                state.pop("_last_thumb_ok", None)
+                state["done"][sid]["short_id"] = vid
+                made += 1
+        except Exception as e:
+            log.info(f"  {sid} का Short नहीं बना: {str(e)[:200]}")
+    log.info(f"पुराने वीडियो के Shorts: {made} अपलोड")
+    return made
+
+
 def short_meta(script, full_video_id):
     title = script["title"].strip()
     yt_title = f"{title} 🌳 #Shorts #हिंदीकहानी"[:100]

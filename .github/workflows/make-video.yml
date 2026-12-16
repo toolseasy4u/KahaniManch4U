@@ -19,6 +19,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      old_shorts:
+        description: "Pehle bane videos ke Shorts banao (jinka Short nahi hai)"
+        type: boolean
+        default: false
       compile:
         description: "Abhi 5 purani kahaniyon ka lamba compilation video banao (warna har Sunday apne-aap)"
         type: boolean
@@ -79,7 +83,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ inputs.compile }}" = "true" ]; then
+          if [ "${{ inputs.old_shorts }}" = "true" ]; then
+            python app/main.py oldshorts
+          elif [ "${{ inputs.compile }}" = "true" ]; then
             python app/main.py compile
           elif [ "${{ inputs.channel_seo }}" = "true" ]; then
             python app/main.py channel

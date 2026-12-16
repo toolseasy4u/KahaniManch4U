@@ -39,9 +39,6 @@ concurrency:
   group: make-video
   cancel-in-progress: false
 
-permissions:
-  contents: write   # save progress + keep finished videos in the "videos" release
-
 jobs:
   make:
     runs-on: ubuntu-latest

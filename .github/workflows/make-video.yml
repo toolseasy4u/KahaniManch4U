@@ -2,7 +2,9 @@ name: Make cartoon video
 
 on:
   schedule:
-    - cron: "7 4 * * *"   # every day 09:37 IST; the app itself waits 48h between uploads
+    - cron: "7 4 * * *"    # 09:37 IST — the day's videos (main slot)
+    - cron: "17 7 * * *"   # 12:47 IST — catch-up if GitHub delayed/skipped the first slot
+    - cron: "37 10 * * *"  # 16:07 IST — second catch-up; the app makes only what today still lacks
   workflow_dispatch:
     inputs:
       force:

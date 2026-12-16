@@ -81,21 +81,26 @@ def run(force=False, count=0):
             except Exception as e:
                 log.info(f"  {fn.__name__} नहीं हुआ: {str(e)[:200]}")
         save_state(state)
-    hours = (time.time() - state.get("last_success", 0)) / 3600
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))  # IST date
+    day = state.get("day") or {}
+    done_today = day.get("n", 0) if day.get("date") == today else 0
     backlog = state.get("backlog", 0)
     if backlog:
         want = min(backlog, cfg["max_per_run"])
-    elif force or hours >= cfg["interval_hours"] - 8:
-        want = 1 if force else cfg["max_per_run"]
+    elif force:
+        want = 1
+    elif done_today < cfg["max_per_run"]:
+        want = cfg["max_per_run"] - done_today
+        log.info(f"आज ({today}) के वीडियो: {done_today} बने, {want} और बनाने हैं")
     else:
-        log.info(f"अभी वीडियो का समय नहीं ({cfg['interval_hours'] - hours:.0f} घंटे बाकी)।")
+        log.info(f"आज ({today}) के {done_today} वीडियो बन चुके — कल फिर।")
         return 0
     made = 0
     while made < want:
         # daily mix (settings "daily_mix", e.g. "SSD"): S = Hariyali Van story, D = dharmik; falls back to the other
         pools = [[s for s in stories if s.get("category") != "D"], [s for s in stories if s.get("category") == "D"]]
         mix = cfg.get("daily_mix") or "S"
-        if mix[made % len(mix)] == "D":
+        if mix[(done_today + made) % len(mix)] == "D":
             pools.reverse()
         story = next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
         if not story:
@@ -118,6 +123,8 @@ def run(force=False, count=0):
                            "thumb_ok": state.pop("_last_thumb_ok", False)})
         state["done"][story["id"]] = record
         state["last_success"] = time.time()
+        if not force and not backlog:
+            state["day"] = {"date": today, "n": done_today + made + 1}
         if state.get("backlog"):
             state["backlog"] -= 1
         save_state(state)

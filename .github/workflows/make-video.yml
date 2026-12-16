@@ -19,6 +19,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      compile:
+        description: "Abhi 5 purani kahaniyon ka lamba compilation video banao (warna har Sunday apne-aap)"
+        type: boolean
+        default: false
       channel_seo:
         description: "Sirf channel ki description/keywords (data/channel.json) YouTube pe set karo"
         type: boolean
@@ -34,6 +38,9 @@ permissions:
 concurrency:
   group: make-video
   cancel-in-progress: false
+
+permissions:
+  contents: write   # save progress + keep finished videos in the "videos" release
 
 jobs:
   make:
@@ -72,8 +79,11 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ inputs.channel_seo }}" = "true" ]; then
+          if [ "${{ inputs.compile }}" = "true" ]; then
+            python app/main.py compile
+          elif [ "${{ inputs.channel_seo }}" = "true" ]; then
             python app/main.py channel
           elif [ -n "${{ inputs.preview_story }}" ]; then
             python app/main.py preview "${{ inputs.preview_story }}"

@@ -122,6 +122,9 @@ def run(force=False, count=0):
                                          cfg["dharmik_privacy"] if story.get("category") == "D" else None)
             record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
                            "thumb_ok": state.pop("_last_thumb_ok", False)})
+        if not cfg["mock_mode"]:
+            import store
+            record["stored"] = store.save(story["id"], folder / "final.mp4", thumb, log)
         if cfg.get("shorts") and story.get("category") != "D":
             try:
                 import shorts
@@ -142,6 +145,15 @@ def run(force=False, count=0):
             state["backlog"] -= 1
         save_state(state)
         made += 1
+    weekday = time.gmtime(time.time() + 5.5 * 3600).tm_wday  # 6 = Sunday (IST)
+    if weekday == cfg.get("compile_weekday", 6) and state.get("last_compile") != today:
+        try:
+            import compile as comp
+            if comp.make(cfg, state, stories, log):
+                state["last_compile"] = today
+        except Exception as e:
+            log.info(f"  Compilation नहीं बना: {str(e)[:200]}")
+        save_state(state)
     left = len(stories) - len(state["done"])
     ready = len([s for s in stories if s["id"] not in state["done"] and (SCRIPTS / f"{s['id']}.json").exists()])
     log.info(f"आज बने: {made}  •  लाइन में बाकी: {state.get('backlog', 0)}  •  बाकी कहानियाँ: {left}  •  "
@@ -221,6 +233,13 @@ if __name__ == "__main__":
         sys.exit(run(force="--force" in a, count=n))
     if cmd == "preview":
         sys.exit(preview(a[1]))
+    if cmd == "compile":
+        import compile as comp
+        cfg, state, stories = load_config(), load_state(), load_stories()
+        if comp.make(cfg, state, stories, log):
+            state["last_compile"] = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
+        save_state(state)
+        sys.exit(0)
     if cmd == "channel":
         from youtube import set_channel_seo
         set_channel_seo(load_config(), log)

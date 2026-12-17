@@ -142,7 +142,9 @@ def run(force=False, count=0):
                 log.info(f"  {fn.__name__} नहीं हुआ: {str(e)[:200]}")
         save_state(state)
     ist_hour = time.gmtime(time.time() + 5.5 * 3600).tm_hour
-    if not force and not count and not os.environ.get("KCS_TODAY") and ist_hour < cfg.get("start_hour_ist", 17):
+    # Before evening nothing new is made, even on a manual/forced run: a morning batch uses up the same
+    # Cloudflare day (it resets 05:30 IST) and the evening batch then gets no pictures (17 Dec 2026).
+    if not os.environ.get("KCS_TODAY") and not os.environ.get("KCS_EARLY") and ist_hour < cfg.get("start_hour_ist", 17):
         log.info(f"⏸  रोज़ के वीडियो सिर्फ़ शाम {cfg.get('start_hour_ist', 17)} बजे (IST) के बाद बनते हैं — "
                  "तब Cloudflare और YouTube की कल वाली limit खुल चुकी होती है। अभी कुछ नहीं किया।")
         return 0

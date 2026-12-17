@@ -208,7 +208,7 @@ def run(force=False, count=0):
 
     # 2) new videos
     while not stop and made < want:
-        # daily mix (settings "daily_mix", e.g. "SSD"): S = Hariyali Van story, D = dharmik; falls back to the other
+        # daily mix (settings "daily_mix", e.g. "SPD"): S = Hariyali Van, P = Pari Nagri series, D = dharmik
         # a festival story goes first when its festival is 0..festival_lead_days away (IST)
         lead = cfg.get("festival_lead_days", 2)
         open_ids = {s["id"] for s in stories if s["id"] not in state["done"] and s["id"] not in pending}
@@ -216,10 +216,12 @@ def run(force=False, count=0):
                 and 0 <= (time.mktime(time.strptime(s["festival_date"], "%Y-%m-%d"))
                           - time.mktime(time.strptime(today, "%Y-%m-%d"))) / 86400 <= lead]
         regular = [s for s in stories if not s.get("festival_date")]
-        pools = [[s for s in regular if s.get("category") != "D"], [s for s in regular if s.get("category") == "D"]]
+        group = {"S": [s for s in regular if s.get("category") != "D" and not s.get("series")],
+                 "P": [s for s in regular if s.get("series") == "pari"],
+                 "D": [s for s in regular if s.get("category") == "D"]}
         mix = cfg.get("daily_mix") or "S"
-        if mix[(done_today + made) % len(mix)] == "D":
-            pools.reverse()
+        first = mix[(done_today + made) % len(mix)]
+        pools = [group.get(first, [])] + [group[k] for k in "SPD" if k != first]  # falls back to the others
         story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] in open_ids), None)
         if fest:
             log.info(f"🎉 त्योहार की कहानी: {story.get('festival')} ({story['festival_date']})")
@@ -288,6 +290,13 @@ def check():
     ready = [s["id"] for s in pending if (SCRIPTS / f"{s['id']}.json").exists()]
     print(f"Done: {len(state['done'])}/{len(stories)}  Next: {pending[0]['id'] if pending else '-'}  "
           f"Scripts ready ahead: {len(ready)} {ready[:8]}")
+    for name, test in (("Hariyali Van", lambda s: s.get("category") != "D" and not s.get("series")),
+                       ("Pari Nagri (series=pari)", lambda s: s.get("series") == "pari"),
+                       ("Dharmik", lambda s: s.get("category") == "D")):
+        grp = [s for s in pending if test(s) and not s.get("festival_date")]
+        rd = [s["id"] for s in grp if (SCRIPTS / f"{s['id']}.json").exists()]
+        nxt = [s["id"] for s in grp if s["id"] not in rd][:3]
+        print(f"  {name}: {len(rd)} scripts ready {rd[:6]}, next without script: {nxt}, stories left: {len(grp)}")
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
     soon = [s for s in pending if s.get("festival_date") and today <= s["festival_date"] <= time.strftime(
         "%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600 + 10 * 86400))]

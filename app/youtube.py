@@ -57,7 +57,8 @@ def add_to_playlists(yt, vid, titles, state, log):
 
 
 def playlist_titles(story, cfg):
-    titles = [] if story.get("category") == "D" else [cfg["playlist_title"]]
+    series = (cfg.get("series_playlists") or {}).get(story.get("series", ""))
+    titles = [] if story.get("category") == "D" else [series or cfg["playlist_title"]]
     cat = cfg["categories"].get(story.get("category", ""))
     if cat:
         titles.append(f"{cat} | {cfg['channel_name']}")
@@ -197,7 +198,8 @@ def set_channel_seo(cfg, log):
         state = json.loads((ROOT / "state.json").read_text(encoding="utf-8"))
         have = {pid for sec in yt.channelSections().list(part="contentDetails", mine=True).execute().get("items", [])
                 for pid in sec.get("contentDetails", {}).get("playlists", [])}
-        order = [cfg["playlist_title"]] + [f"{v} | {cfg['channel_name']}" for v in cfg["categories"].values()]
+        order = [cfg["playlist_title"]] + list((cfg.get("series_playlists") or {}).values()) + \
+            [f"{v} | {cfg['channel_name']}" for v in cfg["categories"].values()]
         for title in order:
             pid = state.get("playlists", {}).get(title)
             if not pid or pid in have:

@@ -1,0 +1,70 @@
+{
+  "title": "चंदा की पहली जादू की छड़ी",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हम चलेंगे बादलों के ऊपर, एक जादुई जगह पर, जिसका नाम है परी नगरी! यहाँ बादलों पर मशरूम जैसे छोटे-छोटे घर हैं, इंद्रधनुष के पुल हैं, और चमकती हुई झील है। और यहीं रहती है हमारी नन्ही चंदा परी। आज उसका सबसे खास दिन है!",
+      "image_prompt": "Wide bright morning view of Pari Nagri, a magical fairy town on soft pink and white clouds: mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake and a tall silver star-tower; tiny Chanda Pari, a little fairy girl with lavender frock and silver wings, flying happily in the distance.",
+      "characters": ["chanda"]
+    },
+    {
+      "narration": "चंदा परी अपने घर से उड़ती हुई निकली और खुशी से गोल-गोल घूमने लगी। चंदा परी चहककर बोली, \"टिम-टिम! आज नानी परी मुझे मेरी पहली जादू की छड़ी देंगी!\" तभी उसका सबसे प्यारा दोस्त जुगनू अपनी पूँछ की रोशनी जलाता-बुझाता आया। जुगनू ने कहा, \"चंदा, मैं भी चलूँगा! मुझे जादू देखना है!\"",
+      "image_prompt": "Medium shot: Chanda Pari twirling joyfully in the air outside her mushroom cottage, arms wide open, big smile; Jugnu the tiny round firefly with a glowing green-yellow tail and a little red scarf zooming beside her, blinking happily.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "दोनों दोस्त चाँदी के सितारों वाली मीनार पर पहुँचे। वहाँ नानी परी अपनी गोल ऐनक लगाए मुस्कुरा रही थीं। नानी परी ने प्यार से कहा, \"आओ, मेरे नन्हे सितारों!\" फिर उन्होंने एक छोटा-सा डिब्बा खोला। उसमें रखी थी एक प्यारी-सी छड़ी, जिसके ऊपर पीला तारा जगमग चमक रहा था।",
+      "image_prompt": "Inside the silver star-tower: kind old Nani Pari with silver hair in a bun, round spectacles, pale pink saree with tiny stars and big rainbow-tinted wings, opening a small velvet box that holds a little wand with a glowing yellow star; Chanda and Jugnu gasp with wonder.",
+      "characters": ["nani_pari", "chanda", "jugnu"]
+    },
+    {
+      "narration": "चंदा परी ने छड़ी पकड़ी तो उसकी आँखें चमक उठीं। नानी परी बोलीं, \"चंदा, पहले छोटे जादू सीखना। जैसे एक फूल खिलाना, या एक पत्ता उड़ाना।\" पर चंदा परी तो बहुत उतावली थी। चंदा परी हँसकर बोली, \"नानी, मैं तो सीधा बहुत बड़ा जादू करूँगी! पूरा बगीचा मिठाई का बना दूँगी!\"",
+      "image_prompt": "Close-up of Chanda Pari holding the star wand high with sparkling excited eyes, while Nani Pari gently raises one finger as if giving advice, smiling patiently; soft light from the tower windows.",
+      "characters": ["chanda", "nani_pari"]
+    },
+    {
+      "narration": "चंदा परी उड़कर चाँद-फूलों के बगीचे में पहुँची। जुगनू भी पीछे-पीछे आया। चंदा ने आँखें बंद कीं, छड़ी ज़ोर से घुमाई और बोली, \"टिम-टिम-टिमाक! बगीचा बने मिठाई का!\" छड़ी से रंग-बिरंगी चिंगारियाँ निकलीं, फुस्स-फुस्स! और फिर... ढप्प!",
+      "image_prompt": "Moon-flower garden with glowing white flowers; Chanda Pari waving her wand with a big swoosh, eyes squeezed shut, colourful sparkles bursting out in all directions; Jugnu covering his eyes with his tiny legs, peeking.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "चंदा ने आँखें खोलीं तो देखा, पूरा बगीचा बड़ी-बड़ी हिलती-डुलती जेली बन गया था! लाल जेली, हरी जेली, पीली जेली! फूल जेली में लुढ़क रहे थे, और एक छोटा खरगोश जेली पर उछल-उछलकर फँस गया था। जुगनू हँसते-हँसते बोला, \"चंदा, ये मिठाई है या जेली का झूला?\"",
+      "image_prompt": "Funny wide shot: the whole moon-flower garden turned into giant wobbly jelly in red, green and yellow; flowers bouncing inside the jelly, a small fluffy rabbit stuck mid-bounce looking surprised; Chanda Pari with both hands on her cheeks, shocked; Jugnu laughing in the air.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "चंदा परी घबरा गई। उसने जल्दी से फिर छड़ी घुमाई, \"टिम-टिम! वापस बगीचा!\" पर इस बार जेली और बड़ी हो गई, और बुलबुले उड़ने लगे, बुल-बुल-बुल! चंदा की आँखों में आँसू आ गए। चंदा परी धीरे से बोली, \"जुगनू, मुझसे तो कुछ भी ठीक नहीं होता।\"",
+      "image_prompt": "Chanda Pari sitting on a cloud bench with drooping wings and teary eyes, holding the wand loosely; behind her the jelly garden has grown even bigger with funny bubbles floating up; Jugnu hovering close to her shoulder with a worried face.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "जुगनू ने अपनी रोशनी उसके चेहरे के पास टिमटिमाई। जुगनू ने कहा, \"रो मत, चंदा! चलो नानी परी को सच-सच बता देते हैं। वो ज़रूर मदद करेंगी।\" चंदा ने आँसू पोंछे और सिर हिलाया। दोनों तुरंत उड़कर नानी परी के पास गए।",
+      "image_prompt": "Tender moment: tiny Jugnu glowing softly near Chanda's face to cheer her up; Chanda wiping her tears with a small brave smile; in the background the path of rainbow bridges leading to the silver star-tower.",
+      "characters": ["jugnu", "chanda"]
+    },
+    {
+      "narration": "चंदा परी ने सिर झुकाकर कहा, \"नानी, मैंने आपकी बात नहीं मानी। मैं सीधा बड़ा जादू करने गई, और पूरा बगीचा जेली बन गया।\" नानी परी हँस पड़ीं, खी-खी-खी! नानी परी ने उसके सिर पर हाथ रखकर कहा, \"सच बताने के लिए शाबाश, चंदा! चलो, अब हम मिलकर ठीक करते हैं।\"",
+      "image_prompt": "Nani Pari kneeling to Chanda's height with a warm laugh, gently patting her head; Chanda looking up shyly with folded hands; Jugnu relieved and smiling nearby; soft golden light.",
+      "characters": ["chanda", "nani_pari", "jugnu"]
+    },
+    {
+      "narration": "नानी परी ने कहा, \"बड़ा जादू एक साथ नहीं होता। एक-एक फूल पर छोटा जादू करो।\" चंदा ने ध्यान से एक फूल की तरफ़ छड़ी घुमाई और धीरे से बोली, \"टिम-टिम, फूल वापस आओ।\" और देखो! एक चाँद-फूल जेली से निकलकर खिल गया! जुगनू खुशी से चिल्लाया, \"वाह चंदा! हो गया!\"",
+      "image_prompt": "Close-up of Chanda carefully pointing her wand at one single glowing moon-flower as it pops out of the jelly and blooms; tiny gentle sparkles; Nani Pari watching proudly behind her; Jugnu cheering with blinking light.",
+      "characters": ["chanda", "nani_pari", "jugnu"]
+    },
+    {
+      "narration": "फिर चंदा ने दूसरा फूल ठीक किया, फिर तीसरा, फिर चौथा। जुगनू अपनी रोशनी से गिनती करता रहा, \"एक, दो, तीन, चार...\" धीरे-धीरे पूरा बगीचा फिर से चमकने लगा। फँसा हुआ खरगोश भी उछलकर बाहर आया और चंदा को धन्यवाद कहकर भाग गया।",
+      "image_prompt": "Evening scene: the moon-flower garden almost fully restored and glowing, only a few small jelly blobs left; Chanda fixing flowers one by one with focused happy face; Jugnu blinking numbers in the air; the little rabbit hopping away happily.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "नानी परी मुस्कुराईं और बोलीं, \"देखा मेरे नन्हे सितारों? हर बड़ा काम छोटे-छोटे अभ्यास से ही सीखा जाता है। जल्दबाज़ी मत करो, रोज़ थोड़ा-थोड़ा सीखो।\" तो बच्चों, याद रखना, हर बड़ा काम छोटे-छोटे अभ्यास से सीखा जाता है। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm twilight under a rainbow: Nani Pari with her crooked silver wand, Chanda Pari holding her star wand proudly and Jugnu glowing between them, all three smiling and waving goodbye toward the viewer above the shining moon-flower garden.",
+      "characters": ["nani_pari", "chanda", "jugnu"]
+    }
+  ],
+  "yt_title": "चंदा की पहली जादू की छड़ी 🪄 | परी नगरी | अभ्यास से सीखो | हिंदी कहानी",
+  "yt_description": "नन्ही चंदा परी को मिली उसकी पहली जादू की छड़ी! पर वो सीधा बहुत बड़ा जादू करने चली, और पूरा बगीचा बन गया हिलती-डुलती जेली! अब चंदा क्या करेगी?\n\nइस कहानी की सीख: हर बड़ा काम छोटे-छोटे अभ्यास से सीखा जाता है। गलती हो जाए तो सच बताओ और धीरे-धीरे सुधारो।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #moralstories #KahaniManch4U",
+  "yt_tags": ["hindi kahani", "हिंदी कहानी", "परी की कहानी", "pari ki kahani", "fairy tales in hindi", "jadui kahani", "जादुई कहानी", "बच्चों की कहानी", "moral stories for kids", "magic wand story", "hindi cartoon", "bedtime stories hindi", "kids story hindi", "pari nagri", "chanda pari", "KahaniManch4U"],
+  "thumbnail_prompt": "Little fairy Chanda Pari with lavender frock and silver wings holding a glowing star wand, shocked funny face, behind her a giant wobbly rainbow-coloured jelly garden, tiny glowing firefly Jugnu laughing beside her, bright pink clouds.",
+  "question": "बच्चों, बताओ, चंदा का बगीचा जेली क्यों बन गया था?"
+}

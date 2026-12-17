@@ -36,7 +36,7 @@ DEFAULTS = {
     "scenes_max": 14,
     "max_per_run": 3,
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
-    "daily_mix": "SSD",   # order of each day's videos: S = Hariyali Van story, D = dharmik story
+    "daily_mix": "SPD",   # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
     "images_per_video": 25,
     "shorts": True,
     "branding": True,          # logo intro + question card + subscribe outro around each story
@@ -53,6 +53,7 @@ DEFAULTS = {
         "L": "सीखो और जानो कहानियाँ",
         "D": "धार्मिक कहानियाँ",
     },
+    "series_playlists": {"pari": "परी नगरी की जादुई कहानियाँ | KahaniManch4U"},  # own playlist instead of the Hariyali Van one
     "dharmik_privacy": "private",   # dharmik videos wait in YouTube Studio until checked; set "public" to skip
 }
 

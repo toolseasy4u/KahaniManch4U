@@ -433,6 +433,95 @@
           "एकलव्य"
         ]
       }
+    },
+    "chanda": {
+      "name": "Chanda Pari",
+      "hindi": "चंदा परी",
+      "look": "cheerful little fairy girl about seven, warm brown skin, two puffy black pigtails with tiny star clips, lavender frock with silver sparkles, small shimmering butterfly-shaped silver wings, holds a little wand with a glowing yellow star on top",
+      "voice_note": "bubbly, curious, kind, says 'टिम-टिम!' when happy, learning magic and sometimes over-confident",
+      "tts": {
+        "voice": "hi-IN-SwaraNeural",
+        "pitch": "+30Hz",
+        "rate": "+6%",
+        "aliases": [
+          "चंदा",
+          "चंदा परी"
+        ]
+      }
+    },
+    "bubbu": {
+      "name": "Bubbu Jadugar",
+      "hindi": "बब्बू जादूगर",
+      "look": "small boy apprentice magician about eight, round glasses, oversized deep-blue pointed hat covered in tiny gold stars that keeps slipping over his eyes, blue cape with yellow moon patch, carries a thick little spell book",
+      "voice_note": "funny, a bit nervous, his spells often go comically wrong, mixes up words",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "+22Hz",
+        "rate": "+4%",
+        "aliases": [
+          "बब्बू",
+          "बब्बू जादूगर"
+        ]
+      }
+    },
+    "jugnu": {
+      "name": "Jugnu",
+      "hindi": "जुगनू",
+      "look": "tiny round firefly with a softly glowing green-yellow tail light, big shiny eyes, little antennae, wears a tiny red scarf",
+      "voice_note": "very fast, tiny squeaky voice, loves jokes and blinking his light, Chanda's best friend",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "+48Hz",
+        "rate": "+14%",
+        "aliases": [
+          "जुगनू"
+        ]
+      }
+    },
+    "meghu": {
+      "name": "Meghu Badal",
+      "hindi": "मेघू बादल",
+      "look": "fluffy friendly white cloud with a round happy face, rosy cheeks, can float low like a cushion, drips gentle rain or makes small rainbows when happy",
+      "voice_note": "slow, sleepy, soft and lovable, yawns 'हाऽऽ', gives everyone rides",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "-14Hz",
+        "rate": "-16%",
+        "aliases": [
+          "मेघू",
+          "मेघू बादल"
+        ]
+      }
+    },
+    "nani_pari": {
+      "name": "Nani Pari",
+      "hindi": "नानी परी",
+      "look": "kind old grandmother fairy with silver hair in a bun, round spectacles, pale pink saree with tiny silver stars, large gentle rainbow-tinted wings, a crooked silver wand like a walking stick",
+      "voice_note": "warm, wise, smiles a lot, tells the lesson at the end of each story, calls children 'मेरे नन्हे सितारों'",
+      "tts": {
+        "voice": "hi-IN-SwaraNeural",
+        "pitch": "-10Hz",
+        "rate": "-12%",
+        "aliases": [
+          "नानी परी",
+          "नानी"
+        ]
+      }
+    },
+    "titli_rani": {
+      "name": "Titli Rani",
+      "hindi": "तितली रानी",
+      "look": "graceful butterfly queen the size of a small girl, orange-and-blue patterned wings, tiny flower crown, friendly face",
+      "voice_note": "sweet, sing-song, a little dramatic, loves colours and dancing",
+      "tts": {
+        "voice": "hi-IN-SwaraNeural",
+        "pitch": "+12Hz",
+        "rate": "+2%",
+        "aliases": [
+          "तितली रानी",
+          "तितली"
+        ]
+      }
     }
   }
 }

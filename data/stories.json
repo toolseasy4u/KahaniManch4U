@@ -2355,5 +2355,457 @@
   "category": "F",
   "festival": "बाल दिवस",
   "festival_date": "2027-11-14"
+ },
+ {
+  "id": "s182",
+  "title": "चंदा की पहली जादू की छड़ी",
+  "characters": [
+   "chanda",
+   "nani_pari",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Chanda gets her first star wand and wants to do big magic at once; she turns the garden into giant jelly by mistake. Nani Pari shows her to practise small spells first, and Chanda patiently fixes it step by step.",
+  "moral": "हर बड़ा काम छोटे-छोटे अभ्यास से सीखा जाता है।",
+  "category": "C",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s183",
+  "title": "बब्बू की उल्टी-पुल्टी टोपी",
+  "characters": [
+   "bubbu",
+   "chanda",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Bubbu's hat spell makes everyone's hats fly away and dance; instead of hiding, he admits it and Chanda helps him find the right words to bring them back.",
+  "moral": "गलती मान लो, दोस्त मिलकर सुधार देते हैं।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s184",
+  "title": "मेघू बादल की छींक",
+  "characters": [
+   "meghu",
+   "chanda",
+   "titli_rani"
+  ],
+  "guest": "",
+  "plot": "Meghu sneezes and rains on Titli Rani's dance party; he feels sad, but then makes a big rainbow stage and the party becomes the best ever.",
+  "moral": "हार मत मानो, हर मुश्किल में कोई अच्छा रास्ता होता है।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s185",
+  "title": "जुगनू की रोशनी",
+  "characters": [
+   "jugnu",
+   "chanda",
+   "nani_pari"
+  ],
+  "guest": "",
+  "plot": "Jugnu thinks his small light is useless next to the moon; when the star-path lights go out, his little glow guides a lost baby cloud home.",
+  "moral": "छोटा होना कमज़ोर होना नहीं है, हर किसी में खूबी होती है।",
+  "category": "C",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s186",
+  "title": "जादुई झील का सच",
+  "characters": [
+   "chanda",
+   "bubbu",
+   "nani_pari"
+  ],
+  "guest": "",
+  "plot": "A wishing lake shows only what you truly did; Bubbu said he finished his homework but the lake shows his toys. He laughs, tells the truth and finishes it.",
+  "moral": "सच बोलना सबसे बड़ा जादू है।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s187",
+  "title": "तितली रानी के रंग",
+  "characters": [
+   "titli_rani",
+   "chanda",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Titli Rani loses her wing colours in a rain shower; friends bring colours from flowers, fruits and the rainbow, and she learns her friends are her brightest colours.",
+  "moral": "सच्चे दोस्त हर मुश्किल में साथ देते हैं।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s188",
+  "title": "बब्बू का गुस्सा-गुब्बारा",
+  "characters": [
+   "bubbu",
+   "nani_pari",
+   "meghu"
+  ],
+  "guest": "",
+  "plot": "When Bubbu gets angry, a big grey balloon grows over his head; Nani Pari teaches him to breathe slowly and count to ten, and the balloon floats away as a tiny cloud.",
+  "moral": "गुस्सा आए तो गहरी साँस लो और शांत हो जाओ।",
+  "category": "G",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s189",
+  "title": "सितारों की सफ़ाई",
+  "characters": [
+   "chanda",
+   "jugnu",
+   "meghu"
+  ],
+  "guest": "",
+  "plot": "Wrappers dropped by careless visitors stick to the stars and dim them; Chanda's team cleans the sky and puts up colourful dustbins on every cloud.",
+  "moral": "अपना कचरा हमेशा कूड़ेदान में डालो।",
+  "category": "N",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s190",
+  "title": "चंदा और जादुई दाँत-ब्रश",
+  "characters": [
+   "chanda",
+   "bubbu",
+   "nani_pari"
+  ],
+  "guest": "",
+  "plot": "Bubbu wants a spell so he never has to brush; his teeth turn shiny green! Nani Pari shows that brushing twice a day is the real magic.",
+  "moral": "रोज़ दो बार दाँत साफ़ करो।",
+  "category": "G",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s191",
+  "title": "मेघू की नींद",
+  "characters": [
+   "meghu",
+   "jugnu",
+   "chanda"
+  ],
+  "guest": "",
+  "plot": "Meghu stays up all night playing and next day is too sleepy to water the moon-flowers; he learns why good sleep matters.",
+  "moral": "समय पर सोना सेहत के लिए ज़रूरी है।",
+  "category": "G",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s192",
+  "title": "अजनबी की मीठी बात",
+  "characters": [
+   "chanda",
+   "jugnu",
+   "nani_pari"
+  ],
+  "guest": "a smiling stranger in a long purple coat who offers sweets (shown as a silly, non-scary character)",
+  "plot": "A stranger offers Chanda magic candy to come away with him; she says no, flies straight to Nani Pari and tells her. The stranger just shrugs and floats away.",
+  "moral": "किसी अजनबी के साथ कहीं मत जाओ, बड़ों को तुरंत बताओ।",
+  "category": "S",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s193",
+  "title": "बब्बू का बाँटने वाला जादू",
+  "characters": [
+   "bubbu",
+   "chanda",
+   "titli_rani"
+  ],
+  "guest": "",
+  "plot": "Bubbu makes one huge magic cake and wants it all for himself; it tastes bland until he shares, then every slice becomes a new flavour.",
+  "moral": "बाँटने से खुशी बढ़ती है।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s194",
+  "title": "इंद्रधनुष का पुल",
+  "characters": [
+   "chanda",
+   "meghu",
+   "titli_rani"
+  ],
+  "guest": "",
+  "plot": "The rainbow bridge breaks a colour; everyone wants to fix it alone and fails, then they work together, each bringing one colour.",
+  "moral": "मिलकर काम करने से हर काम आसान होता है।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s195",
+  "title": "जुगनू और गिनती का जादू",
+  "characters": [
+   "jugnu",
+   "chanda",
+   "bubbu"
+  ],
+  "guest": "",
+  "plot": "Jugnu teaches counting 1 to 10 by blinking his light; the stars join in and Bubbu finally learns his numbers through a fun game.",
+  "moral": "खेल-खेल में भी सीखा जा सकता है।",
+  "category": "L",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s196",
+  "title": "नानी परी की ऐनक",
+  "characters": [
+   "nani_pari",
+   "chanda",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Nani Pari loses her spectacles; Chanda searches by asking careful questions and finds them on Nani's own head, and they laugh together.",
+  "moral": "ध्यान से सोचो तो हर चीज़ मिल जाती है।",
+  "category": "L",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s197",
+  "title": "धरती की नन्ही गुड़िया",
+  "characters": [
+   "chanda",
+   "jugnu",
+   "nani_pari"
+  ],
+  "guest": "a little village girl named Guddi with two plaits and a yellow frock, sitting sadly under a tree",
+  "plot": "Chanda flies down the star-path and finds village girl Guddi crying because nobody plays with her; Chanda teaches her a friendship game and the village kids join.",
+  "moral": "किसी अकेले बच्चे को अपने खेल में शामिल करो।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s198",
+  "title": "बब्बू और पेड़ों का जादू",
+  "characters": [
+   "bubbu",
+   "meghu",
+   "chanda"
+  ],
+  "guest": "",
+  "plot": "Bubbu wants to magic-cut a tree for a swing; the tree whispers it is home to birds, so he plants seeds instead and Meghu waters them.",
+  "moral": "पेड़ हमारे दोस्त हैं, उनकी रक्षा करो।",
+  "category": "N",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s199",
+  "title": "चंदा की झूठी बीमारी",
+  "characters": [
+   "chanda",
+   "nani_pari",
+   "bubbu"
+  ],
+  "guest": "",
+  "plot": "Chanda pretends to be sick to skip magic class; she misses the flying-carpet lesson and realises fibbing only hurt her.",
+  "moral": "बहाने बनाने से अपना ही नुकसान होता है।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s200",
+  "title": "मेघू का पानी बचाओ",
+  "characters": [
+   "meghu",
+   "chanda",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Fairies leave the crystal fountains running all day and Meghu runs out of water; they learn to turn taps off and save every drop.",
+  "moral": "पानी बचाओ, पानी अनमोल है।",
+  "category": "N",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s201",
+  "title": "तितली रानी और धन्यवाद",
+  "characters": [
+   "titli_rani",
+   "bubbu",
+   "nani_pari"
+  ],
+  "guest": "",
+  "plot": "Bubbu never says thank you or please; Titli Rani's flowers bloom only for polite words, so Bubbu learns the magic words.",
+  "moral": "कृपया और धन्यवाद, ये जादुई शब्द हैं।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s202",
+  "title": "उड़ना सीखो, चंदा!",
+  "characters": [
+   "chanda",
+   "nani_pari",
+   "titli_rani"
+  ],
+  "guest": "",
+  "plot": "Chanda keeps falling while learning loop-flying and wants to quit; Nani Pari reminds her every fairy fell many times, and she finally does a perfect loop.",
+  "moral": "बार-बार कोशिश करने से ही सफलता मिलती है।",
+  "category": "C",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s203",
+  "title": "जुगनू की चिढ़न",
+  "characters": [
+   "jugnu",
+   "bubbu",
+   "chanda"
+  ],
+  "guest": "",
+  "plot": "Bubbu keeps teasing Jugnu about being tiny; Jugnu feels hurt, Chanda helps Bubbu understand, and he says sorry.",
+  "moral": "किसी को चिढ़ाना अच्छी बात नहीं है।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s204",
+  "title": "चाँद का खोया हुआ तारा",
+  "characters": [
+   "chanda",
+   "jugnu",
+   "meghu"
+  ],
+  "guest": "",
+  "plot": "A little star falls near the lake and cries for its mother moon; the friends carry it gently back up on Meghu's back.",
+  "moral": "दूसरों की मदद करने में सच्ची खुशी है।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s205",
+  "title": "बब्बू की किताबों की दुनिया",
+  "characters": [
+   "bubbu",
+   "nani_pari",
+   "chanda"
+  ],
+  "guest": "",
+  "plot": "Bubbu thinks books are boring; Nani Pari opens one and they step inside the story world full of adventures.",
+  "moral": "किताबें पढ़ो, ये ज्ञान का खज़ाना हैं।",
+  "category": "L",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s206",
+  "title": "आग से दूर, चंदा!",
+  "characters": [
+   "chanda",
+   "nani_pari",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Chanda wants to play with the bright cooking-stove flame in Nani's kitchen; Nani gently explains fire is only for grown-ups and shows safe ways to help.",
+  "moral": "आग और बिजली से बच्चे दूर रहें।",
+  "category": "S",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s207",
+  "title": "मेघू और सब्ज़ियों का जादू",
+  "characters": [
+   "meghu",
+   "bubbu",
+   "chanda"
+  ],
+  "guest": "",
+  "plot": "Bubbu only wants candy-cloud food and feels weak; Meghu's veggie garden gives him super energy for the fairy race.",
+  "moral": "हरी सब्ज़ियाँ खाओ, ताकतवर बनो।",
+  "category": "G",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s208",
+  "title": "तितली रानी का डर",
+  "characters": [
+   "titli_rani",
+   "chanda",
+   "jugnu"
+  ],
+  "guest": "",
+  "plot": "Titli Rani is afraid to dance on the big stage; friends help her practise and cheer, and she dances bravely.",
+  "moral": "डर का सामना करो, हिम्मत से सब होता है।",
+  "category": "C",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s209",
+  "title": "परी नगरी का मेला",
+  "characters": [
+   "chanda",
+   "bubbu",
+   "jugnu",
+   "meghu"
+  ],
+  "guest": "",
+  "plot": "At the fairy fair Bubbu wants to skip the queue for the cloud-swing; he learns to wait his turn and everyone gets a happy ride.",
+  "moral": "अपनी बारी का इंतज़ार करो।",
+  "category": "H",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s210",
+  "title": "नानी परी का जन्मदिन",
+  "characters": [
+   "chanda",
+   "bubbu",
+   "jugnu",
+   "nani_pari"
+  ],
+  "guest": "",
+  "plot": "The friends have no magic gifts, so they make handmade cards and a song for Nani Pari; she says it is the best gift ever.",
+  "moral": "प्यार से बना तोहफ़ा सबसे कीमती होता है।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s211",
+  "title": "चंदा और सच्चा दोस्त",
+  "characters": [
+   "chanda",
+   "jugnu",
+   "titli_rani"
+  ],
+  "guest": "",
+  "plot": "Chanda wins the star-medal and forgets Jugnu who helped her; she remembers, shares the credit, and their friendship shines brighter.",
+  "moral": "जीत में भी दोस्तों को मत भूलो।",
+  "category": "F",
+  "series": "pari",
+  "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
  }
 ]

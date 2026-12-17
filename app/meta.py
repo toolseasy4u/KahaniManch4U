@@ -1,4 +1,4 @@
-"""Post each Short as an Instagram Reel and a Facebook Page Reel.
+"""Post each Short as an Instagram Reel + Story and a Facebook Page Reel + Story.
 
 Needs one secret: META_TOKEN (a never-expiring System User token from the KahaniManch4U
 business portfolio, with instagram_basic, instagram_content_publish, pages_show_list,
@@ -80,6 +80,43 @@ def post_instagram_reel(acc, video, caption, tok=None, log=None, wait_s=600):
         "share_to_feed": "true", "access_token": tok})
     cid = _check(r, "Instagram container")["id"]
     _upload_bytes(f"{RUPLOAD}/ig-api-upload/{API}/{cid}", tok, video)
+    _wait_ig(cid, tok, wait_s)
+    r = requests.post(f"{GRAPH}/{ig}/media_publish", timeout=120,
+                      data={"creation_id": cid, "access_token": tok})
+    return _check(r, "Instagram publish")["id"]
+
+
+def post_instagram_story(acc, video, tok=None, wait_s=600):
+    """Same 9:16 Short as a 24-hour Instagram Story (Stories have no caption)."""
+    tok = tok or token()
+    ig = acc.get("ig_id")
+    if not ig:
+        raise MetaError("Facebook Page से Instagram business account जुड़ा नहीं है")
+    r = requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
+        "media_type": "STORIES", "upload_type": "resumable", "access_token": tok})
+    cid = _check(r, "Instagram story container")["id"]
+    _upload_bytes(f"{RUPLOAD}/ig-api-upload/{API}/{cid}", tok, video)
+    _wait_ig(cid, tok, wait_s)
+    r = requests.post(f"{GRAPH}/{ig}/media_publish", timeout=120,
+                      data={"creation_id": cid, "access_token": tok})
+    return _check(r, "Instagram story publish")["id"]
+
+
+def post_facebook_story(acc, video):
+    """Same Short as a 24-hour Facebook Page Story (video must be 3-60 s)."""
+    page, ptok = acc["page_id"], acc["page_token"]
+    if not ptok:
+        raise MetaError("Page token नहीं मिला")
+    start = _check(requests.post(f"{GRAPH}/{page}/video_stories", timeout=60,
+                                 data={"upload_phase": "start", "access_token": ptok}), "Facebook story start")
+    vid = start["video_id"]
+    _upload_bytes(start.get("upload_url") or f"{RUPLOAD}/video-upload/{API}/{vid}", ptok, video)
+    res = _check(requests.post(f"{GRAPH}/{page}/video_stories", timeout=120, data={
+        "upload_phase": "finish", "video_id": vid, "access_token": ptok}), "Facebook story publish")
+    return res.get("post_id") or vid
+
+
+def _wait_ig(cid, tok, wait_s):
     end = time.time() + wait_s
     status = ""
     while time.time() < end:
@@ -87,15 +124,11 @@ def post_instagram_reel(acc, video, caption, tok=None, log=None, wait_s=600):
                                 params={"fields": "status_code,status", "access_token": tok}), "Instagram status")
         status = s.get("status_code", "")
         if status == "FINISHED":
-            break
+            return
         if status in ("ERROR", "EXPIRED"):
             raise MetaError(f"Instagram ने वीडियो नहीं लिया: {s.get('status', status)}")
         time.sleep(10)
-    else:
-        raise MetaError(f"Instagram processing में बहुत देर ({status})")
-    r = requests.post(f"{GRAPH}/{ig}/media_publish", timeout=120,
-                      data={"creation_id": cid, "access_token": tok})
-    return _check(r, "Instagram publish")["id"]
+    raise MetaError(f"Instagram processing में बहुत देर ({status})")
 
 
 def post_facebook_reel(acc, video, caption, log=None):
@@ -135,8 +168,12 @@ def share(video, script, youtube_id, cfg, log, moral=None):
         log.info(f"  📵 Instagram/Facebook: {str(e)[:200]}")
         return out
     cap = caption_for(script, youtube_id, moral)
-    for key, fn, name in (("ig_id", lambda: post_instagram_reel(acc, video, cap), "Instagram Reel"),
-                          ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")):
+    jobs = [("ig_id", lambda: post_instagram_reel(acc, video, cap), "Instagram Reel"),
+            ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")]
+    if cfg.get("meta_stories", True):
+        jobs += [("ig_story_id", lambda: post_instagram_story(acc, video), "Instagram Story"),
+                 ("fb_story_id", lambda: post_facebook_story(acc, video), "Facebook Story")]
+    for key, fn, name in jobs:
         try:
             out[key] = fn()
             log.info(f"  ✅ {name} पोस्ट हुई ({out[key]})")

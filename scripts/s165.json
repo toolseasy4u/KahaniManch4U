@@ -1,0 +1,87 @@
+{
+  "title": "हरियाली वन का क्रिसमस पेड़",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में ठंडी-ठंडी हवा चल रही है, सुबह-सुबह हल्का-सा कोहरा है, और सब दोस्त बड़े खुश हैं। क्यों? क्योंकि आज क्रिसमस की तैयारी है! बरगद के पेड़ के पास एक बड़ा-सा चीड़ का पेड़ खड़ा है, हरा-भरा और लंबा।",
+      "image_prompt": "Wide establishing shot of Hariyali Van on a cool misty winter morning: the giant banyan tree and next to it a tall green pine tree, colourful mud houses with rangoli, soft winter sunlight breaking through the mist.",
+      "characters": []
+    },
+    {
+      "narration": "रानी गिलहरी ने अपनी पूँछ हिलाकर सबको बुलाया, \"सुनो-सुनो! आज हम इस पेड़ को सजाएँगे। चीड़ के फल, कागज़ के तारे, और रात के लिए जुगनू दोस्त!\" चिंटू चूहा उछलकर बोला, \"पर रानी, पेड़ ही क्यों सजाते हैं? और तारा सबसे ऊपर क्यों लगता है?\"",
+      "image_prompt": "Rani the squirrel standing on a tree stump holding a long leaf list like a little teacher, Chintu the mouse raising his hand with a curious face, Golu, Mithu and Dadi gathered around near the pine tree, morning light.",
+      "characters": ["rani", "chintu", "golu", "mithu", "dadi"]
+    },
+    {
+      "narration": "दादी कछुआ ने मुस्कुराकर कहा, \"चिंटू बेटा, क्रिसमस खुशी बाँटने का त्योहार है। लोग अपने घर में पेड़ सजाते हैं, ऊपर चमकता तारा लगाते हैं, मिलकर केक खाते हैं और एक-दूसरे को तोहफ़े देते हैं। तारा हमें याद दिलाता है कि अँधेरे में भी उम्मीद की रोशनी होती है।\"",
+      "image_prompt": "Close-up of Dadi the tortoise in her white shawl with a red border, smiling warmly through her round spectacles and explaining, Chintu listening with wide eyes, pine branches in the soft background.",
+      "characters": ["dadi", "chintu"]
+    },
+    {
+      "narration": "फिर दादी कछुआ ने अपनी टोकरी आगे की, \"और आज हम एक खेल खेलेंगे, सीक्रेट फ्रेंड! सब इस टोकरी से एक पर्ची उठाओ। जिसका नाम निकले, उसके लिए अपने हाथों से एक छोटा-सा तोहफ़ा बनाना। पर श्श्श... किसी को बताना नहीं!\" सबने चुपके से पर्ची उठाई और खी-खी करके हँसने लगे।",
+      "image_prompt": "Friends taking turns pulling folded leaf slips from Dadi's small woven basket, each hiding their slip and giggling secretly; Golu peeking at his slip with his trunk curled in surprise; medium shot under the banyan tree.",
+      "characters": ["dadi", "golu", "chintu", "mithu", "rani"]
+    },
+    {
+      "narration": "गोलू हाथी ने अपनी पर्ची खोली। उस पर लिखा था, रानी! गोलू ने सोचा, रानी को तो सब कुछ सुंदर और सही चाहिए। गोलू धीरे से बोला, \"मैं रानी के लिए क्या बनाऊँ? मेरे हाथ तो इतने बड़े हैं, और चीज़ें इतनी छोटी!\" उसने अपनी टोपी खुजाई। हम्म्म...",
+      "image_prompt": "Golu the baby elephant sitting alone on a log holding a tiny leaf slip, scratching his backwards orange cap with his trunk, a puzzled but sweet expression, late morning, gentle side view.",
+      "characters": ["golu"]
+    },
+    {
+      "narration": "पहले गोलू ने बाँस से एक बड़ा-सा झूला बनाने की कोशिश की। चर्र... चटाक! बाँस टूट गया। फिर उसने पत्तों की बड़ी टोपी बनाई। फुर्र! हवा उसे उड़ा ले गई। आख़िर में गोलू ने एक नन्ही-सी सीपी ली, उस पर लाल रंग से दिल बनाया, और उसमें एक मीठा बेर रख दिया।",
+      "image_prompt": "Funny sequence feeling in one picture: Golu holding a broken bamboo stick in one hand while a big leaf hat flies away in the wind behind him, and in his trunk he carefully holds a tiny seashell painted with a red heart; workshop corner under a tree, afternoon.",
+      "characters": ["golu"]
+    },
+    {
+      "narration": "उधर बाकी दोस्त भी चुपके-चुपके काम में लगे थे। चिंटू ने धागे और तिनकों से एक नन्हा झूला बनाया। मीठू तोता पत्तों पर एक नई कविता लिख रहा था। और रानी पत्ते सुखाकर एक सुंदर-सा बुकमार्क बना रही थी। ठक-ठक, सर-सर, गुनगुन, सब तरफ़ मीठी आवाज़ें थीं।",
+      "image_prompt": "Split busy scene in the forest: Chintu tying a tiny swing from thread and straw, Mithu the parrot scribbling on a big leaf with a twig, Rani pressing a dried leaf into a pretty bookmark, each hiding their work from the others, cosy afternoon light.",
+      "characters": ["chintu", "mithu", "rani"]
+    },
+    {
+      "narration": "शाम को सब पेड़ सजाने आए। गोलू ने अपनी सूँड़ से चीड़ के फल ऊँची डालियों पर टाँगे। रानी ने रंगीन कागज़ के तारे लगाए। फिर रानी ने कहा, \"अब सबसे ऊपर बड़ा तारा कौन लगाएगा?\" मीठू तोता पंख फैलाकर बोला, \"मैं! मैं! उड़ता-उड़ता जाऊँगा, तारा ऊपर लगाऊँगा!\"",
+      "image_prompt": "Evening decorating scene: Golu lifting pine cones with his trunk onto high branches, Rani hanging colourful paper stars, Mithu flying up toward the treetop holding a big golden paper star in his beak, Chintu cheering from below, orange-pink sky.",
+      "characters": ["golu", "rani", "mithu", "chintu"]
+    },
+    {
+      "narration": "जैसे ही अँधेरा हुआ, जुगनू दोस्त भी आ गए और पूरे पेड़ पर टिमटिमाने लगे। झिलमिल-झिलमिल! चिंटू ताली बजाकर बोला, \"वाह! ये तो दुनिया का सबसे चमकीला पेड़ है!\" दादी ने सबको गरम-गरम केक का एक-एक टुकड़ा दिया, और मीठू ने गाना गाया, \"टिम-टिम तारा, पेड़ हमारा, सबसे प्यारा!\"",
+      "image_prompt": "Magical night scene: the decorated pine tree glowing with hundreds of friendly fireflies and a golden star on top, friends sitting around it sharing small slices of cake from Dadi, Mithu singing on a branch, wide shot with a starry sky.",
+      "characters": ["chintu", "dadi", "mithu", "golu", "rani"]
+    },
+    {
+      "narration": "अब तोहफ़ों की बारी थी! चिंटू ने मीठू को झूला दिया, मीठू ने गोलू के लिए कविता पढ़ी, और रानी ने चिंटू को बुकमार्क दिया। सब खुश थे, पर गोलू अपने पीछे कुछ छुपाए खड़ा था। गोलू धीरे-धीरे बोला, \"मेरा तोहफ़ा तो बहुत छोटा है... शायद अच्छा भी नहीं।\"",
+      "image_prompt": "Gift exchange under the glowing tree: Mithu happily sitting on his tiny new swing, Chintu holding a leaf bookmark, while Golu stands a little shy with his trunk hiding something behind his back, ears drooping slightly; medium shot, warm firefly light.",
+      "characters": ["chintu", "mithu", "rani", "golu"]
+    },
+    {
+      "narration": "गोलू ने शरमाकर वो नन्ही सीपी रानी के हाथ में रख दी। रानी ने उसे देखा, और उसकी आँखें चमक उठीं। रानी खुश होकर बोली, \"गोलू, ये तो मेरा सबसे प्यारा तोहफ़ा है! तुमने इसे अपने हाथों से बनाया है ना? मैं इसमें रोज़ अपने बीज रखूँगी।\" और उसने गोलू की सूँड़ को कसकर गले लगा लिया।",
+      "image_prompt": "Close-up of Rani the squirrel holding a tiny seashell with a painted red heart and a berry inside, eyes sparkling with joy, hugging Golu's trunk; Golu smiling shyly and happily, soft golden firefly glow around them.",
+      "characters": ["rani", "golu"]
+    },
+    {
+      "narration": "दादी कछुआ ने प्यार से कहा, \"देखा बच्चों, तोहफ़ा छोटा हो या बड़ा, इससे फ़र्क नहीं पड़ता। सबसे अच्छा तोहफ़ा वो होता है जो प्यार से बनाया जाए।\" तो बच्चों, याद रखना: सबसे अच्छा तोहफ़ा प्यार से बनाया गया होता है। आप सबको क्रिसमस की ढेर सारी शुभकामनाएँ! मेरी क्रिसमस! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot: Dadi the tortoise smiling beside the glowing decorated pine tree, Chintu, Golu, Mithu and Rani sitting together holding their handmade gifts and waving at the viewer, starry winter night.",
+      "characters": ["dadi", "chintu", "golu", "mithu", "rani"]
+    }
+  ],
+  "yt_title": "हरियाली वन का क्रिसमस पेड़ 🎄⭐ | क्रिसमस की कहानी | हिंदी कहानी",
+  "yt_description": "हरियाली वन के दोस्त मिलकर चीड़ का पेड़ सजाते हैं और सीक्रेट फ्रेंड का खेल खेलते हैं। गोलू हाथी को लगता है कि उसका तोहफ़ा बहुत छोटा है... पर क्या रानी गिलहरी को वो पसंद आएगा?\n\nइस कहानी की सीख: सबसे अच्छा तोहफ़ा प्यार से बनाया गया होता है। आप सबको क्रिसमस की ढेर सारी शुभकामनाएँ!\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #Christmas #क्रिसमस #MerryChristmas #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "christmas story for kids",
+    "christmas story in hindi",
+    "क्रिसमस की कहानी",
+    "merry christmas",
+    "secret friend game",
+    "handmade gift story",
+    "moral stories for kids",
+    "hindi cartoon",
+    "bedtime stories hindi",
+    "hariyali van",
+    "elephant story",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Golu the baby elephant and Rani the squirrel hugging in front of a tall pine tree glowing with fireflies and a golden star on top, Rani holding a tiny seashell with a red heart, joyful faces, starry winter night.",
+  "question": "बच्चों, बताओ, गोलू का छोटा-सा तोहफ़ा रानी को सबसे प्यारा क्यों लगा?"
+}

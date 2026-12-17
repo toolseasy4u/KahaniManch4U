@@ -1,0 +1,87 @@
+{
+  "title": "दीयों की दिवाली",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में सब तरफ़ सफ़ाई हो रही है। कोई अपना घर झाड़ रहा है, कोई दरवाज़े पर तोरण लगा रहा है। बरगद के पेड़ पर पंछी चहक रहे हैं, चीं-चीं-चीं! बच्चों, बताओ तो, कौन-सा त्योहार आने वाला है? हाँ, बिल्कुल सही, दिवाली!",
+      "image_prompt": "Wide establishing shot of Hariyali Van in the late afternoon before Diwali: animals sweeping in front of colourful mud houses, marigold garlands on doorways, birds chirping on the giant banyan tree, warm golden light.",
+      "characters": []
+    },
+    {
+      "narration": "चिंटू चूहा अपना लाल झोला उछालता हुआ भागा आया। चिंटू ने खुशी से कहा, \"रानी! रानी! इस बार मैं सबसे बड़ा पटाखा चलाऊँगा, धड़ाम वाला! इतना ज़ोर से बजेगा कि पूरा जंगल हिल जाएगा!\" रानी गिलहरी ने अपनी लिस्ट से नज़र उठाई और भौंहें चढ़ाईं। \"पूरा जंगल हिल जाएगा? हम्म...\"",
+      "image_prompt": "Chintu the mouse running excitedly with his red satchel bouncing, arms spread wide to show something huge, Rani the squirrel looking up from a long leaf checklist with one eyebrow raised, under the banyan tree, afternoon.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "तभी दूर कहीं से आवाज़ आई, धड़ाम! किसी ने पटाखा चलाया था। बरगद पर बैठे सारे पंछी फड़-फड़ करके उड़ गए। एक नन्ही चिड़िया का बच्चा घोंसले में दुबक गया और काँपने लगा। चिंटू ने ऊपर देखा। उसके कान नीचे झुक गए। चिंटू धीरे से बोला, \"अरे... ये तो डर गया।\"",
+      "image_prompt": "Birds flapping away from the banyan tree in a flurry of leaves, a tiny baby bird hiding deep in its nest with wide worried eyes, Chintu below looking up with drooping ears and a sorry face, evening sky.",
+      "characters": ["chintu", "rani"]
+    },
+    {
+      "narration": "छड़ी टेकती हुई दादी कछुआ आईं। दादी ने प्यार से समझाया, \"बच्चों, हमारे कान तो छोटे हैं, पर पंछियों, कुत्तों और गायों के कान बहुत तेज़ सुनते हैं। उनके लिए ये धड़ाम बादल फटने जैसा लगता है। और पटाखों का धुआँ हवा को भी गंदा कर देता है।\"",
+      "image_prompt": "Dadi the tortoise arriving with her walking stick and white shawl, gently explaining with one hand raised, Chintu and Rani sitting close and listening, a soft haze of distant smoke in the evening sky behind them.",
+      "characters": ["dadi", "chintu", "rani"]
+    },
+    {
+      "narration": "चिंटू ने सवाल पूछा, \"तो दादी, बिना पटाखों के दिवाली कैसे मनाएँगे? फिर मज़ा कैसे आएगा?\" दादी कछुआ ने हँसकर कहा, \"दिवाली तो रोशनी का त्योहार है, चिंटू! चलो, आज हम अपने हाथों से मिट्टी के दीये बनाएँगे, और पूरे बरगद को रोशनी से सजा देंगे।\"",
+      "image_prompt": "Close-up of Dadi the tortoise laughing warmly, her round spectacles glinting, Chintu looking up at her with a curious, hopeful face, a lump of clay and a basket beside them, early evening.",
+      "characters": ["chintu", "dadi"]
+    },
+    {
+      "narration": "रानी झट से अपनी लिस्ट खोलकर बोली, \"ठीक है! काम बाँट लेते हैं। चिंटू, तुम नदी से मिट्टी लाओ। मैं रंग और फूल लाती हूँ। और दादी हमें दीये बनाना सिखाएँगी।\" चिंटू ने सलाम ठोका और बोला, \"यस बॉस!\" सब खिलखिलाकर हँस पड़े।",
+      "image_prompt": "Rani the squirrel pointing at her leaf list like a bossy little manager, Chintu giving a playful salute, Dadi chuckling with her hand on her shell, the river glinting in the background, cheerful evening light.",
+      "characters": ["rani", "chintu", "dadi"]
+    },
+    {
+      "narration": "नदी किनारे चिपचिपी गीली मिट्टी थी। छप-छप! चिंटू के पैर मिट्टी में धँस गए और वो मिट्टी वाला चूहा बन गया। दादी ने दिखाया कि मिट्टी को गोल करो, बीच में अँगूठे से दबाओ, और किनारे थोड़े ऊपर उठाओ। रानी के दीये बिल्कुल गोल और सुंदर बने।",
+      "image_prompt": "River-bank clay workshop: Dadi the tortoise demonstrating how to press a thumb into a clay ball, Rani proudly holding a neat round diya, Chintu covered in mud up to his knees grinning, rows of drying clay lamps on a flat stone, golden hour.",
+      "characters": ["dadi", "rani", "chintu"]
+    },
+    {
+      "narration": "और चिंटू का दीया? वो थोड़ा टेढ़ा था, एक तरफ़ से लंबा, एक तरफ़ से छोटा, बिल्कुल एक नाव जैसा! चिंटू ने परेशान होकर कहा, \"ये दीया तो उल्टा-पुल्टा है!\" दादी कछुआ बोलीं, \"उल्टा-पुल्टा नहीं, ये तो सबसे अलग है। हर दीया जलता एक-जैसा ही है, बेटा।\"",
+      "image_prompt": "Close-up of Chintu holding up a funny lopsided boat-shaped clay diya with a worried face, Dadi beside him smiling kindly and pointing at it encouragingly, Rani giggling behind her paw, warm late light.",
+      "characters": ["chintu", "dadi", "rani"]
+    },
+    {
+      "narration": "दीये सूख गए, तो रानी ने उन पर लाल-पीले रंग से बिंदियाँ बनाईं। फिर बरगद के नीचे चावल के आटे और गेंदे की पंखुड़ियों से बड़ी-सी रंगोली बनी। चिंटू ने बीच में एक मोर बनाया। रानी ने तारीफ़ की, \"वाह चिंटू! ये मोर तो नाचता हुआ लग रहा है!\"",
+      "image_prompt": "Top-down view of a large colourful rangoli made of rice flour and marigold petals under the banyan tree, a peacock design in the centre, Chintu adding the last petal, Rani painting dots on a row of clay diyas, dusk.",
+      "characters": ["rani", "chintu"]
+    },
+    {
+      "narration": "अँधेरा होते ही दादी ने सबको एक बात बताई। दादी कछुआ बोलीं, \"दीये बड़े जलाएँगे। तुम बच्चे दूर से देखोगे, और पास में पानी की बाल्टी रखेंगे।\" फिर दादी ने एक-एक करके दीये जलाए, और रानी और चिंटू ने उन्हें बरगद की जड़ों और डालियों के पास सजाने में मदद की।",
+      "image_prompt": "Dusk scene: Dadi the tortoise carefully lighting clay diyas one by one, a small bucket of water placed beside her, Chintu and Rani standing safely a little back holding unlit diyas, the banyan tree roots lined with glowing lamps.",
+      "characters": ["dadi", "chintu", "rani"]
+    },
+    {
+      "narration": "और फिर... जगमग-जगमग! पूरा बरगद सैकड़ों दीयों से चमक उठा। चिंटू का टेढ़ा नाव वाला दीया भी सबसे ऊपर टिमटिमा रहा था। पंछी लौट आए और चुपचाप डालियों पर बैठकर रोशनी देखने लगे। चिड़िया का बच्चा घोंसले से झाँका और खुश होकर चहकने लगा, चीं-चीं!",
+      "image_prompt": "Magical night wide shot: the giant banyan tree glowing with hundreds of little clay diyas, Chintu's lopsided boat-shaped diya shining near the top, birds calmly perched on branches, a happy baby bird peeking from its nest, starry sky.",
+      "characters": ["chintu", "rani", "dadi"]
+    },
+    {
+      "narration": "दादी कछुआ ने मुस्कुराकर कहा, \"देखा बच्चों, आज कोई नहीं डरा, हवा भी साफ़ रही, और रोशनी सबके दिल तक पहुँची। ख़ुशी वो है जिसमें सब शामिल हों।\" तो बच्चों, याद रखना: प्रकृति का ध्यान रखते हुए खुशियाँ मनाओ। आप सबको दिवाली की ढेर सारी शुभकामनाएँ! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot: Dadi the tortoise, Chintu and Rani sitting together on the glowing rangoli under the lit banyan tree, each holding a small diya, birds perched above, all smiling and waving at the viewer.",
+      "characters": ["dadi", "chintu", "rani"]
+    }
+  ],
+  "yt_title": "दीयों की दिवाली 🪔✨ | पटाखों के बिना दिवाली | हिंदी कहानी",
+  "yt_description": "चिंटू चूहा इस बार सबसे बड़ा पटाखा चलाना चाहता है, पर तभी एक नन्हा पंछी डर जाता है। क्या बिना पटाखों के भी दिवाली मज़ेदार हो सकती है?\n\nइस कहानी की सीख: प्रकृति का ध्यान रखते हुए खुशियाँ मनाओ। मिट्टी के दीये और रंगोली से दिवाली और भी सुंदर बनती है।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #Diwali #दिवाली #GreenDiwali #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "diwali story for kids",
+    "दिवाली की कहानी",
+    "green diwali",
+    "eco friendly diwali",
+    "clay diya",
+    "rangoli",
+    "moral stories for kids",
+    "hindi cartoon",
+    "mouse story",
+    "hariyali van",
+    "bedtime stories hindi",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Chintu the mouse holding a funny lopsided glowing clay diya in front of a giant banyan tree lit with hundreds of diyas, Rani the squirrel and Dadi the tortoise smiling beside him, colourful rangoli, magical night glow.",
+  "question": "बच्चों, बताओ, चिंटू ने पटाखा चलाने का इरादा क्यों बदल दिया?"
+}

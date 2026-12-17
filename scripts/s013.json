@@ -1,0 +1,87 @@
+{
+  "title": "रंगों वाली होली",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में कुछ ज़्यादा ही रौनक है। पेड़ों पर नए-नए फूल खिले हैं, हवा में मीठी-सी खुशबू है, और बरगद के नीचे ढोलक बज रही है, ढम-ढम-ढम! पता है क्यों? कल होली है, रंगों का त्योहार!",
+      "image_prompt": "Wide establishing shot of Hariyali Van on a bright spring morning: the giant banyan tree, trees full of orange and yellow blossoms, colourful mud houses with rangoli, a small dholak drum lying under the banyan tree, petals floating in the air.",
+      "characters": []
+    },
+    {
+      "narration": "भोलू बंदर पेड़ से कूदता हुआ आया। उसके हाथ में एक चमकीली-सी थैली थी। भोलू ने थैली हिलाकर कहा, \"देखो दोस्तो! बाज़ार से लाया हूँ, एकदम चमकने वाला रंग! इसे लगाओ तो चेहरा चाँदी जैसा चमकेगा। होली में सबको इसी से रंग दूँगा, हा-हा-हा!\"",
+      "image_prompt": "Bholu the monkey swinging down from a branch with a big grin, holding up a small shiny glittery pouch of colour powder, Golu, Mithu and Rani looking up at him from below, sunny morning, low-angle shot.",
+      "characters": ["bholu", "golu", "mithu", "rani"]
+    },
+    {
+      "narration": "मीठू तोता उड़कर थैली के पास गया और ज़रा-सा सूँघा। आ... आ... आछीं! मीठू इतनी ज़ोर से छींका कि उसकी बो-टाई टेढ़ी हो गई। फिर मीठू ने आँखें मलते हुए कहा, \"अरे बाप रे! मेरी नाक में खुजली, आँखों में जलन, ये रंग है या मिर्ची की धूल?\"",
+      "image_prompt": "Comic close-up of Mithu the parrot mid-sneeze next to the shiny pouch, feathers puffed out, purple bow tie flipped sideways, eyes squeezed shut; Bholu leaning back surprised.",
+      "characters": ["mithu", "bholu"]
+    },
+    {
+      "narration": "रानी गिलहरी ने थैली को ध्यान से देखा और अपनी पूँछ हिलाई। रानी बोली, \"भोलू, ये रंग बहुत तेज़ है। ये आँखों में जाए तो चुभेगा, और फर पर लगे तो खुजली होगी। सोचो, नन्हे खरगोश और चिड़िया के बच्चों को लगा तो?\" भोलू का मुँह छोटा-सा हो गया। \"ओह... मैंने तो सोचा ही नहीं।\"",
+      "image_prompt": "Rani the squirrel examining the pouch seriously with one paw raised like a teacher, Bholu scratching his head with a sorry face, a small rabbit and baby birds peeking from behind a bush in the background, mid-morning.",
+      "characters": ["rani", "bholu"]
+    },
+    {
+      "narration": "गोलू हाथी ने अपनी सूँड़ उठाई और धीरे से कहा, \"तो हम अपने रंग खुद बनाएँ? मेरी नानी कहती थीं, पहले होली के रंग फूलों और पत्तों से बनते थे।\" रानी खुशी से उछली और बोली, \"वाह गोलू! बढ़िया आइडिया! चलो, मैं सबका काम बाँट देती हूँ। एक, दो, तीन, शुरू!\"",
+      "image_prompt": "Golu the baby elephant raising his trunk with a gentle idea face, Rani jumping happily and pointing in different directions as she hands out jobs, Mithu and Bholu listening eagerly, bright morning under the banyan tree.",
+      "characters": ["golu", "rani", "mithu", "bholu"]
+    },
+    {
+      "narration": "मीठू ने गेंदे और टेसू के पीले-नारंगी फूल इकट्ठे किए। भोलू पेड़ों पर चढ़-चढ़कर गुलाब की पंखुड़ियाँ लाया। गोलू ने खेत से चुकंदर और पालक के पत्ते उठाए। और रानी हल्दी की गाँठें ले आई। फिर मीठू ने गाना शुरू किया, \"फूल तोड़ो, पत्ते जोड़ो, रंग बनाओ, होली मनाओ!\"",
+      "image_prompt": "Busy collecting montage in one wide scene: Mithu carrying marigold and orange flame-of-the-forest flowers in his beak, Bholu in a tree dropping rose petals, Golu holding beetroots and spinach leaves in his trunk, Rani rolling turmeric roots, all smiling, late morning garden.",
+      "characters": ["mithu", "bholu", "golu", "rani"]
+    },
+    {
+      "narration": "अब शुरू हुई रंगों की रसोई! फूलों को धूप में सुखाया, फिर पत्थर से पीसा, खट-खट-खट! चुकंदर से बना गुलाबी रंग, पालक से हरा, हल्दी से पीला, और गुलाब से लाल। भोलू हैरान होकर बोला, \"अरे वाह! ये रंग तो चमकीले भी हैं और इनमें खुशबू भी है!\"",
+      "image_prompt": "Close-up of clay bowls filled with soft powder colours in pink, green, yellow and red on a flat stone, Bholu grinding petals with a small stone, Rani sieving turmeric powder, a dusting of colour in the sunlight.",
+      "characters": ["bholu", "rani"]
+    },
+    {
+      "narration": "गोलू ने एक बड़े मटके में फूलों वाला पानी भरा और अपनी सूँड़ में खींच लिया। गुड़-गुड़-गुड़! फिर गोलू ने हँसकर कहा, \"देखो, मेरी सूँड़ बन गई पिचकारी!\" और छपाक! हल्के नारंगी पानी की फुहार सीधी भोलू पर पड़ी। भोलू नारंगी बंदर बन गया, और सब हँसते-हँसते लोटपोट हो गए।",
+      "image_prompt": "Funny action shot: Golu spraying a soft orange flower-water shower from his trunk like a water gun, Bholu drenched and laughing with arms wide open, Mithu and Rani giggling, sparkling droplets in the afternoon sun.",
+      "characters": ["golu", "bholu", "mithu", "rani"]
+    },
+    {
+      "narration": "अगली सुबह होली थी! सब दोस्त अपने-अपने रंगों के कटोरे लेकर बरगद के नीचे आए। ढोलक फिर बजी, ढम-ढम-ढम! तभी भोलू ने एक नियम बताया। भोलू बोला, \"सुनो सब! पहले पूछेंगे, फिर रंग लगाएँगे। और आँखों के पास बिल्कुल नहीं, सिर्फ़ गालों पर, प्यार से!\"",
+      "image_prompt": "Holi morning under the banyan tree: friends holding bowls of natural colours, Bholu standing on a root with one finger raised announcing a rule, a dholak drum being played, colourful petals on the ground, festive bright light.",
+      "characters": ["bholu", "golu", "mithu", "rani"]
+    },
+    {
+      "narration": "नन्हा खरगोश डरते-डरते झाड़ी से निकला। रानी ने प्यार से पूछा, \"क्या मैं तुम्हें थोड़ा-सा गुलाबी रंग लगाऊँ?\" खरगोश ने शरमाकर सिर हिलाया। और जो उल्लू दादा दिन में सो रहे थे, उन्हें किसी ने नहीं जगाया। श्श्श! उनके घोंसले के पास बस चुपचाप कुछ फूल रख दिए।",
+      "image_prompt": "Gentle scene: Rani the squirrel softly putting a little pink colour on a shy smiling baby rabbit's cheek, while in the corner Mithu quietly places flowers near a tree hollow where a sleepy owl dozes, soft morning light.",
+      "characters": ["rani", "mithu"]
+    },
+    {
+      "narration": "फिर तो पूरा हरियाली वन रंगों से भर गया! गुलाबी गोलू, पीली रानी, हरा-हरा मीठू, और नारंगी भोलू। मीठू ने गाया, \"बुरा न मानो, होली है! रंगों की टोली है!\" सबने मिलकर गुझिया खाई, ठंडाई जैसा मीठा शरबत पिया, और किसी की आँख में ज़रा भी जलन नहीं हुई।",
+      "image_prompt": "Joyful wide celebration shot: Golu dusted pink, Rani yellow, Mithu extra green and Bholu orange, dancing in a circle under clouds of soft coloured powder, the baby rabbit and birds joining in, plates of sweets nearby, sunny festive day.",
+      "characters": ["golu", "rani", "mithu", "bholu"]
+    },
+    {
+      "narration": "तो बच्चों, भोलू ने सीखा कि त्योहार तभी अच्छा लगता है जब सब खुश हों, और किसी को चोट या तकलीफ़ न हो। फूलों के रंग, प्यार से पूछकर, आँखों से बचाकर। याद रखना: त्योहार सबकी खुशी के साथ मनाओ। आप सबको होली की ढेर सारी शुभकामनाएँ! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot at golden evening: the four colourful friends sitting together on a big banyan root with bowls of flower colours, the baby rabbit in front, all waving happily at the viewer, petals drifting in the air.",
+      "characters": ["bholu", "golu", "mithu", "rani"]
+    }
+  ],
+  "yt_title": "रंगों वाली होली 🌸🎨 | फूलों से बने रंग | हिंदी कहानी",
+  "yt_description": "भोलू बंदर होली के लिए चमकीला तेज़ रंग लाता है, पर मीठू को छींकें आने लगती हैं! क्या हरियाली वन के दोस्त फूलों, हल्दी और चुकंदर से अपने रंग बना पाएँगे?\n\nइस कहानी की सीख: त्योहार सबकी खुशी के साथ मनाओ। पहले पूछो, फिर प्यार से रंग लगाओ, और किसी को तकलीफ़ न हो।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #Holi #होली #हरियालीवन #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "bachon ki kahani",
+    "holi story for kids",
+    "होली की कहानी",
+    "natural holi colours",
+    "safe holi",
+    "moral stories for kids",
+    "hindi cartoon",
+    "monkey story",
+    "बंदर की कहानी",
+    "festival story hindi",
+    "hariyali van",
+    "cartoon kahani",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Bholu the monkey covered in soft orange colour laughing, Golu the baby elephant spraying flower water from his trunk, Mithu and Rani throwing pink and yellow petal powder, bright joyful festive colours.",
+  "question": "बच्चों, बताओ, हरियाली वन के दोस्तों ने होली के रंग किन-किन चीज़ों से बनाए?"
+}

@@ -1,0 +1,87 @@
+{
+  "title": "सुदामा और कृष्ण की दोस्ती",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज की कहानी है एक बहुत प्यारी दोस्ती की। एक छोटे-से गाँव में, एक छोटी-सी झोपड़ी में, रहते थे सुदामा। सुदामा बहुत गरीब थे, पर उनका मन बहुत बड़ा था। वो रोज़ भगवान का नाम लेते और जो मिलता, उसी में खुश रहते।",
+      "image_prompt": "Wide establishing shot of a small peaceful village at sunrise: a simple thatched hut with a tiny tulsi plant in front, Sudama in his patched white dhoti sitting outside with folded hands and a gentle smile, birds in a soft pink sky, devotional storybook style.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "एक दिन घर में पत्नी ने प्यार से कहा, \"सुनिए जी, आप हमेशा अपने बचपन के दोस्त की बातें करते हैं, जो अब द्वारका के राजा हैं। एक बार उनसे मिल आइए ना।\" सुदामा शरमाकर बोले, \"इतने बड़े राजा... क्या मुझे पहचानेंगे भी?\"",
+      "image_prompt": "Inside the simple hut: Sudama's kind wife in a plain cotton saree gently encouraging him, Sudama looking down shyly and rubbing his hands, a small clay lamp glowing, warm morning light through the doorway, medium shot.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "घर में देने के लिए कुछ था ही नहीं। पत्नी ने पड़ोस से थोड़े-से चावल लाकर एक छोटी पोटली में बाँध दिए। सुदामा ने पोटली अपनी धोती में छुपा ली और मन में सोचा, इतना छोटा तोहफ़ा? फिर भी, दोस्त के लिए प्यार तो बहुत बड़ा है। और सुदामा चल पड़े, नंगे पैर, लंबे रास्ते पर।",
+      "image_prompt": "Sudama walking barefoot on a long dusty country road between green fields, a tiny cloth bundle of rice tucked into his dhoti, a hopeful but shy expression, morning sun behind him, wide side-view shot.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "चलते-चलते कई दिन बीत गए। आख़िर में दिखी समुद्र के किनारे सोने जैसी चमकती द्वारका नगरी! ऊँचे-ऊँचे महल, झिलमिल झंडे, और लहरों की आवाज़, छप-छपाक! सुदामा हैरान होकर बोले, \"वाह! इतनी सुंदर नगरी! मेरे कान्हा यहाँ रहते हैं?\"",
+      "image_prompt": "Sudama standing tiny at the edge of a hill, gazing in wonder at the golden palace city of Dwarka by the blue sea, tall palaces with fluttering flags, sparkling waves, late afternoon golden light, wide panoramic shot.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "महल के बड़े दरवाज़े पर पहरेदार खड़े थे। उनमें से एक ने पूछा, \"बाबा, आप किससे मिलने आए हैं?\" सुदामा ने धीरे से कहा, \"राजा जी से कहिए, उनका बचपन का दोस्त सुदामा आया है।\" पहरेदार ने एक-दूसरे को देखा, पर संदेशा अंदर पहुँचा दिया।",
+      "image_prompt": "At the grand golden palace gate: two friendly palace guards in turbans looking curiously at thin, gentle Sudama in his patched shawl, Sudama standing politely with folded hands, tall carved doors behind them, afternoon light.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "जैसे ही राजा कृष्ण ने सुदामा का नाम सुना, वो अपना सिंहासन छोड़कर उठ खड़े हुए। ना मुकुट ठीक किया, ना जूते पहने! कृष्ण नंगे पैर दौड़ते हुए बोले, \"सुदामा! मेरा सुदामा आया है!\" और दरवाज़े पर पहुँचकर उन्होंने सुदामा को कसकर गले लगा लिया।",
+      "image_prompt": "Emotional moment: King Krishna with soft blue skin and a peacock-feather crown running barefoot through the palace gate with open arms and a joyful face, hugging surprised Sudama tightly, guards smiling in the background, soft golden glow.",
+      "characters": ["krishna_raja", "sudama"]
+    },
+    {
+      "narration": "राजा कृष्ण सुदामा को महल के अंदर ले गए और अपने ही सिंहासन पर बिठाया। फिर कृष्ण ने एक थाली में पानी लिया और प्यार से सुदामा के थके हुए पैर धोए। कृष्ण की आँखों में खुशी के आँसू थे। सुदामा भावुक होकर बोले, \"प्रभु, ये आप क्या कर रहे हैं?\"",
+      "image_prompt": "Inside the golden palace hall: Sudama sitting shyly on the royal throne, King Krishna kneeling with a silver plate of water, gently washing Sudama's tired feet with tender happy tears in his eyes, soft light through tall windows, devotional mood.",
+      "characters": ["krishna_raja", "sudama"]
+    },
+    {
+      "narration": "कृष्ण मुस्कुराकर बोले, \"प्रभु नहीं, दोस्त! याद है सुदामा, गुरुकुल में हम दोनों जंगल से लकड़ियाँ लेने गए थे, और अचानक बारिश आ गई थी? हम पूरी रात एक पेड़ के नीचे बैठे बातें करते रहे थे।\" सुदामा हँस पड़े, \"हाँ कान्हा! और सुबह हम दोनों भीगी बिल्ली जैसे लौटे थे!\"",
+      "image_prompt": "Dreamy memory scene in a soft-edged bubble: two young boys at a forest school, little blue-skinned Krishna and young Sudama, sitting together under a big tree in gentle rain holding bundles of sticks and laughing, while in the foreground the grown-up King Krishna and Sudama laugh together.",
+      "characters": ["krishna_raja", "sudama"]
+    },
+    {
+      "narration": "फिर कृष्ण ने शरारत से पूछा, \"सुदामा, भाभी ने मेरे लिए कुछ भेजा है ना? क्या छुपा रहे हो?\" सुदामा ने शरमाकर पोटली निकाली। कृष्ण ने झट से पोटली खोली और चावल खाते हुए बोले, \"वाह! इतना स्वादिष्ट! महल के सारे पकवान एक तरफ़, और प्यार से लाए ये चावल एक तरफ़!\"",
+      "image_prompt": "Close-up warm moment: King Krishna happily opening the tiny cloth bundle and eating a handful of plain rice with a delighted face, Sudama watching with shy, teary joy, golden palace cushions around them.",
+      "characters": ["krishna_raja", "sudama"]
+    },
+    {
+      "narration": "कुछ दिन महल में रहकर सुदामा घर की ओर चल पड़े। रास्ते भर सुदामा ने मुस्कुराते हुए सोचा, मैंने कान्हा से कुछ माँगा ही नहीं! पर कोई बात नहीं, मेरे दोस्त ने मुझे इतना प्यार दिया, यही सबसे बड़ा खज़ाना है। और वो खुशी-खुशी गुनगुनाते हुए चलते रहे।",
+      "image_prompt": "Sudama walking home on a country road at sunset with a peaceful happy smile, hands folded at his chest, soft golden light around him, fields and a distant village ahead, wide shot.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "पर गाँव पहुँचकर सुदामा चौंक गए! जहाँ उनकी टूटी झोपड़ी थी, वहाँ अब एक सुंदर-सा घर था। आँगन में फूल, रसोई में अनाज, और दरवाज़े पर उनके बच्चे और पत्नी मुस्कुरा रहे थे। सुदामा की आँखें भर आईं। सुदामा ने हाथ जोड़कर कहा, \"ये सब मेरे कान्हा का प्यार है!\"",
+      "image_prompt": "Sudama standing amazed in front of a lovely new home with a flower-filled courtyard where his old hut used to be, his smiling wife and two small children waving from the doorway, a soft golden glow over the house, evening light.",
+      "characters": ["sudama"]
+    },
+    {
+      "narration": "तो बच्चों, द्वारका के राजा कृष्ण ने अपने गरीब दोस्त सुदामा को अपने सिंहासन पर बिठाया, क्योंकि दोस्ती में दिल देखा जाता है, धन नहीं। याद रखना: सच्ची दोस्ती में अमीर-गरीब नहीं होता। अपने दोस्तों से हमेशा प्यार से मिलो। बोलो, जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot: King Krishna and Sudama standing side by side with arms around each other's shoulders, smiling warmly at the viewer, the golden city of Dwarka and the sea behind them at sunset, soft divine glow.",
+      "characters": ["krishna_raja", "sudama"]
+    }
+  ],
+  "yt_title": "सुदामा और कृष्ण की दोस्ती 🦚🤝 | सच्ची दोस्ती की कहानी | धार्मिक कहानी",
+  "yt_description": "गरीब सुदामा अपने बचपन के दोस्त, द्वारका के राजा कृष्ण से मिलने बस एक छोटी-सी चावल की पोटली लेकर निकलते हैं। क्या इतने बड़े राजा अपने पुराने दोस्त को पहचानेंगे?\n\nइस कहानी की सीख: सच्ची दोस्ती में अमीर-गरीब नहीं होता। दोस्ती में दिल देखा जाता है, धन नहीं।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ। जय श्री कृष्ण!\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #krishnastory #सुदामा #KahaniManch4U",
+  "yt_tags": [
+    "सुदामा और कृष्ण",
+    "krishna sudama story",
+    "sudama ki kahani",
+    "कृष्ण की कहानी",
+    "friendship story for kids",
+    "सच्ची दोस्ती",
+    "धार्मिक कहानी",
+    "dharmik kahani",
+    "bhakti kahani",
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "mythology stories for kids",
+    "dwarka",
+    "hindi cartoon",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "King Krishna with soft blue skin and a peacock-feather crown joyfully hugging humble Sudama in a patched white shawl at the golden palace gate of Dwarka, a tiny rice bundle in Sudama's hand, soft golden glow.",
+  "question": "बच्चों, बताओ, राजा कृष्ण ने सुदामा का छोटा-सा तोहफ़ा पाकर क्या कहा?"
+}

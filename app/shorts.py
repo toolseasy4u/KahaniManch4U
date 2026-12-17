@@ -227,9 +227,51 @@ def backfill_shorts(cfg, state, stories, log, limit=10):
                 state.pop("_last_thumb_ok", None)
                 state["done"][sid]["short_id"] = vid
                 made += 1
+                import meta
+                state["done"][sid].update(meta.share(out, script, state["done"][sid]["video_id"], cfg, log,
+                                                     by_id.get(sid, {}).get("moral")))
         except Exception as e:
             log.info(f"  {sid} का Short नहीं बना: {str(e)[:200]}")
     log.info(f"पुराने वीडियो के Shorts: {made} अपलोड")
+    return made
+
+
+def backfill_reels(cfg, state, stories, log, limit=2):
+    """Post Shorts of earlier public videos to Instagram + Facebook (made before Meta was connected)."""
+    import meta
+    import store
+    from common import OUTPUT, SCRIPTS
+    if not meta.token() or cfg.get("mock_mode") or not cfg.get("meta_reels", True):
+        return 0
+    try:
+        meta.pick_account()
+    except Exception as e:
+        log.info(f"  📵 Instagram/Facebook: {str(e)[:200]}")
+        return 0
+    by_id = {s["id"]: s for s in stories}
+    todo = [sid for sid, r in sorted(state.get("done", {}).items())
+            if r.get("video_id") and r.get("stored") and r.get("privacy") == "public" and not r.get("ig_id")
+            and not r.get("reel_tried") and by_id.get(sid, {}).get("category") != "D"][:limit]
+    made = 0
+    for sid in todo:
+        rec = state["done"][sid]
+        folder = OUTPUT / f"oldreel_{sid}"
+        try:
+            final, thumb = store.fetch(sid, folder)
+            sc_file = SCRIPTS / f"{sid}.json"
+            script = json.loads(sc_file.read_text(encoding="utf-8")) if sc_file.exists() else \
+                {"title": by_id[sid]["title"]}
+            log.info(f"📲 पुरानी कहानी की Reel: {sid} {script['title']}")
+            out = make_short_from_final(final, thumb, script["title"], folder, log)
+            res = meta.share(out, script, rec["video_id"], cfg, log, by_id.get(sid, {}).get("moral"))
+            rec.update(res)
+            if not res.get("ig_id"):
+                rec["reel_tried"] = True  # don't retry the same one every day
+            made += bool(res)
+        except Exception as e:
+            rec["reel_tried"] = True
+            log.info(f"  {sid} की Reel नहीं गई: {str(e)[:200]}")
+    log.info(f"पुरानी Reels: {made} पोस्ट")
     return made
 
 

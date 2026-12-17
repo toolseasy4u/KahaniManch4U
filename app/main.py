@@ -5,7 +5,8 @@
   python app/main.py run --count 15 -> queue 15 videos; each run makes as many as Cloudflare's free limit allows
   python app/main.py preview s005   -> make one story's video without uploading
   python app/main.py check          -> show progress and which scripts are ready
-  python app/main.py doctor         -> test the secrets (Cloudflare + YouTube) and tell what is wrong
+  python app/main.py doctor         -> test the secrets (Cloudflare + YouTube + Meta) and tell what is wrong
+  python app/main.py oldreels [n]   -> post n older Shorts as Instagram + Facebook Reels
 """
 import json
 import os
@@ -111,6 +112,8 @@ def publish(story, folder, script, thumb, cfg, state, log, stored=False):
                 sid, _, _ = upload(short, None, None, shorts.short_meta(script, vid), cfg, state, log)
                 state.pop("_last_thumb_ok", None)
                 record["short_id"] = sid
+                import meta
+                record.update(meta.share(short, script, vid, cfg, log, story.get("moral")))
         except Exception as e:
             log.info(f"  Short नहीं बना/अपलोड हुआ (बाद में अपने-आप बनेगा): {str(e)[:200]}")
     return record
@@ -247,6 +250,11 @@ def run(force=False, count=0):
             shorts.backfill_shorts(cfg, state, stories, log, limit=2)
         except Exception as e:
             log.info(f"  पुराने Shorts नहीं बने: {str(e)[:200]}")
+        try:  # Instagram/Facebook Reels for videos made before Meta was connected: 2 a day
+            import shorts
+            shorts.backfill_reels(cfg, state, stories, log, limit=cfg.get("old_reels_per_day", 2))
+        except Exception as e:
+            log.info(f"  पुरानी Reels नहीं गईं: {str(e)[:200]}")
         save_state(state)
     weekday = time.gmtime(time.time() + 5.5 * 3600).tm_wday  # 6 = Sunday (IST)
     if weekday == cfg.get("compile_weekday", 6) and state.get("last_compile") != today:
@@ -343,6 +351,8 @@ def doctor():
             print(f"❌ YouTube login नहीं हुआ ({err}). invalid_grant = refresh token expire/रद्द (OAuth app 'Testing' "
                   "में हो तो 7 दिन में expire होता है — 'In production' करें और नया token बनाएँ); "
                   "invalid_client = Client ID/Secret गलत"); bad += 1
+    import meta
+    bad += meta.doctor()
     print("सब ठीक ✅" if not bad else f"{bad} चीज़ें ठीक करनी हैं")
     return 1 if bad else 0
 
@@ -359,6 +369,13 @@ if __name__ == "__main__":
         import shorts
         cfg, state, stories = load_config(), load_state(), load_stories()
         shorts.backfill_shorts(cfg, state, stories, log)
+        save_state(state)
+        sys.exit(0)
+    if cmd == "oldreels":
+        import shorts
+        cfg, state, stories = load_config(), load_state(), load_stories()
+        n = int(a[1]) if len(a) > 1 else 5
+        shorts.backfill_reels(cfg, state, stories, log, limit=n)
         save_state(state)
         sys.exit(0)
     if cmd == "compile":

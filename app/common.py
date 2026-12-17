@@ -35,6 +35,7 @@ DEFAULTS = {
     "scenes_min": 10,
     "scenes_max": 14,
     "max_per_run": 3,
+    "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
     "daily_mix": "SSD",   # order of each day's videos: S = Hariyali Van story, D = dharmik story
     "images_per_video": 25,
     "shorts": True,

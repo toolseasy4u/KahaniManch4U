@@ -1,14 +1,8 @@
 name: Make cartoon video
 
 on:
-  schedule:
-    # Main start: the "KahaniManch4U daily scripts" Claude task dispatches this workflow at ~18:05 IST after writing
-    # scripts. These crons are backups only (GitHub often delays or drops scheduled runs). The app makes only what
-    # today's (IST) videos still lack, so a backup that finds the day done exits in ~1 minute.
-    # Daily videos stay near the same hour because Cloudflare's free neurons free up ~24h after use.
-    - cron: "7 13 * * *"   # 18:37 IST
-    - cron: "37 14 * * *"  # 20:07 IST
-    - cron: "7 17 * * *"   # 22:37 IST
+  # No GitHub schedule (GitHub delays scheduled runs by hours, so videos landed at random times).
+  # The one daily start comes from the Claude task "KahaniManch4U daily scripts" at ~18:02 IST.
   workflow_dispatch:
     inputs:
       force:

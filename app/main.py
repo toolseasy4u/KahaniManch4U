@@ -138,6 +138,11 @@ def run(force=False, count=0):
             except Exception as e:
                 log.info(f"  {fn.__name__} नहीं हुआ: {str(e)[:200]}")
         save_state(state)
+    ist_hour = time.gmtime(time.time() + 5.5 * 3600).tm_hour
+    if not force and not count and not os.environ.get("KCS_TODAY") and ist_hour < cfg.get("start_hour_ist", 17):
+        log.info(f"⏸  रोज़ के वीडियो सिर्फ़ शाम {cfg.get('start_hour_ist', 17)} बजे (IST) के बाद बनते हैं — "
+                 "तब Cloudflare और YouTube की कल वाली limit खुल चुकी होती है। अभी कुछ नहीं किया।")
+        return 0
     today = os.environ.get("KCS_TODAY") or time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))  # IST
     day = state.get("day") or {}
     done_today = day.get("n", 0) if day.get("date") == today else 0

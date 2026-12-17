@@ -1,0 +1,87 @@
+{
+  "title": "गणेश जी की परिक्रमा",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज चलते हैं ऊँचे-ऊँचे कैलाश पर्वत पर। चारों तरफ़ सफ़ेद-सफ़ेद बर्फ़ चमक रही है, नीली झील शांत है, और रंग-बिरंगे फूल हवा में झूम रहे हैं। यहाँ एक प्यारे-से घर में रहते हैं भगवान शिव, माता पार्वती, और उनके दो नटखट बेटे।",
+      "image_prompt": "Wide establishing shot of Mount Kailash on a bright morning: snowy peaceful peaks, a calm blue lake, colourful flowers, a cosy family home of stone and wood, and a friendly white bull Nandi resting nearby, gentle devotional storybook style.",
+      "characters": []
+    },
+    {
+      "narration": "एक हैं गोल-मटोल गणेश जी, जिन्हें मीठे-मीठे मोदक बहुत पसंद हैं। और दूसरे हैं फुर्तीले कार्तिकेय, जो अपने सुंदर मोर पर सवारी करते हैं। उस सुबह दोनों भाई आँगन में खेल रहे थे। कार्तिकेय ने हँसकर कहा, \"भैया, मैं तुमसे तेज़ दौड़ता हूँ, देखो!\" और सर्र से एक चक्कर लगा दिया।",
+      "image_prompt": "Courtyard of the Kailash home: chubby little Ganesh with a small elephant head, yellow dhoti and red sash holding a modak and laughing, while slim Kartikeya in a red dhoti zooms past on his blue-green peacock with a playful grin, morning sunshine, medium-wide shot.",
+      "characters": ["ganesh", "kartikeya"]
+    },
+    {
+      "narration": "तभी नारंगी-सुनहरा, चमकता हुआ एक सुंदर फल लेकर माता पार्वती बाहर आईं। माता पार्वती मुस्कुराकर बोलीं, \"बच्चों, ये एक बहुत खास फल है। पर फल एक है, और तुम दो!\" गणेश जी की सूँड़ खुशी से ऊपर उठ गई। कार्तिकेय ने आँखें बड़ी-बड़ी कर लीं। \"वाह! कितना चमकीला!\"",
+      "image_prompt": "Mata Parvati in a bright red saree with a golden border stepping out of the home holding a glowing golden-orange fruit in her palms, little Ganesh raising his trunk with delight and Kartikeya staring with wide sparkling eyes, soft morning light.",
+      "characters": ["parvati", "ganesh", "kartikeya"]
+    },
+    {
+      "narration": "भगवान शिव धीरे से हँसे और बोले, \"तो चलो, एक प्यारी-सी दौड़ करते हैं। जो सबसे पहले पूरी दुनिया के तीन चक्कर लगाकर आएगा, ये फल उसी का होगा।\" नंदी बैल ने भी सिर हिलाया, जैसे कह रहा हो, बढ़िया खेल है!",
+      "image_prompt": "Bhagwan Shiv with pale blue-grey skin, a tall hair bun with a little crescent moon and a tiny stream of water, rudraksha beads, sitting calmly on a rock and smiling gently as he announces the race, Nandi the white bull nodding beside him, the two boys listening eagerly.",
+      "characters": ["shiv", "ganesh", "kartikeya"]
+    },
+    {
+      "narration": "कार्तिकेय तुरंत अपने मोर पर बैठ गए। कार्तिकेय ने जोश से कहा, \"एक, दो, तीन, और मैं चला!\" मोर ने अपने रंग-बिरंगे पंख फैलाए और फुर्र्र से आसमान में उड़ गया। पहाड़ों के ऊपर, नदियों के ऊपर, समुद्र के ऊपर, कार्तिकेय तेज़ी से उड़ते चले गए।",
+      "image_prompt": "Dynamic sky shot: Kartikeya riding his big friendly blue-green peacock, wings spread wide, flying fast over snowy mountains and winding rivers toward a distant sea, his face full of excitement, bright blue sky with soft clouds.",
+      "characters": ["kartikeya"]
+    },
+    {
+      "narration": "अब सब गणेश जी की तरफ़ देखने लगे। गणेश जी की सवारी है एक नन्हा-सा चूहा, मूषक राज! मूषक ने अपनी छोटी-छोटी टाँगें देखीं और चूँ-चूँ करके बोला, \"प्रभु, मैं इतनी बड़ी दुनिया के तीन चक्कर कैसे लगाऊँगा? मेरी तो साँस ही फूल जाएगी!\"",
+      "image_prompt": "Funny sweet moment: a tiny brown mouse with a little red saddle looking at his short legs with a worried face, little Ganesh sitting beside him on the grass with a modak in hand, Nandi the bull peeking curiously from behind, midday light.",
+      "characters": ["ganesh"]
+    },
+    {
+      "narration": "गणेश जी ने अपनी सूँड़ से मूषक को प्यार से सहलाया। फिर गणेश जी ने आँखें बंद कीं और सोचने लगे, हम्म्म... पूरी दुनिया मतलब क्या? वो सबसे प्यारा, सबसे अपना, सबसे बड़ा क्या है? और फिर उनके चेहरे पर एक बड़ी-सी मुस्कान आ गई। उन्हें जवाब मिल गया था!",
+      "image_prompt": "Close-up of little Ganesh sitting cross-legged with eyes closed in thought, one finger on his cheek, gently patting the tiny mouse with his trunk, a soft golden glow beginning to light up his smiling face, flowers around him.",
+      "characters": ["ganesh"]
+    },
+    {
+      "narration": "गणेश जी उठे और बोले, \"माँ, पिताजी, कृपया यहाँ साथ में बैठिए।\" शिव जी और पार्वती जी एक फूलों वाले आसन पर बैठ गए। फिर गणेश जी ने हाथ जोड़े और धीरे-धीरे, प्यार से, उनके चारों ओर चक्कर लगाने लगे। एक... दो... तीन! मूषक भी पीछे-पीछे दौड़ता रहा, चूँ-चूँ-चूँ!",
+      "image_prompt": "Devotional key moment: Bhagwan Shiv and Mata Parvati sitting together on a flower-decorated seat, little Ganesh with folded hands lovingly walking around them in a circle, the tiny mouse following behind, a soft golden glow around the family, gentle wide shot.",
+      "characters": ["ganesh", "shiv", "parvati"]
+    },
+    {
+      "narration": "माता पार्वती ने हैरान होकर पूछा, \"गणेश, तुम दुनिया के चक्कर लगाने क्यों नहीं गए?\" तीन चक्कर पूरे करके, हाथ जोड़कर गणेश जी ने कहा, \"माँ, आप और पिताजी ही तो मेरी पूरी दुनिया हैं। आपके चारों ओर घूम लिया, तो पूरी दुनिया घूम ली!\"",
+      "image_prompt": "Tender close-up: little Ganesh standing with folded hands and a loving smile, looking up at Mata Parvati whose eyes are filled with happy tears, Bhagwan Shiv smiling proudly beside her, warm golden glow.",
+      "characters": ["parvati", "ganesh", "shiv"]
+    },
+    {
+      "narration": "ये सुनकर भगवान शिव का मन भर आया। भोलेनाथ ने प्यार से कहा, \"बहुत सुंदर, गणेश! तुमने बहुत समझदारी की बात कही है।\" माता पार्वती ने गणेश जी को गले लगा लिया और वो चमकता फल उनके हाथों में रख दिया। गणेश जी की सूँड़ खुशी से झूमने लगी।",
+      "image_prompt": "Mata Parvati hugging little Ganesh warmly while placing the glowing golden fruit in his small hands, Bhagwan Shiv resting a gentle hand on Ganesh's head in blessing, Nandi and the tiny mouse watching happily, soft afternoon light.",
+      "characters": ["shiv", "parvati", "ganesh"]
+    },
+    {
+      "narration": "तभी फुर्र्र करके कार्तिकेय लौट आए, थोड़े थके हुए। उन्होंने गणेश जी के हाथ में फल देखा और सारी बात सुनी। कार्तिकेय मुस्कुराकर बोले, \"वाह भैया! मैं तो दुनिया घूमता रहा, और तुमने असली दुनिया पहचान ली। तुम सच में बहुत समझदार हो!\" गणेश जी ने फल के दो टुकड़े किए और आधा भाई को दे दिया।",
+      "image_prompt": "Kartikeya landing on his peacock, a little windswept but smiling, laughing happily as little Ganesh offers him half of the glowing fruit; the two brothers sharing with big smiles while Shiv and Parvati watch lovingly, golden late afternoon.",
+      "characters": ["kartikeya", "ganesh", "shiv", "parvati"]
+    },
+    {
+      "narration": "तो बच्चों, गणेश जी ने हमें सिखाया कि हमारे माता-पिता हमें सबसे ज़्यादा प्यार करते हैं, और उनका आदर करना सबसे बड़ी बात है। याद रखना: माता-पिता ही हमारी पूरी दुनिया हैं। आज घर जाकर अपने मम्मी-पापा को एक प्यारी-सी झप्पी ज़रूर देना! बोलो, गणपति बप्पा मोरया! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot on snowy Kailash at sunset: the whole family together, Bhagwan Shiv and Mata Parvati with little Ganesh and Kartikeya in front, the peacock, the tiny mouse and Nandi around them, everyone smiling at the viewer in a soft golden glow.",
+      "characters": ["ganesh", "kartikeya", "shiv", "parvati"]
+    }
+  ],
+  "yt_title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
+  "yt_description": "कार्तिकेय अपने मोर पर दुनिया के चक्कर लगाने उड़ गए, पर गणेश जी की सवारी तो नन्हा-सा चूहा था! फिर गणेश जी ने ऐसा क्या किया कि सब हैरान रह गए?\n\nइस कहानी की सीख: माता-पिता ही हमारी पूरी दुनिया हैं। उनका प्यार और आदर सबसे बड़ा है।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ। गणपति बप्पा मोरया!\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #ganeshstory #गणेशजी #KahaniManch4U",
+  "yt_tags": [
+    "गणेश जी की कहानी",
+    "ganesh ji ki kahani",
+    "bal ganesh story",
+    "ganesh kartikeya race",
+    "गणेश कार्तिकेय",
+    "parents love story",
+    "धार्मिक कहानी",
+    "dharmik kahani",
+    "bhakti kahani",
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "mythology stories for kids",
+    "ganpati bappa",
+    "hindi cartoon",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Little Ganesh with folded hands lovingly circling Bhagwan Shiv and Mata Parvati seated on a flower seat, a soft golden glow, Kartikeya flying on his peacock in the sky behind, snowy Kailash peaks.",
+  "question": "बच्चों, बताओ, गणेश जी ने दुनिया के चक्कर की जगह किसके चक्कर लगाए, और क्यों?"
+}

@@ -100,10 +100,22 @@ def _say(text, voice, rate, pitch, path, cfg, log):
         raise RuntimeError("voice file empty")
 
 
+SAY_AS = [(re.compile(r"Kahani\s*Manch\s*4\s*U", re.I), "कहानी मंच फॉर यू"),
+          (re.compile(r"कहानी\s*मंच\s*4\s*[Uu]"), "कहानी मंच फॉर यू")]
+
+
+def speakable(text):
+    """Fix words the Hindi voice reads wrongly (e.g. "4U" must be spoken "फॉर यू", not "चार यू")."""
+    for pat, say in SAY_AS:
+        text = pat.sub(say, text)
+    return text
+
+
 def narrate(text, path, cfg, log, cast=None, ids=()):
     path = Path(path)
     if path.exists():
         return
+    text = speakable(text)
     parts = segments(text, list(ids), cast or {}) if cfg.get("character_voices", True) and cast else \
         [("narrator", text)]
     if len(parts) == 1:

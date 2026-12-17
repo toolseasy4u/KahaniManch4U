@@ -195,7 +195,8 @@ def run(force=False, count=0):
         script = json.loads(sc.read_text(encoding="utf-8")) if sc.exists() else \
             json.loads((SCRIPTS / f"{sid}.json").read_text(encoding="utf-8"))
         try:
-            record = publish(story, folder, script, folder / "thumbnail.jpg", cfg, state, log, stored=True)
+            kept = store.save_bundle(sid, folder, log)  # it may have come from a run artifact (gone in 7 days)
+            record = publish(story, folder, script, folder / "thumbnail.jpg", cfg, state, log, stored=kept)
         except UploadLimit as e:
             log.info(f"⏸  YouTube की upload limit अभी भी पूरी है — बाद में फिर कोशिश होगी ({str(e)[:120]})")
             stop = True

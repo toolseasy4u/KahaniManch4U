@@ -78,7 +78,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "short_id": "hpXlxt2waVQ"
     },
     "s008": {
       "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
@@ -88,7 +89,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "short_id": "GbbldEL4ofo"
     },
     "s151": {
       "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
@@ -99,6 +101,17 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s009": {
+      "title": "नदी पार का पुल 🌉 | मिलकर काम करने की सीख | हिंदी कहानी",
+      "made": "2026-12-17",
+      "category": "F",
+      "video_id": "cQmiecJMsHw",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": false,
+      "short_id": "DG7pf_UmVM0"
     }
   },
   "last_success": 1797425003.1267908,
@@ -114,8 +127,8 @@
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-16",
-    "n": 3
+    "date": "2026-12-17",
+    "n": 1
   },
   "compilations": [
     {
@@ -134,7 +147,5 @@
   ],
   "last_compile": "2026-12-16",
   "_last_thumb_ok": false,
-  "pending_upload": [
-    "s009"
-  ]
+  "pending_upload": []
 }

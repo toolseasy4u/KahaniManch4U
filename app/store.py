@@ -87,3 +87,61 @@ def backfill(state, log):
     if todo:
         log.info(f"  ये पुराने वीडियो सेव नहीं मिले (artifact 7 दिन बाद मिट जाते हैं): {', '.join(sorted(todo))}")
     return saved
+
+
+def save_bundle(story_id, folder, log):
+    """Before uploading: keep final video, thumbnail, captions and script so an upload blocked by YouTube's
+    daily limit can be retried later without making the video again."""
+    folder = Path(folder)
+    if not available():
+        return False
+    try:
+        _ensure_release()
+        files = []
+        for src, name in ((folder / "final.mp4", f"final-{story_id}.mp4"), (folder / "thumbnail.jpg", f"thumb-{story_id}.jpg"),
+                          (folder / "captions.srt", f"captions-{story_id}.srt"),
+                          (folder / "script.json", f"script-{story_id}.json")):
+            if src.exists():
+                dst = folder / name
+                dst.write_bytes(src.read_bytes())
+                files.append(str(dst))
+        _gh("release", "upload", TAG, *files, "--clobber")
+        log.info(f"  💾 वीडियो सेव: {story_id}")
+        return True
+    except subprocess.CalledProcessError as e:
+        log.info(f"  वीडियो सेव नहीं हुआ: {(e.stderr or str(e))[:200]}")
+        return False
+
+
+def fetch_bundle(story_id, folder, log):
+    """Get a saved video back into folder/ as final.mp4, thumbnail.jpg, captions.srt, script.json.
+    Looks in the release first, then in recent run artifacts. Returns True if final.mp4 is there."""
+    import json
+    import os
+    import shutil
+    import tempfile
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    names = {f"final-{story_id}.mp4": "final.mp4", f"thumb-{story_id}.jpg": "thumbnail.jpg",
+             f"captions-{story_id}.srt": "captions.srt", f"script-{story_id}.json": "script.json"}
+    with tempfile.TemporaryDirectory() as d:
+        _gh("release", "download", TAG, *sum((["-p", n] for n in names), []), "-D", d, "--clobber", check=False)
+        for n, dst in names.items():
+            if (Path(d) / n).exists():
+                shutil.copy(Path(d) / n, folder / dst)
+    if not (folder / "final.mp4").exists():
+        repo = os.environ.get("GITHUB_REPOSITORY", "")
+        arts = json.loads(_gh("api", f"repos/{repo}/actions/artifacts?per_page=100").stdout).get("artifacts", [])
+        for a in [a for a in arts if a["name"] == "video" and not a["expired"]]:
+            with tempfile.TemporaryDirectory() as d:
+                if _gh("run", "download", str(a["workflow_run"]["id"]), "-n", "video", "-D", d,
+                       check=False).returncode != 0:
+                    continue
+                v = next(Path(d).rglob(f"{story_id}/final.mp4"), None)
+                if v:
+                    for f in v.parent.iterdir():
+                        if f.name in ("final.mp4", "thumbnail.jpg", "captions.srt", "script.json"):
+                            shutil.copy(f, folder / f.name)
+                    log.info(f"  पुराने run से वीडियो मिला: {story_id}")
+                    break
+    return (folder / "final.mp4").exists()

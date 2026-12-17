@@ -66,6 +66,7 @@ def make_video(story, cfg):
                                                          {"narration": brand.OUTRO_LINE}]
         srt_durs = [i_d] + srt_durs + [q_d, o_d]
         script["_intro_s"], script["_outro_s"] = round(i_d, 3), round(o_d, 3)
+        (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
     final = folder / "final.mp4"
     if not final.exists():
         log.info("  🎬 वीडियो जोड़ रहे हैं…")
@@ -75,6 +76,44 @@ def make_video(story, cfg):
     total = sum(durs)
     log.info(f"  ✅ वीडियो तैयार ({int(total // 60)}:{int(total % 60):02d} मिनट)")
     return folder, script, thumb
+
+
+try:
+    from youtube import UploadLimit
+except Exception:  # google libs missing in mock tests
+    class UploadLimit(Exception):
+        pass
+
+
+def publish(story, folder, script, thumb, cfg, state, log, stored=False):
+    """Upload a finished video (+ its Short) and return the state record. Raises youtube.UploadLimit."""
+    folder = Path(folder)
+    record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d"), "category": story.get("category", "")}
+    if script.get("_intro_s"):
+        record.update({"intro_s": script["_intro_s"], "outro_s": script["_outro_s"]})
+    if cfg["mock_mode"]:
+        return record
+    from youtube import playlist_titles, upload
+    srt = folder / "captions.srt"
+    vid, privacy, pl_ok = upload(folder / "final.mp4", thumb if thumb and Path(thumb).exists() else None,
+                                 srt if srt.exists() else None, script, cfg, state, log, playlist_titles(story, cfg),
+                                 cfg["dharmik_privacy"] if story.get("category") == "D" else None)
+    record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
+                   "thumb_ok": state.pop("_last_thumb_ok", False), "stored": stored})
+    if cfg.get("shorts") and story.get("category") != "D":
+        try:
+            import shorts
+            if list(folder.glob("scene[0-9][0-9].mp4")):
+                short = shorts.make_short(folder, script, story, cfg, log)
+            else:
+                short = shorts.make_short_from_final(folder / "final.mp4", thumb, script["title"], folder, log)
+            if short:
+                sid, _, _ = upload(short, None, None, shorts.short_meta(script, vid), cfg, state, log)
+                state.pop("_last_thumb_ok", None)
+                record["short_id"] = sid
+        except Exception as e:
+            log.info(f"  Short नहीं बना/अपलोड हुआ (बाद में अपने-आप बनेगा): {str(e)[:200]}")
+    return record
 
 
 def run(force=False, count=0):
@@ -113,12 +152,56 @@ def run(force=False, count=0):
     else:
         log.info(f"आज ({today}) के {done_today} वीडियो बन चुके — कल फिर।")
         return 0
-    made = 0
-    while made < want:
+    made, stop = 0, False
+    by_id = {s["id"]: s for s in stories}
+    pending = state.setdefault("pending_upload", [])
+
+    def finish(story, record):
+        nonlocal made
+        state["done"][story["id"]] = record
+        state["last_success"] = time.time()
+        if not force and not backlog:
+            state["day"] = {"date": today, "n": done_today + made + 1}
+        if state.get("backlog"):
+            state["backlog"] -= 1
+        save_state(state)
+        made += 1
+
+    # 1) videos made earlier whose upload YouTube blocked (daily upload limit): upload them first, no new pictures
+    for sid in list(pending):
+        if made >= want:
+            break
+        story = by_id.get(sid)
+        if not story or sid in state["done"]:
+            pending.remove(sid)
+            continue
+        import store
+        folder = OUTPUT / sid
+        log.info(f"📤 पहले बना वीडियो अपलोड कर रहे हैं: {sid} {story['title']}")
+        if not store.fetch_bundle(sid, folder, log):
+            log.info(f"  {sid} का सेव किया वीडियो नहीं मिला — इसे फिर से बनाया जाएगा")
+            pending.remove(sid)
+            save_state(state)
+            continue
+        sc = folder / "script.json"
+        script = json.loads(sc.read_text(encoding="utf-8")) if sc.exists() else \
+            json.loads((SCRIPTS / f"{sid}.json").read_text(encoding="utf-8"))
+        try:
+            record = publish(story, folder, script, folder / "thumbnail.jpg", cfg, state, log, stored=True)
+        except UploadLimit as e:
+            log.info(f"⏸  YouTube की upload limit अभी भी पूरी है — बाद में फिर कोशिश होगी ({str(e)[:120]})")
+            stop = True
+            break
+        pending.remove(sid)
+        finish(story, record)
+
+    # 2) new videos
+    while not stop and made < want:
         # daily mix (settings "daily_mix", e.g. "SSD"): S = Hariyali Van story, D = dharmik; falls back to the other
         # a festival story goes first when its festival is 0..festival_lead_days away (IST)
         lead = cfg.get("festival_lead_days", 2)
-        fest = [s for s in stories if s.get("festival_date") and s["id"] not in state["done"]
+        open_ids = {s["id"] for s in stories if s["id"] not in state["done"] and s["id"] not in pending}
+        fest = [s for s in stories if s.get("festival_date") and s["id"] in open_ids
                 and 0 <= (time.mktime(time.strptime(s["festival_date"], "%Y-%m-%d"))
                           - time.mktime(time.strptime(today, "%Y-%m-%d"))) / 86400 <= lead]
         regular = [s for s in stories if not s.get("festival_date")]
@@ -126,7 +209,7 @@ def run(force=False, count=0):
         mix = cfg.get("daily_mix") or "S"
         if mix[(done_today + made) % len(mix)] == "D":
             pools.reverse()
-        story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] not in state["done"]), None)
+        story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] in open_ids), None)
         if fest:
             log.info(f"🎉 त्योहार की कहानी: {story.get('festival')} ({story['festival_date']})")
         if not story:
@@ -139,40 +222,20 @@ def run(force=False, count=0):
             log.info("⏸  Cloudflare की आज की फ्री limit खत्म — बाकी वीडियो कल सुबह अपने-आप बनेंगे।")
             log.info(f"   Cloudflare ने कहा: {str(e)[:300]}")
             break
-        record = {"title": script["yt_title"], "made": time.strftime("%Y-%m-%d"),
-                  "category": story.get("category", "")}
-        if script.get("_intro_s"):
-            record.update({"intro_s": script["_intro_s"], "outro_s": script["_outro_s"]})
-        if not cfg["mock_mode"]:
-            from youtube import playlist_titles, upload
-            vid, privacy, pl_ok = upload(folder / "final.mp4", thumb, folder / "captions.srt", script, cfg, state,
-                                         log, playlist_titles(story, cfg),
-                                         cfg["dharmik_privacy"] if story.get("category") == "D" else None)
-            record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
-                           "thumb_ok": state.pop("_last_thumb_ok", False)})
+        stored = False
         if not cfg["mock_mode"]:
             import store
-            record["stored"] = store.save(story["id"], folder / "final.mp4", thumb, log)
-        if cfg.get("shorts") and story.get("category") != "D":
-            try:
-                import shorts
-                short = shorts.make_short(folder, script, story, cfg, log)
-                if short and not cfg["mock_mode"]:
-                    from youtube import upload as yt_upload
-                    sid, _, _ = yt_upload(short, None, None, shorts.short_meta(script, record.get("video_id")), cfg,
-                                          state, log)
-                    state.pop("_last_thumb_ok", None)
-                    record["short_id"] = sid
-            except Exception as e:
-                log.info(f"  Short नहीं बना/अपलोड हुआ: {str(e)[:200]}")
-        state["done"][story["id"]] = record
-        state["last_success"] = time.time()
-        if not force and not backlog:
-            state["day"] = {"date": today, "n": done_today + made + 1}
-        if state.get("backlog"):
-            state["backlog"] -= 1
-        save_state(state)
-        made += 1
+            stored = store.save_bundle(story["id"], folder, log)
+        try:
+            record = publish(story, folder, script, thumb, cfg, state, log, stored=stored)
+        except UploadLimit as e:
+            log.info("⏸  YouTube की आज की upload limit पूरी — वीडियो सेव है, अगले run में बिना दोबारा बनाए अपलोड होगा।")
+            log.info(f"   YouTube ने कहा: {str(e)[:150]}")
+            if stored:
+                pending.append(story["id"])
+            save_state(state)
+            break
+        finish(story, record)
     if made and cfg.get("shorts") and not cfg["mock_mode"]:
         try:  # Shorts still missing for older videos (e.g. YouTube's daily upload cap stopped them): 2 a day
             import shorts

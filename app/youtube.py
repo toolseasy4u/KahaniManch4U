@@ -2,6 +2,11 @@
 
 import time
 
+
+class UploadLimit(Exception):
+    """YouTube refused the upload: the channel's daily upload limit is reached."""
+
+
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
 
@@ -92,10 +97,15 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=(), privacy_sta
                              media_body=MediaFileUpload(str(video), chunksize=8 * 1024 * 1024, resumable=True,
                                                         mimetype="video/mp4"))
     resp = None
-    while resp is None:
-        status, resp = req.next_chunk()
-        if status:
-            log.info(f"  upload {int(status.progress() * 100)}%")
+    try:
+        while resp is None:
+            status, resp = req.next_chunk()
+            if status:
+                log.info(f"  upload {int(status.progress() * 100)}%")
+    except Exception as e:
+        if "exceeded the number of videos" in str(e) or "uploadLimitExceeded" in str(e):
+            raise UploadLimit(str(e)[:200]) from e
+        raise
     vid = resp["id"]
     privacy = resp.get("status", {}).get("privacyStatus")
     log.info(f"  ✅ अपलोड: https://youtu.be/{vid}  ({privacy})")

@@ -1,0 +1,135 @@
+{
+  "title": "मेघू बादल की छींक",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज परी नगरी में बड़ी धूम है। चमकती झील के किनारे तितली रानी की डांस पार्टी होने वाली है! फूलों की झालरें लगी हैं, जुगनुओं जैसी छोटी-छोटी बत्तियाँ टिमटिमा रही हैं, और सब परियाँ अपने सबसे सुंदर कपड़े पहनकर आ रही हैं।",
+      "image_prompt": "Wide bright afternoon view of the crystal lake shore in Pari Nagri on pink and white clouds, decorated for a dance party with flower garlands, tiny glowing lanterns and a small flower-petal dance floor; mushroom cottages and rainbow bridges behind; fairy guests arriving in their best clothes.",
+      "characters": []
+    },
+    {
+      "narration": "तितली रानी अपने नारंगी-नीले पंख फैलाकर गोल-गोल घूम रही थीं। तितली रानी गाते हुए बोलीं, \"ला-ला-ला! आज की पार्टी सबसे रंगीली होगी! सब नाचेंगे, सब गाएँगे!\" चंदा परी भी उड़ती हुई आई। चंदा परी चहककर बोली, \"टिम-टिम! तितली रानी, आपका फूलों का मुकुट कितना प्यारा है!\"",
+      "image_prompt": "Medium shot: graceful Titli Rani, a butterfly queen the size of a small girl with orange-and-blue patterned wings and a tiny flower crown, twirling with arms raised and singing; Chanda Pari, a little fairy girl with puffy black pigtails, lavender sparkly frock and silver butterfly wings, flying toward her with a big admiring smile.",
+      "characters": [
+        "titli_rani",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "तभी आसमान से धीरे-धीरे तैरता हुआ आया मेघू बादल, बिल्कुल नरम रुई जैसा। मेघू बादल ने लंबी जम्हाई ली और बोला, \"हाऽऽ... मैं भी पार्टी में आऊँ? मैं सबको अपनी पीठ पर झूला झुलाऊँगा।\" तितली रानी ने ताली बजाकर कहा, \"हाँ-हाँ, मेघू! ज़रूर आओ!\"",
+      "image_prompt": "Soft dreamy shot: Meghu Badal, a fluffy friendly white cloud with a round happy face and rosy cheeks, floating down low like a cushion, mid-yawn with sleepy eyes; Titli Rani clapping happily and Chanda waving at him.",
+      "characters": [
+        "meghu",
+        "titli_rani",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "पार्टी शुरू हुई। ढोलक बजी, ढम-ढम! सब नाचने लगे। मेघू भी ठुमक-ठुमक कर झूम रहा था। पर तभी एक फूल की झालर उसकी नाक के पास आ गई, और फूलों का पीला पराग उसकी नाक में घुस गया। मेघू बादल नाक सिकोड़कर बोला, \"आ... आ... आऽऽऽ...\"",
+      "image_prompt": "Funny close-up: Meghu Badal with scrunched-up face and wobbly nose about to sneeze, a flower garland brushing his face with tiny yellow pollen dots floating; in the background fairies dancing happily on the petal floor.",
+      "characters": [
+        "meghu"
+      ]
+    },
+    {
+      "narration": "फिर मेघू बादल ने ज़ोर से छींका, \"आऽऽ... छीं!\" इतनी ज़ोर की छींक! और छींक के साथ ही झमाझम बारिश! टप-टप-टप, छप-छप-छप! सबके कपड़े भीग गए, फूलों की झालरें लटक गईं, और डांस फ़्लोर पर छोटे-छोटे पानी के गड्ढे बन गए। तितली रानी के पंख भीगकर भारी हो गए, और वो धप्प से बैठ गईं।",
+      "image_prompt": "Wide comic shot: a sudden gentle shower pouring from Meghu after his big sneeze, raindrops everywhere; fairy guests holding leaves over their heads, droopy flower garlands, little puddles on the dance floor; Titli Rani sitting down with damp wings and a surprised pouty face; nothing scary, bright and silly.",
+      "characters": [
+        "meghu",
+        "titli_rani",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "तितली रानी ने उदास होकर कहा, \"ओह! मेरी इतनी सुंदर पार्टी... सब भीग गया!\" मेघू बादल का चेहरा उतर गया। मेघू बादल धीरे से बोला, \"सॉरी, तितली रानी! मैंने सब खराब कर दिया। मैं तो यहाँ से चला जाता हूँ।\" और वो धीरे-धीरे दूर तैरने लगा, सिसकता हुआ।",
+      "image_prompt": "Sad but gentle scene: Meghu Badal with droopy eyes and a few tiny tear-drops floating slowly away over the crystal lake; Titli Rani looking down at her wet crown with a sad face; Chanda Pari looking from one to the other with concern; cloudy grey-pink sky.",
+      "characters": [
+        "meghu",
+        "titli_rani",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "चंदा परी तुरंत उड़कर मेघू के पीछे गई। चंदा परी ने कहा, \"रुको मेघू! हार मत मानो! छींक तो सबको आती है, ये तुम्हारी गलती नहीं थी।\" मेघू बादल ने नाक सुड़की और बोला, \"पर चंदा, अब पार्टी कैसे ठीक होगी? सब तो भीगे बैठे हैं।\"",
+      "image_prompt": "Mid-air medium shot above the lake: Chanda Pari flying beside Meghu with her hand gently on his fluffy side, encouraging smile; Meghu sniffling with rosy cheeks, listening; soft clouds around them.",
+      "characters": [
+        "chanda",
+        "meghu"
+      ]
+    },
+    {
+      "narration": "चंदा सोचने लगी, हम्म्म... फिर उसकी आँखें चमक उठीं। चंदा परी उछलकर बोली, \"टिम-टिम! मेघू, जब तुम खुश होते हो तो इंद्रधनुष बनाते हो ना? बारिश के बाद ही तो सबसे सुंदर इंद्रधनुष बनता है! चलो, एक बड़ा-सा इंद्रधनुष बनाओ!\"",
+      "image_prompt": "Close-up of Chanda Pari with a bright idea face, finger raised, tiny sparkle above her head; Meghu's eyes widening with hope, a tiny faint rainbow starting to shimmer on his cheek.",
+      "characters": [
+        "chanda",
+        "meghu"
+      ]
+    },
+    {
+      "narration": "मेघू ने आँखें बंद कीं और सबसे खुशी वाली बातें सोचीं। गरम-गरम चाय, दोस्तों की हँसी, तितली रानी का डांस। धीरे-धीरे उसके गाल गुलाबी हो गए, और उसके बीच से निकला एक इंद्रधनुष, फिर एक और, फिर एक और! झिलमिल-झिलमिल!",
+      "image_prompt": "Magical wide shot: Meghu Badal smiling with eyes closed and rosy glowing cheeks, beautiful rainbows streaming out of him in soft arcs across the sky; Chanda Pari clapping in amazement beside him; the sun peeking out from behind pink clouds.",
+      "characters": [
+        "meghu",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "इंद्रधनुष झील के ऊपर आपस में जुड़ गए और बन गया एक बड़ा, चमचमाता इंद्रधनुषी मंच! चंदा ने अपनी छड़ी घुमाई, और गीले फूल फिर से खिल उठे। तितली रानी खुशी से उड़कर मंच पर आईं और बोलीं, \"वाह! ऐसा रंगीला मंच तो मैंने कभी देखा ही नहीं!\"",
+      "image_prompt": "Spectacular shot: a big glowing rainbow-coloured stage arching over the crystal lake made of joined rainbows; Titli Rani landing on it with wings spread and a dazzled smile; Chanda waving her star wand as wet flowers bloom again with sparkles; Meghu beaming nearby.",
+      "characters": [
+        "titli_rani",
+        "chanda",
+        "meghu"
+      ]
+    },
+    {
+      "narration": "फिर तो पार्टी फिर से शुरू हो गई! तितली रानी ने इंद्रधनुष पर नाचना शुरू किया, हर कदम पर एक नया रंग चमकता। मेघू ने सबको अपनी पीठ पर बिठाकर झूला झुलाया। तितली रानी गाकर बोलीं, \"मेघू, तुम्हारी छींक ने तो पार्टी को सबसे खास बना दिया!\"",
+      "image_prompt": "Joyful golden-sunset party: Titli Rani dancing gracefully on the rainbow stage with colours glowing under her feet; Meghu floating low giving happy fairy kids a ride on his fluffy back; Chanda dancing in the air; garlands bright again.",
+      "characters": [
+        "titli_rani",
+        "meghu",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "मेघू बादल हँसकर बोला, \"हाऽऽ... अब से जब भी छींक आएगी, मैं इंद्रधनुष भी ज़रूर बनाऊँगा!\" सब ठहाका मारकर हँस पड़े, खी-खी-खी! चंदा ने मेघू को प्यार से गले लगाया। फिर चंदा परी मुस्कुराकर बोली, \"देखा मेघू, हार नहीं मानी तो कितना अच्छा हुआ!\"",
+      "image_prompt": "Warm close shot at dusk: Chanda Pari hugging fluffy Meghu Badal, both laughing; Titli Rani giggling behind them with her flower crown sparkling; small rainbows and glowing lanterns all around.",
+      "characters": [
+        "meghu",
+        "chanda",
+        "titli_rani"
+      ]
+    },
+    {
+      "narration": "तो मेरे नन्हे सितारों, मेघू की छींक से पार्टी भीग गई, पर उसने हार नहीं मानी और सबसे सुंदर मंच बना दिया। याद रखना, हार मत मानो, हर मुश्किल में कोई अच्छा रास्ता होता है। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Twilight farewell: Meghu Badal, Chanda Pari and Titli Rani sitting together on the glowing rainbow stage above the crystal lake, smiling and waving at the viewer, first stars twinkling in a pink-purple sky.",
+      "characters": [
+        "meghu",
+        "chanda",
+        "titli_rani"
+      ]
+    }
+  ],
+  "yt_title": "मेघू बादल की छींक 🌈 | परी नगरी | हार मत मानो | हिंदी कहानी",
+  "yt_description": "तितली रानी की डांस पार्टी में मेघू बादल को आई ज़ोर की छींक, और हो गई झमाझम बारिश! क्या पार्टी खराब हो जाएगी, या मेघू कोई जादुई रास्ता ढूँढ लेगा?\n\nइस कहानी की सीख: हार मत मानो, हर मुश्किल में कोई अच्छा रास्ता होता है।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "परी की कहानी",
+    "pari ki kahani",
+    "fairy tales in hindi",
+    "जादुई कहानी",
+    "बादल की कहानी",
+    "rainbow story",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "haar mat mano",
+    "hindi cartoon",
+    "bedtime stories hindi",
+    "pari nagri",
+    "meghu badal",
+    "titli rani",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Fluffy white cloud Meghu Badal with rosy cheeks mid-sneeze with a funny face, gentle rain on one side and a huge bright rainbow stage on the other; butterfly queen Titli Rani with orange-and-blue wings dancing on the rainbow; fairy girl Chanda Pari cheering, pink clouds.",
+  "question": "बच्चों, बताओ, मेघू ने भीगी हुई पार्टी को कैसे ठीक किया?"
+}

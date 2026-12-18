@@ -1,0 +1,75 @@
+{
+  "title": "बब्बू की उल्टी-पुल्टी टोपी",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज फिर चलते हैं बादलों के ऊपर, हमारी प्यारी परी नगरी में। आज वहाँ टोपी मेला लगा है! सबने रंग-बिरंगी टोपियाँ पहनी हैं, कोई फूलों वाली, कोई सितारों वाली। और इस मेले में आया है हमारा नन्हा जादूगर, बब्बू, अपनी बहुत बड़ी नीली टोपी पहनकर।",
+      "image_prompt": "Wide cheerful morning view of a hat fair in Pari Nagri on soft pink and white clouds: little stalls of colourful hats, mushroom-shaped cottages, rainbow bridges and a sparkling crystal lake; fairy folk wearing flower hats and star hats; small Bubbu Jadugar, a boy apprentice magician with round glasses, oversized deep-blue pointed hat with tiny gold stars and a blue cape with a yellow moon patch, walking in proudly.",
+      "characters": ["bubbu"]
+    },
+    {
+      "narration": "पर बब्बू की टोपी बार-बार फिसलकर उसकी आँखों पर आ जाती। धप्प! वो एक खंभे से टकराया। फिर धप्प! एक कद्दू से। बब्बू जादूगर ने टोपी ऊपर करके कहा, \"उफ़्फ़! ये टोपी तो मुझे कुछ देखने ही नहीं देती! आज मैं इसे जादू से ठीक कर दूँगा!\"",
+      "image_prompt": "Funny medium shot: Bubbu Jadugar bumping into a big orange pumpkin because his huge starry hat has slipped over his eyes, arms stretched out, tongue out in surprise; a few fairy kids giggling in the background at the fair.",
+      "characters": ["bubbu"]
+    },
+    {
+      "narration": "तभी चंदा परी और जुगनू उड़ते हुए आए। चंदा परी चहककर बोली, \"टिम-टिम! बब्बू, कैसी लगी मेरी नई टोपी? इसमें छोटा-सा चाँद लगा है!\" जुगनू ने अपनी पूँछ की रोशनी जलाकर कहा, \"और मेरी टोपी देखो! इतनी छोटी कि दिखती ही नहीं! ही-ही-ही!\"",
+      "image_prompt": "Bright close-up: Chanda Pari, a little fairy girl with warm brown skin, two puffy black pigtails with star clips, lavender sparkly frock and silver butterfly wings, proudly showing a lavender hat with a tiny moon; Jugnu, a tiny round firefly with a glowing tail and a red scarf, wearing a teeny-tiny hat and laughing; Bubbu peeking from under his big hat.",
+      "characters": ["chanda", "jugnu", "bubbu"]
+    },
+    {
+      "narration": "बब्बू जादूगर ने अपनी मोटी जादू की किताब खोली और जल्दी-जल्दी मंतर पढ़ने लगा। पर जल्दबाज़ी में उसने शब्द उलट-पलट कर दिए। बब्बू जादूगर ज़ोर से बोला, \"टोपी-टोपा, टिक जा सोपा... नहीं-नहीं... टोपी-टोपा, उड़ जा सोपा!\" और उसकी छड़ी से निकलीं नीली चिंगारियाँ, फुर्र-फुर्र!",
+      "image_prompt": "Dynamic shot: Bubbu holding his thick little spell book open in one hand and waving his wand with the other, mouth wide mid-word, blue sparkles swirling out in a spiral; Chanda and Jugnu watching with wide eyes.",
+      "characters": ["bubbu", "chanda", "jugnu"]
+    },
+    {
+      "narration": "अरे बाप रे! मेले की सारी टोपियाँ सिर से उड़ गईं! फूलों वाली टोपी, सितारों वाली टोपी, चंदा की चाँद वाली टोपी, सब हवा में! और फिर वो टोपियाँ नाचने लगीं, ठुमक-ठुमक, गोल-गोल! एक टोपी तो ताली भी बजा रही थी। जुगनू हँसते-हँसते बोला, \"ये तो टोपियों की डिस्को पार्टी है!\"",
+      "image_prompt": "Very funny wide shot of the fair: dozens of colourful hats flying in the sky above the clouds and dancing in a circle like a merry party, swirling sparkles; fairy folk pointing up with surprised smiling faces, holding their bare heads; Jugnu laughing upside down in the air.",
+      "characters": ["jugnu", "chanda", "bubbu"]
+    },
+    {
+      "narration": "सब परियाँ हैरान होकर पूछने लगीं, \"किसने किया ये जादू?\" बब्बू की टोपी भी सिर से उड़ गई थी, और अब सबको उसका घबराया हुआ चेहरा दिख रहा था। बब्बू जादूगर ने काँपते हुए धीरे से कहा, \"ओह नो! अगर सबको पता चला तो सब मुझ पर गुस्सा करेंगे। मैं तो छिप जाता हूँ!\"",
+      "image_prompt": "Bubbu without his hat, messy hair, nervous face with sweat drops, tiptoeing away toward a big red-spotted mushroom cottage to hide, clutching his spell book; in the background puzzled fairy folk looking up at the dancing hats.",
+      "characters": ["bubbu"]
+    },
+    {
+      "narration": "बब्बू एक बड़े मशरूम के पीछे दुबककर बैठ गया। पर जुगनू की रोशनी से कौन छिप सकता है? टिम-टिम करती रोशनी सीधे उसके पास पहुँची। जुगनू ने धीरे से कहा, \"बब्बू, यहाँ क्यों छिपे हो? मेरी रोशनी ने तो तुम्हें ढूँढ लिया!\" बब्बू ने मुँह छिपा लिया।",
+      "image_prompt": "Cozy close shot behind a giant red-and-white spotted mushroom: Bubbu crouching and hiding his face in his cape, while tiny Jugnu hovers in front of him, his tail glowing softly and lighting up Bubbu's shy face; afternoon light.",
+      "characters": ["bubbu", "jugnu"]
+    },
+    {
+      "narration": "चंदा परी भी वहाँ आ गई और उसके पास बैठ गई। चंदा परी ने प्यार से पूछा, \"बब्बू, ये जादू तुमसे गलती से हुआ ना?\" बब्बू जादूगर ने सिर हिलाया और बोला, \"हाँ चंदा, मैं अपनी टोपी ठीक करना चाहता था। पर शब्द उल्टे-पुल्टे हो गए। अब सब मुझ पर हँसेंगे।\"",
+      "image_prompt": "Tender medium shot: Chanda Pari sitting next to Bubbu on a soft cloud step behind the mushroom, gently touching his shoulder with a kind smile; Bubbu looking down sadly, fiddling with his spell book; Jugnu blinking warmly between them.",
+      "characters": ["chanda", "bubbu", "jugnu"]
+    },
+    {
+      "narration": "चंदा परी मुस्कुराकर बोली, \"बब्बू, छिपने से टोपियाँ वापस नहीं आएँगी। चलो सबको सच बताते हैं। और फिर हम मिलकर सही मंतर ढूँढेंगे।\" बब्बू ने गहरी साँस ली, फ़ूऽऽ। फिर वो खड़ा हुआ और बोला, \"ठीक है! मैं सच बताऊँगा!\"",
+      "image_prompt": "Bubbu standing up bravely with a deep breath, chest puffed out, fists clenched with determination; Chanda smiling and nodding encouragingly; Jugnu doing a happy loop in the air; dancing hats still visible high in the sky.",
+      "characters": ["bubbu", "chanda", "jugnu"]
+    },
+    {
+      "narration": "बब्बू मेले के बीच में गया और ज़ोर से बोला, \"सुनो सब! ये मेरी गलती है। मैंने मंतर उल्टा पढ़ दिया। माफ़ कर दो!\" सब परियाँ एक पल चुप रहीं। फिर एक नन्ही परी हँसकर बोली, \"कोई बात नहीं बब्बू! सच बोलने के लिए शाबाश!\" सबने तालियाँ बजाईं, ताली-ताली-ताली!",
+      "image_prompt": "Center of the hat fair: small Bubbu standing on a little cloud stage with hands folded, saying sorry; a crowd of friendly fairy folk around him smiling and clapping; a tiny fairy girl giving a thumbs up; warm late-afternoon glow.",
+      "characters": ["bubbu", "chanda", "jugnu"]
+    },
+    {
+      "narration": "अब बारी थी सही शब्द ढूँढने की। चंदा और बब्बू ने किताब में मंतर ध्यान से पढ़ा। चंदा परी बोली, \"बब्बू, 'उड़ जा' नहीं, 'आ जा' बोलो! और धीरे-धीरे बोलो।\" बब्बू जादूगर ने आराम से छड़ी घुमाई और बोला, \"टोपी-टोपा, घर आ जा सोपा!\" झिलमिल-झिलमिल!",
+      "image_prompt": "Close-up over the open spell book: Chanda Pari pointing at a line with her star wand while Bubbu reads carefully, glasses pushed up, calmly waving his wand; soft golden sparkles rising gently upward; Jugnu lighting the page like a little lamp.",
+      "characters": ["chanda", "bubbu", "jugnu"]
+    },
+    {
+      "narration": "और देखो! सारी नाचती टोपियाँ एक-एक करके नीचे आईं और अपने-अपने सिर पर बैठ गईं, टप-टप-टप! बब्बू की टोपी भी आई, और इस बार बिल्कुल ठीक बैठी, आँखों पर नहीं फिसली! जुगनू खुशी से चिल्लाया, \"वाह बब्बू! अब तुम्हारी टोपी भी खुश है!\"",
+      "image_prompt": "Joyful wide shot at golden sunset: all the hats gently floating down and landing on the right heads with little sparkles; Bubbu's big starry hat landing perfectly on his head, his eyes finally visible and beaming; Chanda wearing her moon hat again; Jugnu cheering in the air.",
+      "characters": ["bubbu", "chanda", "jugnu"]
+    },
+    {
+      "narration": "तो मेरे नन्हे सितारों, बब्बू ने गलती की, पर छिपा नहीं। उसने सच बताया और दोस्तों ने मिलकर सब ठीक कर दिया। याद रखना, गलती मान लो, दोस्त मिलकर सुधार देते हैं। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm twilight farewell: Bubbu, Chanda Pari and Jugnu standing together on a rainbow bridge in Pari Nagri, all wearing their hats, smiling and waving at the viewer, first stars twinkling in a pink-purple sky.",
+      "characters": ["bubbu", "chanda", "jugnu"]
+    }
+  ],
+  "yt_title": "बब्बू की उल्टी-पुल्टी टोपी 🎩 | परी नगरी | गलती मानो | हिंदी कहानी",
+  "yt_description": "परी नगरी के टोपी मेले में बब्बू जादूगर का मंतर उल्टा हो गया, और सबकी टोपियाँ उड़कर आसमान में नाचने लगीं! अब बब्बू छिप जाएगा या सच बताएगा?\n\nइस कहानी की सीख: गलती मान लो, दोस्त मिलकर सुधार देते हैं। सच बोलने से डरो मत।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #KahaniManch4U",
+  "yt_tags": ["hindi kahani", "हिंदी कहानी", "परी की कहानी", "pari ki kahani", "fairy tales in hindi", "जादुई कहानी", "jadui topi", "बच्चों की कहानी", "moral stories for kids", "galti mano", "hindi cartoon", "bedtime stories hindi", "kids story hindi", "pari nagri", "bubbu jadugar", "chanda pari", "KahaniManch4U"],
+  "thumbnail_prompt": "Little boy magician Bubbu Jadugar with round glasses and blue cape looking up in funny surprise as many colourful hats dance in a circle in the sky above pink clouds; fairy girl Chanda Pari with lavender frock and silver wings laughing beside him; tiny glowing firefly Jugnu wearing a teeny hat.",
+  "question": "बच्चों, बताओ, बब्बू ने छिपने के बजाय क्या किया?"
+}

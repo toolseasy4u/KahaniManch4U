@@ -157,8 +157,23 @@ def caption_for(script, youtube_id=None, moral=None):
     return "\n\n".join(parts)
 
 
-def share(video, script, youtube_id, cfg, log, moral=None):
-    """Post one Short to Instagram + Facebook. Returns {"ig_id":..., "fb_reel_id":...}; never raises."""
+def _retry(fn, name, log, tries=3):
+    """Instagram's upload server sometimes answers ProcessingFailedError for a good file (18 Dec 2026:
+    the same Short failed as a Reel and worked as a Story). A fresh container usually works."""
+    for i in range(tries):
+        try:
+            return fn()
+        except MetaError as e:
+            if i == tries - 1 or "ProcessingFailed" not in str(e) and "processing" not in str(e).lower():
+                raise
+            log.info(f"  ↻ {name}: Instagram ने upload नहीं लिया, {i + 2}वीं कोशिश…")
+            time.sleep(30)
+
+
+def share(video, script, youtube_id, cfg, log, moral=None, have=None):
+    """Post one Short to Instagram + Facebook. Returns {"ig_id":..., "fb_reel_id":...}; never raises.
+    `have`: the video's state record — anything already posted there (e.g. a Facebook Reel) is skipped."""
+    have = have or {}
     out = {}
     if not cfg.get("meta_reels", True) or not token() or cfg.get("mock_mode"):
         return out
@@ -168,12 +183,16 @@ def share(video, script, youtube_id, cfg, log, moral=None):
         log.info(f"  📵 Instagram/Facebook: {str(e)[:200]}")
         return out
     cap = caption_for(script, youtube_id, moral)
-    jobs = [("ig_id", lambda: post_instagram_reel(acc, video, cap), "Instagram Reel"),
+    jobs = [("ig_id", lambda: _retry(lambda: post_instagram_reel(acc, video, cap), "Instagram Reel", log),
+             "Instagram Reel"),
             ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")]
     if cfg.get("meta_stories", True):
-        jobs += [("ig_story_id", lambda: post_instagram_story(acc, video), "Instagram Story"),
+        jobs += [("ig_story_id", lambda: _retry(lambda: post_instagram_story(acc, video), "Instagram Story", log),
+                  "Instagram Story"),
                  ("fb_story_id", lambda: post_facebook_story(acc, video), "Facebook Story")]
     for key, fn, name in jobs:
+        if have.get(key):
+            continue
         try:
             out[key] = fn()
             log.info(f"  ✅ {name} पोस्ट हुई ({out[key]})")

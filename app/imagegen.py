@@ -55,7 +55,7 @@ def _klein(cfg, prompt, refs, w, h, seed):
 def _schnell(cfg, prompt, seed):
     r = requests.post(_url(cfg, cfg["fallback_image_model"]),
                       headers={"Authorization": f"Bearer {cfg['cf_api_token']}"},
-                      json={"prompt": prompt[:2000], "steps": 8, "seed": seed}, timeout=180)
+                      json={"prompt": prompt[:2000], "steps": 8}, timeout=180)  # this model rejects "seed"
     return _decode(r)
 
 

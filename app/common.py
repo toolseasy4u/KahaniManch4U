@@ -34,9 +34,9 @@ DEFAULTS = {
     "music_volume": 0.55,
     "scenes_min": 10,
     "scenes_max": 14,
-    "max_per_run": 3,
+    "max_per_run": 4,
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
-    "daily_mix": "SPD",   # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
+    "daily_mix": "SPDD",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
     "images_per_video": 25,
     "shorts": True,
     "branding": True,          # logo intro + question card + subscribe outro around each story

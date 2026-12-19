@@ -2807,5 +2807,384 @@
   "category": "F",
   "series": "pari",
   "world": "Pari Nagri, a gentle magical fairy town floating on soft pink-and-white clouds, with mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens, a tall silver star-tower where Nani Pari teaches magic, and a friendly path of stepping stars down to a village on earth — dreamy, bright, never dark or scary."
+ },
+ {
+  "id": "s212",
+  "title": "कान्हा और गौ माता",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "",
+  "plot": "Little Kanha takes the cows to graze, gives water to a tired calf, gently brushes the cows and plays the flute so they come home together at sunset; he teaches friends to love and care for animals.",
+  "moral": "पशु-पक्षियों से प्यार करो और उनकी सेवा करो।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s213",
+  "title": "कान्हा की बाँसुरी",
+  "characters": [
+   "krishna"
+  ],
+  "guest": "Gokul children friends: a boy with a turban and a girl with two plaits, both in simple village clothes",
+  "plot": "Kanha's flute music makes cows, peacocks and friends happy; a friend wants the flute for himself, Kanha happily teaches everyone to play and they make music together.",
+  "moral": "अपना हुनर दूसरों के साथ बाँटो।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s214",
+  "title": "कान्हा ने मुँह में दिखाया संसार",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "Kanha's friends, playful little cowherd boys",
+  "plot": "Friends complain Kanha ate mud; Maiya Yashoda asks him to open his mouth and sees the sun, moon, stars and the whole world, glowing softly; she hugs him in wonder and reminds him not to eat mud.",
+  "moral": "भगवान हर जगह हैं; और मिट्टी नहीं खाते, साफ़ खाना खाओ।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s215",
+  "title": "दामोदर कान्हा और ऊखल",
+  "characters": [
+   "krishna",
+   "yashoda"
+  ],
+  "guest": "two tall arjun trees that turn into two smiling shining devas in silk clothes who fold their hands to Kanha",
+  "plot": "Maiya ties naughty Kanha to a wooden mortar with a soft rope so he stays home; he crawls and pulls the mortar between two trees, the trees gently bend and two glowing devas appear and thank him; Maiya learns Kanha is special and loves him even more.",
+  "moral": "माँ की बात मानो, माँ का प्यार सबसे बड़ा है।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s216",
+  "title": "बलराम भैया और कान्हा",
+  "characters": [
+   "krishna"
+  ],
+  "guest": "Balram ji, Kanha's kind elder brother with fair skin, blue clothes and a small plough on his shoulder",
+  "plot": "Kanha and big brother Balram share chores, protect each other, share their lunch with a hungry little calf and play together; when Kanha is teased, Balram stands by him.",
+  "moral": "भाई-बहन एक-दूसरे का साथ दें।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s217",
+  "title": "फल वाली अम्मा और कान्हा",
+  "characters": [
+   "krishna"
+  ],
+  "guest": "a kind old fruit seller lady with a basket of fruits",
+  "plot": "Little Kanha brings a handful of grain to buy fruits; most grains fall on the way, but the fruit seller lovingly fills his hands with fruits anyway; her basket fills with shining golden gems.",
+  "moral": "प्यार से दिया गया दान कभी खाली नहीं जाता।",
+  "category": "D",
+  "world": "Gokul, a peaceful cowherd village on the bank of the blue Yamuna river, with mud houses, cows and calves, kadamb trees, clay pots of butter hanging from ropes, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s218",
+  "title": "विदुर जी के घर कान्हा",
+  "characters": [
+   "krishna_raja"
+  ],
+  "guest": "Vidur ji, a simple wise man in white clothes, and Vidurani, his kind wife who in joy gives banana peels by mistake",
+  "plot": "Krishna skips a grand palace feast and goes to humble Vidur ji's home; in excitement Vidurani gives him banana peels, Krishna eats them happily because they were given with love.",
+  "moral": "भगवान को महल नहीं, सच्चा प्रेम चाहिए।",
+  "category": "D",
+  "world": "Gokul and the golden palace city of Dwarka by the sea, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s219",
+  "title": "कृष्ण जी और एक पत्ता",
+  "characters": [
+   "krishna_raja"
+  ],
+  "guest": "Draupadi, a kind queen in a red saree, and Durvasa rishi, a hot-tempered sage drawn comically with a big white beard, with his many disciples",
+  "plot": "Many hungry guests arrive but Draupadi's pot is empty; she prays to Krishna; Krishna eats one little leaf left in the pot and magically all the guests feel full and happily go home.",
+  "moral": "सच्चे मन से भगवान को याद करो, वो मदद करते हैं।",
+  "category": "D",
+  "world": "Gokul and the golden palace city of Dwarka by the sea, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s220",
+  "title": "गणेश जी के मोदक",
+  "characters": [
+   "ganesh",
+   "parvati"
+  ],
+  "guest": "",
+  "plot": "Ganesh ji gets a big plate of modaks from Parvati Maa; he shares them with his little mouse friend, the birds and village children, and finds sharing makes them taste even sweeter.",
+  "moral": "मिल-बाँटकर खाने से खुशी दुगनी होती है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s221",
+  "title": "गणेश जी और कुबेर का भोज",
+  "characters": [
+   "ganesh",
+   "shiv"
+  ],
+  "guest": "Kubera, the rich treasurer of gods, plump with a golden crown, a little show-off, drawn comically",
+  "plot": "Proud Kubera invites Ganesh ji to show off his riches; Ganesh ji eats everything and is still hungry; Shiv ji gives Kubera a handful of rice to offer with love, and Ganesh ji is instantly full; Kubera learns humility.",
+  "moral": "घमंड मत करो, प्यार से दी गई छोटी चीज़ भी बड़ी होती है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s222",
+  "title": "गणेश जी ने लिखी महाभारत",
+  "characters": [
+   "ganesh"
+  ],
+  "guest": "Ved Vyas ji, a wise old sage with a long white beard sitting under a tree",
+  "plot": "Vyas ji needs someone to write a very long story without stopping; Ganesh ji agrees, his pen breaks, so he uses his own tusk and keeps writing with full attention till the end.",
+  "moral": "काम को पूरे ध्यान से, बिना रुके पूरा करो।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s223",
+  "title": "गणेश जी और मूषक राज",
+  "characters": [
+   "ganesh"
+  ],
+  "guest": "Mushak Raj, a tiny cute mouse with big ears and a little red cap, Ganesh ji's vehicle",
+  "plot": "Other animals laugh that a tiny mouse carries big Ganesh ji; Mushak proves clever and fast in a race through tiny paths, and Ganesh ji explains every friend is special.",
+  "moral": "छोटा हो या बड़ा, हर दोस्त खास होता है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s224",
+  "title": "केवट की नाव",
+  "characters": [
+   "ram",
+   "sita",
+   "lakshman"
+  ],
+  "guest": "Kevat, a cheerful boatman with a simple dhoti and a small wooden boat",
+  "plot": "Ram ji asks Kevat to take them across the Ganga; Kevat lovingly insists on washing Ram ji's feet first, takes them across and refuses any payment, saying Ram ji takes everyone across life's river.",
+  "moral": "सेवा प्रेम से करो, बदले में कुछ मत माँगो।",
+  "category": "D",
+  "world": "A calm blue river with green banks, little boats, a riverside village and forest, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s225",
+  "title": "भरत जी और राम जी की खड़ाऊँ",
+  "characters": [
+   "ram",
+   "lakshman"
+  ],
+  "guest": "Bharat ji, Ram ji's loving younger brother in simple saffron clothes, with his folded hands",
+  "plot": "When Ram ji goes to the forest, Bharat ji does not want the throne; he asks for Ram ji's wooden sandals, places them on the throne and looks after Ayodhya with love till Ram ji returns.",
+  "moral": "भाई का प्यार और त्याग सबसे बड़ा होता है।",
+  "category": "D",
+  "world": "A peaceful forest ashram and royal Ayodhya, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s226",
+  "title": "बाल राम का गुरुकुल",
+  "characters": [
+   "ram",
+   "lakshman"
+  ],
+  "guest": "Guru Vashishtha, a kind old sage with white beard, and small gurukul friends",
+  "plot": "Young Ram ji and Lakshman ji live in the gurukul, wake early, help with chores, respect their guru, learn archery patiently and treat every student equally, prince or not.",
+  "moral": "गुरु का आदर करो और मन लगाकर पढ़ो।",
+  "category": "D",
+  "world": "A peaceful forest ashram and royal Ayodhya, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s227",
+  "title": "राम जी और सुग्रीव की दोस्ती",
+  "characters": [
+   "ram",
+   "lakshman",
+   "hanuman"
+  ],
+  "guest": "Sugriv, a kind monkey king with a golden crown who is a little worried",
+  "plot": "Hanuman ji brings Ram ji and Sugriv together; they promise to always help each other; Sugriv's monkey army helps search for Sita Maa, showing true friends keep promises.",
+  "moral": "सच्चे दोस्त अपना वादा निभाते हैं।",
+  "category": "D",
+  "world": "A sunny seashore and green forest where friendly monkeys and bears live, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s228",
+  "title": "हनुमान जी की अंगूठी",
+  "characters": [
+   "hanuman",
+   "sita"
+  ],
+  "guest": "",
+  "plot": "Hanuman ji leaps across the sea carrying Ram ji's ring and gently gives it to Sita Maa in a garden; she smiles with hope; Hanuman ji promises Ram ji will come soon.",
+  "moral": "हिम्मत और भरोसा कभी मत छोड़ो।",
+  "category": "D",
+  "world": "A sunny seashore and green forest where friendly monkeys and bears live, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s229",
+  "title": "हनुमान जी और सिंदूर",
+  "characters": [
+   "hanuman",
+   "sita",
+   "ram"
+  ],
+  "guest": "",
+  "plot": "Hanuman ji sees Sita Maa put sindoor and learns it is for Ram ji's long life; out of love he covers himself in orange sindoor, everyone laughs lovingly and Ram ji hugs him.",
+  "moral": "सच्ची भक्ति दिल से होती है।",
+  "category": "D",
+  "world": "A peaceful forest ashram and royal Ayodhya, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s230",
+  "title": "हनुमान जी और भीम",
+  "characters": [
+   "hanuman"
+  ],
+  "guest": "Bhim, a very strong prince with a big mace, a little proud",
+  "plot": "Proud Bhim finds an old monkey's tail blocking the forest path and cannot lift it however hard he tries; the monkey is Hanuman ji, who kindly teaches him that true strength is humility.",
+  "moral": "असली ताकत विनम्रता में है।",
+  "category": "D",
+  "world": "An ancient Indian royal city and a green forest gurukul with simple huts and practice grounds, gentle devotional storybook style."
+ },
+ {
+  "id": "s231",
+  "title": "हनुमान जी की चतुराई",
+  "characters": [
+   "hanuman"
+  ],
+  "guest": "Sursa, a giant sea serpent mother drawn comically and friendly, who wants to test Hanuman ji",
+  "plot": "On his way over the sea, Sursa opens a big mouth to test Hanuman ji; he grows bigger and bigger, then cleverly becomes tiny, zips in and out and folds his hands; Sursa laughs and blesses him.",
+  "moral": "ताकत के साथ बुद्धि से भी काम लो।",
+  "category": "D",
+  "world": "A sunny seashore and green forest where friendly monkeys and bears live, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s232",
+  "title": "पार्वती माँ की लगन",
+  "characters": [
+   "parvati",
+   "shiv"
+  ],
+  "guest": "",
+  "plot": "Parvati Maa decides to meet Shiv ji and does tapasya with great patience through sun, rain and snow; animals and birds keep her company; Shiv ji is pleased by her determination.",
+  "moral": "सच्ची लगन से हर मंज़िल मिलती है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s233",
+  "title": "भगीरथ और गंगा माँ",
+  "characters": [
+   "shiv"
+  ],
+  "guest": "King Bhagirath, a determined kind king with a crown, and Ganga Maa, a river goddess in white with a soft flowing stream of water",
+  "plot": "King Bhagirath prays for years for Ganga Maa to come to earth so people get water; Shiv ji gently catches the mighty river in his hair so it flows softly to the land and everyone celebrates.",
+  "moral": "मेहनत और धीरज से असंभव भी संभव होता है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s234",
+  "title": "नंदी की प्रतीक्षा",
+  "characters": [
+   "shiv",
+   "parvati"
+  ],
+  "guest": "Nandi, a gentle white bull with a little bell, Shiv ji's devoted friend",
+  "plot": "Nandi waits patiently outside for Shiv ji while others get bored and leave; Shiv ji says that is why Nandi's statue always faces him in every temple; children learn the value of patience.",
+  "moral": "धैर्य रखने वाले को सबसे बड़ा फल मिलता है।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s235",
+  "title": "वामन देव और राजा बलि",
+  "characters": [
+   "vishnu"
+  ],
+  "guest": "Vaman Dev, a small cute boy brahmin with a little umbrella and water pot; King Bali, a generous asura king with a big crown, kind but proud",
+  "plot": "Generous King Bali offers anything; little Vaman asks for just three steps of land; Vaman grows huge and covers earth and sky in two steps; Bali humbly offers his head for the third; Vishnu ji blesses him for keeping his word.",
+  "moral": "जो वादा करो, उसे निभाओ; घमंड छोड़ो।",
+  "category": "D",
+  "world": "Vaikunth, a peaceful heavenly abode of soft white clouds, a calm milk-white ocean and a giant lotus, golden light, gentle devotional storybook style."
+ },
+ {
+  "id": "s236",
+  "title": "मत्स्य भगवान और नन्ही मछली",
+  "characters": [
+   "vishnu"
+  ],
+  "guest": "King Manu, a kind king with white clothes, and a tiny golden fish that keeps growing",
+  "plot": "King Manu saves a tiny scared fish, puts it in a pot, then a pond, then the sea as it keeps growing; the fish is Vishnu ji's Matsya form, who blesses him and helps him save plants and animals in a big boat.",
+  "moral": "छोटे जीवों पर भी दया करो।",
+  "category": "D",
+  "world": "A calm blue river with green banks, little boats, a riverside village and forest, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s237",
+  "title": "गजेंद्र की पुकार",
+  "characters": [
+   "vishnu"
+  ],
+  "guest": "Gajendra, a big gentle grey elephant king; a grumpy crocodile drawn comically who holds his foot in a lake",
+  "plot": "Gajendra's foot gets stuck with a grumpy crocodile in the lake; when his strength is not enough, he lifts a lotus and calls Vishnu ji with love; Vishnu ji arrives on Garuda, frees him and the crocodile swims away.",
+  "moral": "मुश्किल में भगवान को याद करो, हिम्मत रखो।",
+  "category": "D",
+  "world": "Vaikunth, a peaceful heavenly abode of soft white clouds, a calm milk-white ocean and a giant lotus, golden light, gentle devotional storybook style."
+ },
+ {
+  "id": "s238",
+  "title": "नारद मुनि और किसान",
+  "characters": [
+   "narad",
+   "vishnu"
+  ],
+  "guest": "a hardworking simple farmer who prays briefly each morning and evening",
+  "plot": "Narad ji thinks he is Vishnu ji's biggest devotee; Vishnu ji shows him a farmer who works hard all day and still remembers God lovingly; Narad ji tries to carry a full pot of oil without spilling and forgets God, and learns the farmer's devotion.",
+  "moral": "अपना काम मेहनत से करो और भगवान को भी याद रखो।",
+  "category": "D",
+  "world": "Vaikunth, a peaceful heavenly abode of soft white clouds, a calm milk-white ocean and a giant lotus, golden light, gentle devotional storybook style."
+ },
+ {
+  "id": "s239",
+  "title": "अर्जुन का निशाना",
+  "characters": [
+   "krishna_raja"
+  ],
+  "guest": "Guru Dronacharya, a wise teacher with white beard; young prince Arjun with a bow; other prince students",
+  "plot": "Guru Drona asks the students to aim at a wooden bird's eye; others see trees, sky and the guru, but Arjun only sees the eye and hits it; Krishna later tells children the secret is focus.",
+  "moral": "ध्यान एक जगह लगाओ, तभी सफलता मिलती है।",
+  "category": "D",
+  "world": "An ancient Indian royal city and a green forest gurukul with simple huts and practice grounds, gentle devotional storybook style."
+ },
+ {
+  "id": "s240",
+  "title": "अन्नपूर्णा माँ",
+  "characters": [
+   "shiv",
+   "parvati"
+  ],
+  "guest": "",
+  "plot": "Shiv ji says food is just maya; Parvati Maa playfully disappears and all the food disappears too; everyone gets hungry; she returns as Annapurna Maa and feeds everyone; Shiv ji says food is precious.",
+  "moral": "अन्न का आदर करो, खाना कभी बर्बाद मत करो।",
+  "category": "D",
+  "world": "Mount Kailash, snowy peaceful mountains with a cosy family home, flowers, a calm lake and a friendly white bull Nandi, in a gentle devotional storybook style."
+ },
+ {
+  "id": "s241",
+  "title": "प्रह्लाद का भगवान वाला बगीचा",
+  "characters": [
+   "prahlad",
+   "narad"
+  ],
+  "guest": "friendly flower garden animals: peacock, rabbit and parrot",
+  "plot": "Little Prahlad looks after a garden and tells his friends that God lives in every flower and creature; with Narad ji's songs he teaches kindness to plants and animals, and the garden blooms beautifully.",
+  "moral": "हर जीव में भगवान है, सबसे प्यार करो।",
+  "category": "D",
+  "world": "Vaikunth, a peaceful heavenly abode of soft white clouds, a calm milk-white ocean and a giant lotus, golden light, gentle devotional storybook style."
  }
 ]

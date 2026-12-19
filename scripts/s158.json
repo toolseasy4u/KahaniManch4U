@@ -1,0 +1,134 @@
+{
+  "title": "हनुमान जी की राम भक्ति",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज की कहानी है अयोध्या नगरी की। भगवान राम, माता सीता और लक्ष्मण जी जब वन से लौटकर आए, तो पूरी अयोध्या खुशी से झूम उठी। हर घर में दीये जले, फूलों की मालाएँ सजीं, और ढोल बजे, ढम-ढम-ढम! इस बड़े उत्सव में उनके सबसे प्यारे भक्त हनुमान जी भी आए थे।",
+      "image_prompt": "Wide festive view of royal Ayodhya at evening: palaces decorated with marigold garlands and rows of glowing diyas, happy townsfolk with drums; gentle devotional storybook style, warm golden light.",
+      "characters": []
+    },
+    {
+      "narration": "राजमहल में सबको उपहार दिए जा रहे थे। किसी को रेशमी कपड़े मिले, किसी को सोने के कंगन। भगवान राम ने मुस्कुराकर कहा, \"आप सबने हमारा बहुत साथ दिया। आप सब हमारे परिवार जैसे हो।\" हनुमान जी एक कोने में हाथ जोड़े बैठे, बस राम जी को प्यार से निहार रहे थे।",
+      "image_prompt": "Grand palace hall: gentle Bhagwan Ram with soft blue-green skin, golden crown, yellow dhoti and shawl and a bow on his shoulder, smiling warmly from his throne at the gathered friends; in a corner, Hanuman, a monkey with reddish-orange face, golden-brown fur, small golden crown and red dhoti, sitting with folded hands gazing lovingly at Ram.",
+      "characters": [
+        "ram",
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "तभी माता सीता उठीं। उनके हाथ में चमचमाते सफ़ेद मोतियों की एक सुंदर माला थी। माता सीता ने प्यार से कहा, \"हनुमान, तुमने हमारी बहुत सेवा की है। ये माला मेरी तरफ़ से तुम्हारे लिए।\" हनुमान जी ने झुककर माला ली, और उनकी आँखें खुशी से चमक उठीं।",
+      "image_prompt": "Mata Sita in a yellow-orange saree with red border, golden ornaments and a long flower-decked braid, gracefully offering a shining white pearl necklace to Hanuman, who bows humbly with both hands open; soft lamp light.",
+      "characters": [
+        "sita",
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "पर फिर हनुमान जी ने कुछ अनोखा किया। उन्होंने माला से एक मोती निकाला, उसे आँख के पास लाकर ध्यान से अंदर झाँका। फिर उसे कान के पास लाकर हिलाया, टुक-टुक! फिर सिर हिलाकर उसे रख दिया, और दूसरा मोती उठा लिया। फिर तीसरा, फिर चौथा!",
+      "image_prompt": "Close-up of Hanuman holding a single pearl up to one eye, squinting curiously into it, other pearls in his palm; his tail curled in concentration; gentle funny expression.",
+      "characters": [
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "सभा में बैठे लोग आपस में फुसफुसाने लगे, खुस-फुस, खुस-फुस। एक दरबारी बोला, \"अरे, ये इतनी कीमती माला के साथ क्या कर रहे हैं?\" लक्ष्मण जी से रहा नहीं गया। लक्ष्मण जी ने हैरान होकर पूछा, \"हनुमान, तुम हर मोती में क्या ढूँढ रहे हो?\"",
+      "image_prompt": "Medium shot of the court: courtiers whispering behind their hands with puzzled faces; Lakshman, a young prince with golden crown, orange dhoti and a bow on his shoulder, stepping forward with a curious raised eyebrow toward Hanuman.",
+      "characters": [
+        "lakshman",
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "हनुमान जी ने बड़ी मासूमियत से कहा, \"लक्ष्मण भैया, मैं देख रहा हूँ कि इन मोतियों में मेरे प्रभु राम और माता सीता हैं या नहीं। जिस चीज़ में राम-सीता नहीं, वो मेरे लिए किस काम की?\" ये सुनकर पूरी सभा चुप हो गई।",
+      "image_prompt": "Hanuman looking up at Lakshman with innocent, sincere eyes, holding the pearls gently in cupped hands; the courtiers in the background suddenly quiet and thoughtful; warm golden hall light.",
+      "characters": [
+        "hanuman",
+        "lakshman"
+      ]
+    },
+    {
+      "narration": "लक्ष्मण जी मुस्कुराए और प्यार से बोले, \"हनुमान, तो क्या प्रभु राम और माता सीता तुम्हारे अंदर रहते हैं?\" हनुमान जी ने बिना एक पल सोचे कहा, \"हाँ, लक्ष्मण भैया! वो तो हमेशा मेरे दिल में रहते हैं।\"",
+      "image_prompt": "Lakshman bending down with a kind smile and a hand on his heart; Hanuman answering with a bright confident face and his hand placed on his chest; Ram and Sita watching lovingly from their thrones.",
+      "characters": [
+        "lakshman",
+        "hanuman",
+        "ram",
+        "sita"
+      ]
+    },
+    {
+      "narration": "फिर हनुमान जी ने आँखें बंद कीं, हाथ जोड़े और धीरे से कहा, \"जय श्री राम।\" उसी पल उनके सीने पर एक नरम-सी सुनहरी रोशनी जगमगाने लगी। और उस रोशनी में दिखे, मुस्कुराते हुए भगवान राम और माता सीता! पूरी सभा सुनहरी चमक से भर गई।",
+      "image_prompt": "Devotional close-up: Hanuman with eyes closed and hands folded in prayer, a soft warm golden glow shining on his chest in which the small smiling faces of Ram and Sita gently appear; golden light softly filling the palace hall; peaceful and graceful.",
+      "characters": [
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "सभा में बैठे सब लोग हैरान रह गए। किसी ने हाथ जोड़ लिए, किसी की आँखों में खुशी के आँसू आ गए। लक्ष्मण जी ने भी हाथ जोड़कर कहा, \"हनुमान, तुम्हारे जैसा सच्चा भक्त कोई नहीं!\"",
+      "image_prompt": "Wide shot of the court bathed in soft golden light: courtiers folding their hands in wonder, some with happy tears; Lakshman with folded hands smiling at Hanuman.",
+      "characters": [
+        "lakshman",
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "माता सीता की आँखें भी खुशी से भीग गईं। माता सीता ने धीरे से कहा, \"हनुमान, अब समझ आया। तुम्हें मोतियों की ज़रूरत ही नहीं। तुम्हारे पास तो सबसे कीमती खज़ाना है, सच्चा प्यार।\"",
+      "image_prompt": "Mata Sita with gentle happy tears and a loving smile, hand on her heart, looking at Hanuman; soft petals floating in the warm light.",
+      "characters": [
+        "sita",
+        "hanuman"
+      ]
+    },
+    {
+      "narration": "भगवान राम अपने सिंहासन से उठे और हनुमान जी के पास आए। उन्होंने हनुमान जी को कसकर गले लगा लिया। भगवान राम ने प्यार से कहा, \"हनुमान, तुम हमेशा मेरे दिल में रहोगे, जैसे मैं तुम्हारे दिल में रहता हूँ।\" हनुमान जी की पूँछ खुशी से गोल-गोल घूमने लगी, और सब मुस्कुरा उठे।",
+      "image_prompt": "Heartwarming moment: Bhagwan Ram embracing Hanuman warmly, Hanuman with joyful closed eyes and his tail swirling happily; Sita and Lakshman smiling behind; golden glow around them.",
+      "characters": [
+        "ram",
+        "hanuman",
+        "sita",
+        "lakshman"
+      ]
+    },
+    {
+      "narration": "फिर पूरी सभा ने मिलकर भजन गाया, सीता-राम, सीता-राम! ढोल बजे, मंजीरे बजे, छन-छन-छन! हनुमान जी सबसे आगे खुशी से झूम रहे थे, और भगवान राम, माता सीता और लक्ष्मण जी ताली बजाकर मुस्कुरा रहे थे।",
+      "image_prompt": "Joyful celebration in the palace: Hanuman dancing happily at the front with cymbals, courtiers playing drums; Ram, Sita and Lakshman clapping and smiling from their thrones; diyas and marigold garlands everywhere.",
+      "characters": [
+        "hanuman",
+        "ram",
+        "sita",
+        "lakshman"
+      ]
+    },
+    {
+      "narration": "तो बच्चों, हनुमान जी ने हमें सिखाया कि सच्चा प्यार चमकीली चीज़ों में नहीं, हमारे दिल में रहता है। जिनसे हम प्यार करते हैं, उन्हें अपने मन में रखो, और अच्छे काम करके वो प्यार दिखाओ। याद रखना: सच्चा प्यार और भक्ति दिल में रहती है। बोलो, जय श्री राम! जय हनुमान! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm closing shot: Ram, Sita, Lakshman and Hanuman standing together in the glowing Ayodhya palace, Hanuman with folded hands in front, all smiling gently at the viewer; rows of diyas and soft golden light.",
+      "characters": [
+        "ram",
+        "sita",
+        "lakshman",
+        "hanuman"
+      ]
+    }
+  ],
+  "yt_title": "हनुमान जी की राम भक्ति 🙏💛 | सच्चा प्यार दिल में | धार्मिक कहानी",
+  "yt_description": "माता सीता ने हनुमान जी को मोतियों की सुंदर माला दी, पर हनुमान जी हर मोती में झाँकने लगे! वो आखिर क्या ढूँढ रहे थे?\n\nइस कहानी की सीख: सच्चा प्यार और भक्ति दिल में रहती है, चमकीली चीज़ों में नहीं।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ। जय श्री राम!\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #hanumanstory #रामभक्ति #KahaniManch4U",
+  "yt_tags": [
+    "हनुमान जी की कहानी",
+    "hanuman ji ki kahani",
+    "hanuman ram bhakti",
+    "राम भक्त हनुमान",
+    "hanuman pearl necklace story",
+    "jai shri ram",
+    "धार्मिक कहानी",
+    "dharmik kahani",
+    "bhakti kahani",
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "mythology stories for kids",
+    "ramayan for kids",
+    "hindi cartoon",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Hanuman with reddish-orange face, golden crown and red dhoti, hands folded in prayer, a soft golden glow on his chest showing the smiling faces of Ram and Sita, pearls in front of him, a festive Ayodhya palace with diyas behind, warm devotional storybook colours.",
+  "question": "बच्चों, बताओ, हनुमान जी ने कहा कि राम और सीता कहाँ रहते हैं?"
+}

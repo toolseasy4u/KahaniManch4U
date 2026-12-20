@@ -59,7 +59,10 @@
       "thumb_ok": true,
       "stored": true,
       "compiled": true,
-      "short_id": "NV0UaAsPxiY"
+      "short_id": "NV0UaAsPxiY",
+      "fb_reel_id": "2361446974694134",
+      "fb_story_id": "4713160802252821",
+      "reel_tries": 1
     },
     "s005": {
       "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
@@ -71,7 +74,11 @@
       "thumb_ok": true,
       "stored": true,
       "compiled": true,
-      "short_id": "0np4afr6WnQ"
+      "short_id": "0np4afr6WnQ",
+      "ig_id": "17966714697000511",
+      "fb_reel_id": "1522735883072753",
+      "ig_story_id": "17950446357367611",
+      "fb_story_id": "1148074977837706"
     },
     "s006": {
       "title": "बारिश की पहली बूँद 🌧️ | पानी बचाने की सीख | हिंदी कहानी",
@@ -221,9 +228,66 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s012": {
+      "title": "चिंटू का पहला स्कूल दिन 🐭🎒 | नए दोस्त बनाओ | हिंदी कहानी",
+      "made": "2026-12-20",
+      "category": "F",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "_qtDvEPFTz4",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "C3WSrd-wcZ4",
+      "fb_reel_id": "1905909967258352",
+      "ig_story_id": "18018200099800906",
+      "fb_story_id": "1843613000021799"
+    },
+    "s184": {
+      "title": "मेघू बादल की छींक 🌈 | परी नगरी | हार मत मानो | हिंदी कहानी",
+      "made": "2026-12-20",
+      "category": "F",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "-1t-7aH-U-k",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "DnL6ApC3ITo",
+      "ig_id": "18145166701625491",
+      "fb_reel_id": "1189146406924677",
+      "ig_story_id": "18118931774111503",
+      "fb_story_id": "1687309423144707"
+    },
+    "s154": {
+      "title": "सुदामा और कृष्ण की दोस्ती 🦚🤝 | सच्ची दोस्ती की कहानी | धार्मिक कहानी",
+      "made": "2026-12-20",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "DqdlJvLovjk",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s155": {
+      "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
+      "made": "2026-12-20",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "pZ0HkJiFS34",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
     }
   },
-  "last_success": 1797694152.3339553,
+  "last_success": 1797782442.0638096,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -233,12 +297,13 @@
     "प्रकृति और पर्यावरण की कहानियाँ | KahaniManch4U": "PLZDpAjOhEGXw",
     "धार्मिक कहानियाँ | KahaniManch4U": "PLAejqbq3Fr54",
     "कहानियों का गुलदस्ता (लंबी वीडियो) | KahaniManch4U": "PLaGsCR3hn1uI",
-    "परी नगरी की जादुई कहानियाँ | KahaniManch4U": "PLLJPkCCySosk"
+    "परी नगरी की जादुई कहानियाँ | KahaniManch4U": "PLLJPkCCySosk",
+    "दोस्ती और मदद की कहानियाँ | KahaniManch4U": "PLGljbYu0x16I"
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-19",
-    "n": 3
+    "date": "2026-12-20",
+    "n": 4
   },
   "compilations": [
     {

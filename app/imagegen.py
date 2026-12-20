@@ -85,7 +85,9 @@ def ensure_character_refs(story, cfg, cast, folder, log):
         if not path.exists():
             log.info(f"  character reference बना रहे हैं: {name}")
             prompt = (f"{cast['art_style']}\nCharacter model sheet of ONE original character: {name} — {look}. "
-                      "Full body, three-quarter view, friendly pose, plain cream background, no other characters, no text."
+                      "Full body, three-quarter view, friendly pose, plain cream background, no other characters, no text. "
+                      "Keep the age and body proportions in the description: a grown-up is drawn with adult height "
+                      "and an adult face, never as a small child."
                       + ("\nThis is a respectful devotional character for children: draw the traditional, correct "
                          "iconography exactly as described (keep a grown-up deity grown-up), gentle and graceful."
                          if story.get("category") == "D" and cid != "guest" else ""))
@@ -129,11 +131,14 @@ def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
     devout = ("\nThis is a respectful devotional story for children: draw any god or goddess with traditional, "
               "correct features, gentle and graceful, with a soft divine glow; nothing silly or disrespectful."
               if story.get("category") == "D" else "")
-    prompt = (f"{cast['art_style']}\nSetting: {story.get('world') or cast['world']}\n"
-              f"Keep each character exactly like its reference image (same colours, clothes, proportions).\n"
-              f"Characters: {describe(ids, cast, story.get('guest'))}.\nScene: {scene['image_prompt']}"
-              + (f"\n{SHOTS[shot % len(SHOTS)]} Same moment of the story, same characters and place."
-                 if shot else "") + devout)
+    # Most important first: the API only reads the first 2000 characters, so the setting goes last.
+    prompt = (f"{cast['art_style']}\nScene: {scene['image_prompt']}"
+              + (f"\n{SHOTS[shot % len(SHOTS)]} Same moment of the story, same characters and place." if shot else "")
+              + devout
+              + "\nKeep each character exactly like its reference image (same face, colours, clothes, ornaments, age "
+                "and proportions in every picture); if the Scene text describes someone differently, follow the reference."
+              + f"\nCharacters: {describe(ids, cast, story.get('guest'))}."
+              + f"\nSetting: {story.get('world') or cast['world']}")
     generate(cfg, prompt, path, refs=[refs[c] for c in ids if c in refs], log=log)
 
 
@@ -147,8 +152,9 @@ def thumbnail(script, story, folder, cfg, cast, refs, log):
         ids = story["characters"][:3]
         prompt = (f"{cast['art_style']}\nYouTube thumbnail for a kids story: very bright, high contrast, close-up of "
                   f"the main characters with big happy or surprised expressions, simple background, empty space at "
-                  f"the top for a title. Characters: {describe(ids, cast, story.get('guest'))}. "
-                  f"Idea: {script.get('thumbnail_prompt', story['plot'])}. No text in the image.")
+                  f"the top for a title. No text in the image. Idea: {script.get('thumbnail_prompt', story['plot'])}. "
+                  f"Keep each character exactly like its reference image. "
+                  f"Characters: {describe(ids, cast, story.get('guest'))}.")
         generate(cfg, prompt, png, refs=[refs[c] for c in ids if c in refs], log=log)
     im = Image.open(png).convert("RGB")
     _title(im, story["title"])

@@ -105,7 +105,7 @@
     "yashoda": {
       "name": "Maiya Yashoda",
       "hindi": "माँ यशोदा",
-      "look": "kind young mother with warm brown skin in a simple orange saree with a green border, hair in a bun with white flowers, red bindi, gentle smile",
+      "look": "grown-up adult (not a child), kind young mother Mata Yashoda with warm brown skin, simple orange saree with a green border, hair in a bun with white flowers, red bindi, gold bangles, gentle smile",
       "voice_note": "loving, pretends to be strict but always forgives",
       "tts": {
         "voice": "hi-IN-SwaraNeural",
@@ -121,7 +121,7 @@
     "krishna_raja": {
       "name": "King Krishna of Dwarka",
       "hindi": "राजा कृष्ण",
-      "look": "kind young king with soft blue skin, a golden crown with a peacock feather, yellow silk dhoti, golden ornaments, a flute at his waist, warm welcoming smile",
+      "look": "grown-up adult (not a child), young king Shri Krishna of Dwarka with soft blue skin, adult height, golden crown with a peacock feather, yellow silk dhoti and shawl, golden ornaments, vaijayanti flower garland, a flute at his waist, warm welcoming smile",
       "voice_note": "warm, humble, emotional when meeting an old friend",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -136,7 +136,7 @@
     "sudama": {
       "name": "Sudama",
       "hindi": "सुदामा",
-      "look": "thin gentle man with warm brown skin, a simple patched white dhoti and shawl, a small sandal-paste tilak, carries a tiny cloth bundle of rice",
+      "look": "grown-up adult (not a child), thin gentle Brahmin man Sudama with warm brown skin, a short neat beard, a tuft of hair (shikha), simple patched white dhoti and shawl, a sandal-paste tilak, carries a tiny cloth bundle of rice",
       "voice_note": "shy, polite, very humble",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -150,7 +150,7 @@
     "ganesh": {
       "name": "Bal Ganesh",
       "hindi": "बाल गणेश",
-      "look": "chubby cheerful little boy with a small friendly elephant head and one short tusk, soft peach skin, yellow dhoti, red sash, tiny golden crown, two arms, often holding a round sweet modak",
+      "look": "chubby cheerful little boy god Bal Ganesh: friendly elephant head with big ears and a curled trunk, one full tusk and one short broken tusk, soft pink-peach skin, red tilak on the forehead, small golden crown, bare chest with a golden necklace and a sacred thread, round tummy, yellow silk dhoti with a red sash, two arms, often holding a round modak, his little brown mouse Mushak nearby",
       "voice_note": "playful, wise beyond his age, loves modak",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -165,7 +165,7 @@
     "kartikeya": {
       "name": "Kartikeya",
       "hindi": "कार्तिकेय",
-      "look": "slim energetic boy with warm brown skin, small golden crown, red dhoti, a big friendly blue-green peacock he rides",
+      "look": "slim energetic boy god Kartikeya with warm brown skin, small golden crown, red dhoti, golden ornaments, a small golden spear (vel), rides a big friendly blue-green peacock",
       "voice_note": "quick, sporty, competitive but loving",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -225,7 +225,7 @@
     "hanuman": {
       "name": "Bal Hanuman",
       "hindi": "बाल हनुमान",
-      "look": "cute little monkey boy with a soft reddish-orange face, golden-brown fur, a small golden crown, red dhoti, and a tiny golden toy mace",
+      "look": "young strong Hanuman ji with a kind monkey face, reddish-orange face, golden-brown fur, long tail, small golden crown, red tilak, red dhoti, golden ornaments, a golden gada (mace) resting on his shoulder, devoted smile",
       "voice_note": "full of energy, brave, curious, very loving",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -239,7 +239,7 @@
     "anjana": {
       "name": "Mata Anjana",
       "hindi": "माता अंजना",
-      "look": "gentle mother with a kind monkey face and soft golden-brown fur, simple green saree, flowers in her hair",
+      "look": "grown-up adult (not a child), gentle mother Mata Anjana with a kind monkey face and soft golden-brown fur, simple green saree, flowers in her hair",
       "voice_note": "caring, a little worried, sweet",
       "tts": {
         "voice": "hi-IN-SwaraNeural",
@@ -268,7 +268,7 @@
     "ram": {
       "name": "Bhagwan Ram",
       "hindi": "भगवान राम",
-      "look": "gentle young prince with soft blue-green skin, calm smile, golden crown, yellow dhoti and shawl, a bow on his shoulder",
+      "look": "grown-up adult (not a child), young prince Shri Ram with soft blue skin, calm gentle smile, golden crown, red tilak, yellow silk dhoti and shawl, golden ornaments, a bow on his shoulder and a quiver of arrows on his back",
       "voice_note": "calm, kind, thankful to everyone",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -282,7 +282,7 @@
     "sita": {
       "name": "Mata Sita",
       "hindi": "माता सीता",
-      "look": "gentle young woman in a yellow-orange saree with a red border, golden ornaments, long braid with flowers, kind smile",
+      "look": "grown-up adult (not a child), gentle young woman Mata Sita with warm skin, yellow-orange saree with a red border, golden ornaments, red bindi, long braid with flowers, kind smile",
       "voice_note": "soft-spoken, kind",
       "tts": {
         "voice": "hi-IN-SwaraNeural",
@@ -296,7 +296,7 @@
     "lakshman": {
       "name": "Lakshman",
       "hindi": "लक्ष्मण",
-      "look": "young prince with warm light skin, golden crown, orange dhoti, a bow on his shoulder, loyal and alert",
+      "look": "grown-up adult (not a child), young prince Lakshman with warm light skin, golden crown, red tilak, orange dhoti and shawl, golden ornaments, a bow on his shoulder, loyal and alert",
       "voice_note": "loyal, a little impatient, loving brother",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -310,7 +310,7 @@
     "shabri": {
       "name": "Mata Shabri",
       "hindi": "माता शबरी",
-      "look": "kind old woman with white hair in a bun, simple light-brown saree, wrinkled smiling face, carries a small leaf basket of red ber berries",
+      "look": "kind old woman Shabri (elderly adult) with white hair in a bun, simple light-brown saree, wrinkled smiling face, carries a small leaf basket of red ber berries",
       "voice_note": "sweet, emotional, full of devotion",
       "tts": {
         "voice": "hi-IN-SwaraNeural",
@@ -352,7 +352,7 @@
     "hiranyakashipu": {
       "name": "King Hiranyakashipu",
       "hindi": "राजा हिरण्यकशिपु",
-      "look": "proud cartoon king with a big curly moustache, tall golden crown, purple-and-gold robes, comical frowning face (never scary)",
+      "look": "grown-up adult (not a child), proud cartoon king with a big curly moustache, tall golden crown, purple-and-gold robes, comical frowning face (never scary)",
       "voice_note": "proud, loud, grumpy",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -381,7 +381,7 @@
     "narad": {
       "name": "Narad Muni",
       "hindi": "नारद मुनि",
-      "look": "cheerful sage with a white beard and top-knot, saffron clothes, carries a veena (string instrument), floats on a little cloud",
+      "look": "grown-up adult (not a child), cheerful sage Narad Muni with a white beard and top-knot, saffron clothes, a tilak, carries a veena (string instrument) and says Narayan Narayan, floats on a little cloud",
       "voice_note": "jolly, wise, often says नारायण नारायण",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -395,7 +395,7 @@
     "vishnu": {
       "name": "Bhagwan Vishnu",
       "hindi": "भगवान विष्णु",
-      "look": "calm smiling god with soft blue skin, golden crown, yellow silk dhoti, four arms holding a conch, a lotus, a golden disc and a mace, standing on a pink lotus",
+      "look": "grown-up adult (not a child), calm smiling Bhagwan Vishnu with soft blue skin, tall golden crown, red tilak, yellow silk dhoti, golden ornaments, four arms holding a conch, a lotus, a golden Sudarshan disc and a golden mace, standing on a pink lotus",
       "voice_note": "loving, calm, blesses gently",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -409,7 +409,7 @@
     "shravan": {
       "name": "Shravan Kumar",
       "hindi": "श्रवण कुमार",
-      "look": "kind young man with warm skin, simple white dhoti and orange gamchha, carries his old parents in two baskets hanging from a wooden pole on his shoulder",
+      "look": "grown-up adult (not a child), kind young man Shravan Kumar with warm skin, simple white dhoti and orange gamchha, carries his old parents in two baskets hanging from a wooden pole on his shoulder",
       "voice_note": "caring, cheerful, respectful",
       "tts": {
         "voice": "hi-IN-MadhurNeural",

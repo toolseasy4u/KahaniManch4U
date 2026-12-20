@@ -85,7 +85,10 @@ def ensure_character_refs(story, cfg, cast, folder, log):
         if not path.exists():
             log.info(f"  character reference बना रहे हैं: {name}")
             prompt = (f"{cast['art_style']}\nCharacter model sheet of ONE original character: {name} — {look}. "
-                      "Full body, three-quarter view, friendly pose, plain cream background, no other characters, no text.")
+                      "Full body, three-quarter view, friendly pose, plain cream background, no other characters, no text."
+                      + ("\nThis is a respectful devotional character for children: draw the traditional, correct "
+                         "iconography exactly as described (keep a grown-up deity grown-up), gentle and graceful."
+                         if story.get("category") == "D" and cid != "guest" else ""))
             if cfg["mock_mode"]:
                 mock(path, 768, 768)
             else:

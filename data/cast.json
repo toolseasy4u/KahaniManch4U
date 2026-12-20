@@ -179,7 +179,7 @@
     "shiv": {
       "name": "Bhagwan Shiv",
       "hindi": "भगवान शिव",
-      "look": "calm smiling father with pale blue-grey skin, hair in a tall bun with a little crescent moon and a tiny stream of water, light brown cloth, rudraksha bead necklace, a gentle trident standing beside him",
+      "look": "tall grown-up adult god (not a child), calm kind face, light sky-blue skin, long dark matted hair (jata) tied in a high bun with a small crescent moon and a thin stream of the river Ganga flowing from the bun, three white horizontal lines (tripundra) on the forehead with a small vertical third-eye mark, a small friendly snake resting around his neck, rudraksha bead necklaces and armbands, tiger-skin cloth around the waist, a trishul with a small damru tied to it beside him; always the same look in every picture",
       "voice_note": "calm, gentle, speaks slowly and kindly",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -195,7 +195,7 @@
     "parvati": {
       "name": "Mata Parvati",
       "hindi": "माता पार्वती",
-      "look": "kind mother with warm skin in a bright red saree with a golden border, golden ornaments, red bindi, flowers in her hair, loving smile",
+      "look": "graceful grown-up adult mother goddess (not a girl), warm skin, bright red saree with a golden border, small golden crown and golden ornaments, red bindi, flowers in her long black hair, loving smile; always the same look in every picture",
       "voice_note": "loving, fair, encouraging",
       "tts": {
         "voice": "hi-IN-SwaraNeural",

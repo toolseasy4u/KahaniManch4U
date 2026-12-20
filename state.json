@@ -82,7 +82,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "short_id": "SQH_kQweZbg"
+      "short_id": "SQH_kQweZbg",
+      "compiled": true
     },
     "s007": {
       "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
@@ -93,7 +94,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "short_id": "hpXlxt2waVQ"
+      "short_id": "hpXlxt2waVQ",
+      "compiled": true
     },
     "s008": {
       "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
@@ -104,7 +106,8 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "short_id": "GbbldEL4ofo"
+      "short_id": "GbbldEL4ofo",
+      "compiled": true
     },
     "s151": {
       "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
@@ -140,7 +143,8 @@
       "stored": true,
       "short_id": "iJQNGeuFe1I",
       "fb_reel_id": "1160655340083227",
-      "fb_story_id": "2284406195457588"
+      "fb_story_id": "2284406195457588",
+      "compiled": true
     },
     "s182": {
       "title": "चंदा की पहली जादू की छड़ी 🪄 | परी नगरी | अभ्यास से सीखो | हिंदी कहानी",
@@ -157,7 +161,8 @@
       "ig_id": "17990720141891860",
       "fb_reel_id": "1493713649611121",
       "ig_story_id": "18056964710815008",
-      "fb_story_id": "1698907355056609"
+      "fb_story_id": "1698907355056609",
+      "compiled": true
     },
     "s152": {
       "title": "कान्हा और साफ़ यमुना 🦚🌊 | कालिया नाग की कहानी | धार्मिक कहानी",
@@ -248,8 +253,21 @@
       "minutes": 26,
       "video_id": "AnjLpzGEdbY",
       "privacy": "public"
+    },
+    {
+      "ids": [
+        "s006",
+        "s007",
+        "s008",
+        "s010",
+        "s182"
+      ],
+      "made": "2026-12-20",
+      "minutes": 28,
+      "video_id": "QMG8CDXHMyk",
+      "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-16",
+  "last_compile": "2026-12-20",
   "pending_upload": []
 }

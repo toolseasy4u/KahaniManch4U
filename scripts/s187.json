@@ -1,0 +1,75 @@
+{
+  "title": "तितली रानी के रंग",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज चलते हैं परी नगरी में, जो गुलाबी-सफ़ेद बादलों पर तैरती है। वहाँ कुकुरमुत्ते जैसे प्यारे घर हैं, बादलों के बीच इंद्रधनुष के पुल हैं, और एक चमचमाती काँच जैसी झील है। आज वहाँ रंगों का मेला लगने वाला है!",
+      "image_prompt": "Dreamy wide establishing shot of Pari Nagri on a bright morning: a fairy town floating on soft pink-and-white clouds, mushroom-shaped cottages, rainbow bridges between cloud islands, a sparkling crystal lake, glowing moon-flower gardens and a tall silver star-tower in the distance, little flower garlands being hung for a fair.",
+      "characters": []
+    },
+    {
+      "narration": "मेले की सबसे बड़ी तैयारी कर रही थीं तितली रानी। उनके नारंगी और नीले पंख धूप में ऐसे चमक रहे थे जैसे रंगोली। तितली रानी गुनगुनाते हुए बोलीं, \"ला-ला-ला! आज मेले में मैं सबसे सुंदर नाच नाचूँगी, फर-फर-फर!\" और वो फूलों के ऊपर गोल-गोल घूमने लगीं।",
+      "image_prompt": "Medium shot of graceful Titli Rani, a butterfly queen the size of a small girl with orange-and-blue patterned wings and a tiny flower crown, twirling happily above a bed of moon-flowers, sparkles trailing from her wings, sunny sky.",
+      "characters": ["titli_rani"]
+    },
+    {
+      "narration": "तभी ऊपर से एक भूरा-सा बादल आया, और टप-टप-टप, झमाझम बारिश होने लगी! तितली रानी जल्दी से एक बड़े कुकुरमुत्ते के नीचे छिप गईं। बारिश तो थोड़ी देर में रुक गई, पर ये क्या? तितली रानी के पंखों के सारे रंग बहकर नीचे पानी में घुल गए थे!",
+      "image_prompt": "Gentle rain shower over Pari Nagri: Titli Rani sheltering under a big red mushroom cottage roof, colourful drops of orange and blue gently dripping off her wings into a little puddle that swirls with colour; soft grey-blue light, cosy not gloomy.",
+      "characters": ["titli_rani"]
+    },
+    {
+      "narration": "अब उनके पंख बिल्कुल सफ़ेद-सफ़ेद हो गए थे, जैसे कोरा कागज़। तितली रानी ने अपने पंख देखे और उनकी आँखें भर आईं। तितली रानी सुबकते हुए बोलीं, \"हाय रे! मेरे रंग कहाँ गए? अब मैं मेले में कैसे नाचूँगी?\"",
+      "image_prompt": "Close-up of Titli Rani with her wings now plain white, looking over her shoulder at them with teary, surprised eyes and a quivering lip; a few raindrops still on her flower crown, colourful puddle at her feet.",
+      "characters": ["titli_rani"]
+    },
+    {
+      "narration": "तभी वहाँ से गुज़रे चंदा परी और नन्हा जुगनू। जुगनू अपनी पूँछ की बत्ती जलाते-बुझाते आया, ब्लिंक-ब्लिंक! जुगनू ने चीं-चीं करके पूछा, \"अरे तितली रानी, आप तो दूध की कटोरी जैसी सफ़ेद हो गईं!\" चंदा परी ने उसे धीरे से टोका और प्यार से बोली, \"रोओ मत, हम हैं ना!\"",
+      "image_prompt": "Chanda Pari, a cheerful little fairy girl with warm brown skin, two puffy black pigtails with star clips, a lavender sparkly frock and silver butterfly wings, kneeling beside sad white-winged Titli Rani; tiny round firefly Jugnu with a glowing green-yellow tail and a red scarf hovering with wide eyes.",
+      "characters": ["chanda", "jugnu", "titli_rani"]
+    },
+    {
+      "narration": "चंदा परी ने अपनी तारे वाली छड़ी घुमाई और बोली, \"टिम-टिम! मैं जादू से रंग वापस ला दूँगी! रंग-बिरंगा छू-मंतर!\" छड़ी से चिंगारियाँ निकलीं, फुस्स्स! और तितली रानी के पंखों पर उग आईं ज़ेबरा जैसी काली-सफ़ेद धारियाँ! जुगनू तो हँसते-हँसते उल्टा लटक गया।",
+      "image_prompt": "Funny magic mishap: Chanda Pari waving her star wand with a proud face, a puff of sparkles hitting Titli Rani, whose wings are now covered in silly black-and-white zebra stripes; Titli looking shocked, Jugnu laughing upside down in the air.",
+      "characters": ["chanda", "titli_rani", "jugnu"]
+    },
+    {
+      "narration": "चंदा परी ने शरमाकर सिर खुजाया और बोली, \"उफ़्फ़! जादू तो फिर से उल्टा हो गया। चलो, जादू नहीं, हम सब मिलकर असली रंग ढूँढते हैं!\" जुगनू ने अपनी बत्ती चमकाई और बोला, \"पक्का! मैं एकदम तैयार हूँ, ब्लिंक-ब्लिंक!\" और दोनों दोस्त उड़ चले।",
+      "image_prompt": "Chanda Pari sheepishly scratching her head with the wand, then pointing ahead with determination; Jugnu saluting with one tiny leg while blinking his tail light; Titli Rani smiling a little; a rainbow bridge in the background.",
+      "characters": ["chanda", "jugnu", "titli_rani"]
+    },
+    {
+      "narration": "पहले वो पहुँचे चाँद-फूलों के बगीचे में। गेंदे के फूल ने अपनी नारंगी पंखुड़ियों से थोड़ा-सा रंग दिया। नीले फूल ने नीली ओस की बूँदें दीं। चंदा परी ने सारे रंग पत्तों की छोटी-छोटी कटोरियों में सँभालकर रख लिए। चंदा परी चहकी, \"ये हुई पहली खुशखबरी!\"",
+      "image_prompt": "Bright garden scene: Chanda Pari collecting orange colour from friendly smiling marigold petals and blue dewdrops from bluebell flowers into tiny leaf bowls, Jugnu lighting up the flowers with his glow; glowing moon-flowers all around, midday sunshine.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "फिर जुगनू फुर्र से उड़कर फलों के पेड़ पर गया। वहाँ से वो लाया आम का पीला रस और जामुन का बैंगनी रस। जुगनू हाँफते हुए बोला, \"उफ़! जामुन इतना भारी था, मेरी बत्ती भी पसीना-पसीना हो गई!\" चंदा परी खिलखिलाकर हँस पड़ी।",
+      "image_prompt": "Comic shot: tiny Jugnu the firefly huffing and puffing while carrying a big round purple jamun in his little arms through the air, a leaf bowl of yellow mango juice nearby; Chanda Pari laughing with her hands on her cheeks under a fruit tree.",
+      "characters": ["jugnu", "chanda"]
+    },
+    {
+      "narration": "आखिर में बारिश के बाद काँच वाली झील के ऊपर एक बड़ा-सा इंद्रधनुष निकल आया। चंदा परी और जुगनू उसके पुल पर चढ़े। इंद्रधनुष ने मुस्कुराकर अपनी सात रंगों की चमक की कुछ बूँदें उनकी कटोरी में टपका दीं, टिंग-टिंग-टिंग!",
+      "image_prompt": "Magical wide view over the sparkling crystal lake: a huge friendly rainbow arching across the sky, Chanda Pari and Jugnu standing on a rainbow bridge holding up a leaf bowl as seven-coloured shimmering drops fall into it; fluffy pink clouds, after-rain glow.",
+      "characters": ["chanda", "jugnu"]
+    },
+    {
+      "narration": "दोनों दौड़कर तितली रानी के पास लौटे। चंदा परी ने एक छोटे-से पत्ते के ब्रश से धीरे-धीरे पंखों पर रंग लगाए, और जुगनू ने अपनी रोशनी से उन्हें सुखाया। देखते ही देखते पंख पहले से भी ज़्यादा चमकने लगे! तितली रानी ने खुशी से कहा, \"वाह! मेरे पंख तो इंद्रधनुष जैसे हो गए!\"",
+      "image_prompt": "Heartwarming close shot: Chanda Pari gently painting Titli Rani's wings with a tiny leaf brush, Jugnu glowing warmly beside them to dry the colours; Titli's wings now shining with orange, blue, yellow, purple and rainbow sparkles, Titli beaming with joy.",
+      "characters": ["chanda", "jugnu", "titli_rani"]
+    },
+    {
+      "narration": "शाम को मेले में तितली रानी ने सबसे सुंदर नाच नाचा। फिर तितली रानी ने अपने दोनों दोस्तों को गले लगाकर कहा, \"आज मैंने जाना कि मेरे सबसे चमकीले रंग मेरे पंखों में नहीं, मेरे दोस्तों में हैं!\" जुगनू ने शरमाकर बत्ती जलाई और चंदा परी बोली, \"टिम-टिम!\"",
+      "image_prompt": "Festive evening fair in Pari Nagri with lanterns and flower garlands: Titli Rani with dazzling rainbow wings hugging Chanda Pari and Jugnu, fairy-town folk clapping in the background, glowing moon-flowers and twinkling stars above.",
+      "characters": ["titli_rani", "chanda", "jugnu"]
+    },
+    {
+      "narration": "तो बच्चों, देखा आपने? जब तितली रानी उदास थीं, तो उनके दोस्त हर मुश्किल में उनके साथ खड़े रहे। आप भी अपने दोस्तों की मदद करना, और उनके साथ रहना। याद रखना: सच्चे दोस्त हर मुश्किल में साथ देते हैं। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm twilight closing shot above the crystal lake: Titli Rani with shining rainbow wings, Chanda Pari holding her star wand and Jugnu glowing between them, all three smiling and waving goodbye toward the viewer, a soft rainbow and the first stars behind them.",
+      "characters": ["titli_rani", "chanda", "jugnu"]
+    }
+  ],
+  "yt_title": "तितली रानी के रंग 🦋🌈 | परी नगरी | सच्चे दोस्त साथ देते हैं | हिंदी कहानी",
+  "yt_description": "बारिश में तितली रानी के पंखों के सारे रंग बह गए! चंदा परी का जादू तो उल्टा पड़ गया और पंखों पर ज़ेबरा की धारियाँ आ गईं। अब चंदा और जुगनू तितली रानी के रंग कहाँ से लाएँगे?\n\nइस कहानी की सीख: सच्चे दोस्त हर मुश्किल में साथ देते हैं। दोस्तों का प्यार ही सबसे चमकीला रंग है।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #moralstories #KahaniManch4U",
+  "yt_tags": ["hindi kahani", "हिंदी कहानी", "परी की कहानी", "pari ki kahani", "fairy tales in hindi", "jadui kahani", "जादुई कहानी", "बच्चों की कहानी", "butterfly story", "तितली की कहानी", "friendship story for kids", "rainbow story", "moral stories for kids", "hindi cartoon", "pari nagri", "chanda pari", "KahaniManch4U"],
+  "thumbnail_prompt": "Titli Rani the butterfly queen with one wing plain white and the other bursting with rainbow colours, surprised happy face, little fairy Chanda Pari holding a leaf brush and glowing firefly Jugnu beside her, a big rainbow over a sparkling crystal lake and pink clouds.",
+  "question": "बच्चों, बताओ, चंदा और जुगनू तितली रानी के लिए रंग कहाँ-कहाँ से लाए?"
+}

@@ -1,0 +1,75 @@
+{
+  "title": "भोलू ने सीखा लाइन में लगना",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! आज हरियाली वन में रविवार का बाज़ार लगा है। आम के बाग़ के पास भालू चाचा का बड़ा-सा फलों का ठेला खड़ा है। उस पर लाल-लाल तरबूज़, पीले केले और मीठे-मीठे जामुन सजे हैं। चारों तरफ़ खुशबू ही खुशबू है!",
+      "image_prompt": "Wide sunny morning shot of a cheerful Sunday market at the edge of the mango orchard in Hariyali Van: a big wooden fruit cart piled with red watermelon slices, yellow bananas and purple jamun, run by a friendly round brown bear uncle in a white vest and a green turban, colourful bunting overhead, mud houses with rangoli in the background.",
+      "characters": []
+    },
+    {
+      "narration": "ठेले के आगे एक लंबी लाइन लगी थी। सबसे आगे एक नन्हा खरगोश था, फिर एक मोरनी, फिर गोलू हाथी और उसके कान पर बैठा मीठू तोता। गोलू ने धीरे से कहा, \"आज तो ठंडा-ठंडा तरबूज़ खाऊँगा।\" मीठू चहककर बोला, \"और मैं जामुन, टुन-टुन-टुन!\"",
+      "image_prompt": "Medium shot of a neat queue in front of the fruit cart: a tiny white rabbit at the front, a graceful peahen, then Golu the chubby baby elephant in an orange backwards cap and green shorts, with Mithu the green parrot with a purple bow tie perched on his ear, both smiling and licking their lips.",
+      "characters": ["golu", "mithu"]
+    },
+    {
+      "narration": "तभी ऊपर पेड़ की डाल पर कुछ सरसराया। सर्र-सर्र! भोलू बंदर पूँछ से लटकता हुआ आया और धप्प से सीधा सबसे आगे कूद गया। भोलू हँसकर बोला, \"भालू चाचा, सबसे पहले मुझे दो केले! जल्दी, जल्दी!\" नन्हा खरगोश बेचारा पीछे खिसक गया।",
+      "image_prompt": "Action shot from a low angle: Bholu the playful brown monkey in a red-and-white striped T-shirt swinging down from a mango branch by his curly tail and landing right at the front of the queue with a big grin, the tiny rabbit stumbling back in surprise, bear uncle raising his eyebrows.",
+      "characters": ["bholu"]
+    },
+    {
+      "narration": "भालू चाचा ने भौंहें उठाईं, पर केले दे दिए। भोलू केले लेकर उछलता हुआ चला गया, \"याहू!\" थोड़ी देर बाद वो फिर आया, इस बार मोरनी के आगे घुस गया। भोलू ने आँख मारकर कहा, \"बस एक जामुन और!\" लाइन में सब एक-दूसरे को देखने लगे।",
+      "image_prompt": "Bholu the monkey squeezing in front of the peahen with a cheeky wink, holding out his hand for jamun, while the peahen, Golu and Mithu in the queue look at each other with puzzled, unhappy faces; bright midday light.",
+      "characters": ["bholu", "golu", "mithu"]
+    },
+    {
+      "narration": "गोलू ने उदास होकर अपनी सूँड़ नीचे कर ली। गोलू धीरे से बोला, \"मीठू, हम कब से खड़े हैं, और भोलू बार-बार आगे आ जाता है।\" मीठू ने पंख फुलाए और कहा, \"गोलू, भोलू को समझाना पड़ेगा। पर डाँटकर नहीं, मज़ेदार तरीके से!\" दोनों ने कान में कुछ खुसुर-फुसुर की।",
+      "image_prompt": "Close-up of Golu the baby elephant with his trunk drooping sadly, Mithu the parrot on his ear leaning in to whisper a secret plan, a twinkle in Mithu's eye; blurred market behind them.",
+      "characters": ["golu", "mithu"]
+    },
+    {
+      "narration": "दोपहर को भालू चाचा ने एक ख़ास चीज़ निकाली, ठंडी-ठंडी गन्ने की मलाई कुल्फ़ी! भोलू तो खुशी से नाचने लगा। इस बार भोलू सबसे पहले पहुँचा था, तो वो सचमुच लाइन में सबसे आगे खड़ा हो गया। भोलू ने पेट पर हाथ फेरा और बोला, \"आज तो पहली कुल्फ़ी मेरी!\"",
+      "image_prompt": "Bear uncle proudly lifting a small clay pot of kulfi sticks from an icebox; Bholu the monkey standing first in line, rubbing his tummy and dancing with excitement; a few animals beginning to line up behind him; warm afternoon sun.",
+      "characters": ["bholu"]
+    },
+    {
+      "narration": "तभी फुर्र से मीठू उड़कर भोलू के आगे बैठ गया। मीठू मटककर बोला, \"भालू चाचा, पहली कुल्फ़ी मुझे!\" फिर धम-धम करता गोलू भी आगे आ गया। उसके पीछे-पीछे खरगोश और मोरनी भी भोलू के आगे खड़े हो गए। भोलू तो अब सबसे पीछे पहुँच गया!",
+      "image_prompt": "Funny wide shot: Mithu the parrot fluttering down right in front of Bholu, Golu the elephant stepping ahead with exaggerated tiptoes, the rabbit and peahen joining in front too, and Bholu now pushed to the very end of the line with his mouth wide open in shock.",
+      "characters": ["mithu", "golu", "bholu"]
+    },
+    {
+      "narration": "भोलू का मुँह फूल गया। भोलू पैर पटककर बोला, \"ये क्या बात हुई? मैं पहले आया था! ये तो बिल्कुल गलत है!\" उसकी आँखें भर आईं। तब गोलू ने प्यार से अपनी सूँड़ उसके कंधे पर रखी और कहा, \"भोलू, जब तुम आगे घुसते थे, तब हमें भी ऐसा ही लगता था।\"",
+      "image_prompt": "Emotional close-up: Bholu the monkey stamping his foot with teary, puffed-up cheeks, Golu the baby elephant gently resting his trunk on Bholu's shoulder with a kind, understanding smile.",
+      "characters": ["bholu", "golu"]
+    },
+    {
+      "narration": "भोलू चुप हो गया। उसने नन्हे खरगोश को देखा, जो सुबह से इंतज़ार कर रहा था। भोलू सिर खुजाते हुए धीरे से बोला, \"अरे बाप रे! मैंने तो सबको कितना दुखी किया। मुझे माफ़ कर दो दोस्तों।\" फिर वो खुद चलकर लाइन में सबसे पीछे जाकर खड़ा हो गया।",
+      "image_prompt": "Thoughtful scene: Bholu scratching his head and looking at the little rabbit, then walking with lowered head to the back of the queue, the other animals turning around in surprise; soft golden afternoon light through mango leaves.",
+      "characters": ["bholu"]
+    },
+    {
+      "narration": "मीठू ने खुशी से पंख फड़फड़ाए और सबको वापस अपनी जगह जाने को कहा। फिर मीठू गाने लगा, \"बारी-बारी, सबकी बारी, लाइन लगे तो दुनिया प्यारी!\" सब हँसते-हँसते उसके साथ गाने लगे। भालू चाचा भी ताल देने लगे, ढम-ढम-ढम!",
+      "image_prompt": "Joyful musical moment: Mithu the parrot flapping his wings and singing, the queue now back in the right order with the rabbit first, everyone clapping along, bear uncle drumming on an upturned bucket, little musical sparkles in the air.",
+      "characters": ["mithu", "golu", "bholu"]
+    },
+    {
+      "narration": "जब भोलू की बारी आई, तो उसने देखा कि उसके पीछे एक छोटा-सा चूज़ा खड़ा है। भोलू मुस्कुराकर बोला, \"नन्हे, तुम बहुत देर से खड़े हो, थोड़ा और रुको, फिर अगली कुल्फ़ी तुम्हारी।\" फिर भालू चाचा ने एक कुल्फ़ी ज़्यादा देकर कहा, \"ये लो, लाइन में लगने का इनाम!\"",
+      "image_prompt": "Heartwarming close shot at the cart: Bholu the monkey receiving two kulfi sticks from the smiling bear uncle, a tiny yellow chick waiting behind him, Bholu bending down to smile kindly at the chick.",
+      "characters": ["bholu"]
+    },
+    {
+      "narration": "भोलू ने वो ज़्यादा वाली कुल्फ़ी नन्हे चूज़े को दे दी। फिर गोलू, मीठू और भोलू पेड़ की छाँव में बैठकर कुल्फ़ी खाने लगे। गोलू हँसकर बोला, \"आज की कुल्फ़ी सबसे मीठी है।\" भोलू ने कहा, \"हाँ, क्योंकि आज सबको उसकी बारी मिली!\"",
+      "image_prompt": "Cosy shade under a big mango tree: Golu, Mithu and Bholu sitting together happily eating kulfi, the little chick nibbling its own kulfi nearby, sunlight dappling through leaves, everyone laughing.",
+      "characters": ["golu", "mithu", "bholu"]
+    },
+    {
+      "narration": "तो बच्चों, भोलू ने आज बड़ी प्यारी बात सीखी। जब हम लाइन तोड़ते हैं, तो दूसरों का दिल दुखता है। लाइन में लगने से सबको बराबर मौका मिलता है। याद रखना: अपनी बारी का इंतज़ार करो। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm sunset closing shot: Golu, Mithu and Bholu standing in a neat little line with the rabbit, peahen and chick in front of the fruit cart, everyone smiling and waving goodbye toward the viewer, orange sky over Hariyali Van.",
+      "characters": ["golu", "mithu", "bholu"]
+    }
+  ],
+  "yt_title": "भोलू ने सीखा लाइन में लगना 🐒🍦 | अपनी बारी का इंतज़ार | हिंदी कहानी",
+  "yt_description": "हरियाली वन के फलों के ठेले पर भोलू बंदर बार-बार लाइन तोड़कर सबसे आगे घुस जाता है। पर जब ठंडी कुल्फ़ी की बारी आई, तो सब उसके आगे खड़े हो गए! अब भोलू को कैसा लगा?\n\nइस कहानी की सीख: अपनी बारी का इंतज़ार करो। लाइन में लगने से सबको बराबर मौका मिलता है और किसी का दिल नहीं दुखता।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
+  "yt_tags": ["hindi kahani", "हिंदी कहानी", "bachon ki kahani", "बच्चों की कहानी", "moral stories for kids", "hindi cartoon", "kids story hindi", "bedtime stories hindi", "monkey story", "बंदर की कहानी", "waiting for your turn story", "line mein lagna", "good manners for kids", "hariyali van", "cartoon kahani", "naitik kahaniyan", "KahaniManch4U"],
+  "thumbnail_prompt": "Bholu the brown monkey in a red-and-white striped T-shirt standing at the very end of a funny long queue with a shocked open-mouthed face, Golu the baby elephant and Mithu the parrot grinning at the front holding kulfi, colourful fruit cart behind, bright blue sky.",
+  "question": "बच्चों, बताओ, जब सब भोलू के आगे खड़े हो गए, तो भोलू को कैसा लगा?"
+}

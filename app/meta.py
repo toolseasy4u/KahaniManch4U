@@ -189,6 +189,33 @@ def meta_ready(video, log=None):
     return out
 
 
+def reel_cut(video, log=None, max_s=44.0, tail_s=4.0):
+    """Instagram Reels via the API keep failing (ProcessingFailedError) for our ~53 s Shorts while every
+    ~30 s one works, and Stories of the same file work. So the Instagram Reel is cut to ~44 s:
+    the start of the story + the last 4 s (the "पूरी कहानी चैनल पर देखें" end card)."""
+    from common import media_duration, run_ffmpeg
+    src = Path(video)
+    dur = media_duration(src)
+    if dur <= max_s:
+        return src
+    out = src.with_name(src.stem + "_reel.mp4")
+    if out.exists():
+        return out
+    head = max_s - tail_s
+    run_ffmpeg(["-i", src, "-filter_complex",
+                f"[0:v]trim=0:{head},setpts=PTS-STARTPTS[v1];[0:a]atrim=0:{head},asetpts=PTS-STARTPTS,"
+                f"afade=t=out:st={head - 0.6}:d=0.6[a1];"
+                f"[0:v]trim={dur - tail_s}:{dur},setpts=PTS-STARTPTS[v2];"
+                f"[0:a]atrim={dur - tail_s}:{dur},asetpts=PTS-STARTPTS[a2];"
+                "[v1][a1][v2][a2]concat=n=2:v=1:a=1[v][a]",
+                "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high",
+                "-pix_fmt", "yuv420p", "-crf", "23", "-maxrate", "4M", "-bufsize", "8M", "-r", "30",
+                "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", out])
+    if log:
+        log.info(f"  Instagram Reel के लिए {max_s:.0f} सेकंड का छोटा रूप बनाया")
+    return out
+
+
 def share(video, script, youtube_id, cfg, log, moral=None, have=None):
     """Post one Short to Instagram + Facebook. Returns {"ig_id":..., "fb_reel_id":...}; never raises.
     `have`: the video's state record — anything already posted there (e.g. a Facebook Reel) is skipped."""
@@ -206,7 +233,12 @@ def share(video, script, youtube_id, cfg, log, moral=None, have=None):
         video = meta_ready(video, log)
     except Exception as e:
         log.info(f"  Instagram वाली कॉपी नहीं बनी, असली Short भेज रहे हैं: {str(e)[:150]}")
-    jobs = [("ig_id", lambda: _retry(lambda: post_instagram_reel(acc, video, cap), "Instagram Reel", log),
+    try:
+        reel = reel_cut(video, log)
+    except Exception as e:
+        reel = video
+        log.info(f"  छोटा Reel नहीं बना: {str(e)[:150]}")
+    jobs = [("ig_id", lambda: _retry(lambda: post_instagram_reel(acc, reel, cap), "Instagram Reel", log),
              "Instagram Reel"),
             ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")]
     if cfg.get("meta_stories", True):

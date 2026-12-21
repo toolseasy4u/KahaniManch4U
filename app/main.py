@@ -260,10 +260,20 @@ def run(force=False, count=0):
             save_state(state)
             break
         finish(story, record)
+    compiled_today = False
+    if made and state.get("last_compile") != today:  # one long video a day, whichever group has 5 ready
+        try:
+            import compile as comp
+            if comp.ready_group(state, stories) and comp.make(cfg, state, stories, log):
+                state["last_compile"] = today
+                compiled_today = True
+        except Exception as e:
+            log.info(f"  Compilation नहीं बना: {str(e)[:200]}")
+        save_state(state)
     if made and cfg.get("shorts") and not cfg["mock_mode"]:
-        try:  # Shorts still missing for older videos (e.g. YouTube's daily upload cap stopped them): 2 a day
+        try:  # Shorts still missing for older videos; fewer on a compilation day (YouTube ~10 uploads/day)
             import shorts
-            shorts.backfill_shorts(cfg, state, stories, log, limit=2)
+            shorts.backfill_shorts(cfg, state, stories, log, limit=1 if compiled_today else 2)
         except Exception as e:
             log.info(f"  पुराने Shorts नहीं बने: {str(e)[:200]}")
         try:  # Instagram/Facebook Reels for videos made before Meta was connected: 2 a day
@@ -271,15 +281,6 @@ def run(force=False, count=0):
             shorts.backfill_reels(cfg, state, stories, log, limit=cfg.get("old_reels_per_day", 2))
         except Exception as e:
             log.info(f"  पुरानी Reels नहीं गईं: {str(e)[:200]}")
-        save_state(state)
-    weekday = time.gmtime(time.time() + 5.5 * 3600).tm_wday  # 6 = Sunday (IST)
-    if weekday == cfg.get("compile_weekday", 6) and state.get("last_compile") != today:
-        try:
-            import compile as comp
-            if comp.make(cfg, state, stories, log):
-                state["last_compile"] = today
-        except Exception as e:
-            log.info(f"  Compilation नहीं बना: {str(e)[:200]}")
         save_state(state)
     left = len(stories) - len(state["done"])
     ready = len([s for s in stories if s["id"] not in state["done"] and (SCRIPTS / f"{s['id']}.json").exists()])

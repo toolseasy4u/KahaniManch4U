@@ -1,4 +1,4 @@
-"""Weekly compilation: 5 earlier Hariyali Van stories joined into one long video (~25 min) with chapters.
+"""Compilation: 5 earlier stories joined — dharmik ones separately, all other kids stories together — into one long video (~25 min) with chapters.
 
 Long videos bring watch hours (YouTube Partner Program needs 4,000). No new pictures are made: the saved
 final videos come from the GitHub release (see store.py).
@@ -14,14 +14,33 @@ PER_VIDEO = 5
 FONTS = ROOT / "assets" / "fonts"
 
 
-def candidates(state):
-    """Saved, public, not yet compiled Hariyali Van uploads, oldest first."""
+GROUPS = {  # owner 21 Dec: dharmik compilations separate, all other stories (Hariyali Van + Pari Nagri) together
+    "K": ("बच्चों की", "🌳🧚", lambda st: st.get("category") != "D",
+          "#moralstories #जंगलकीकहानी #परीकीकहानी", None),
+    "D": ("धार्मिक", "🙏", lambda st: st.get("category") == "D",
+          "#धार्मिककहानी #bhaktikahani", "धार्मिक कहानियाँ | KahaniManch4U"),
+}
+
+
+def candidates(state, stories=None, group="K"):
+    """Saved, public, not yet compiled uploads of one group, oldest first (made date, then id)."""
+    by_id = {s["id"]: s for s in (stories or [])}
+    test = GROUPS[group][2]
     out = []
-    for sid, r in state.get("done", {}).items():
-        if r.get("video_id") and r.get("stored") and not r.get("compiled") and r.get("category") != "D" \
-                and r.get("privacy") == "public":
+    for sid, r in sorted(state.get("done", {}).items(), key=lambda kv: (kv[1].get("made", ""), kv[0])):
+        st = by_id.get(sid) or {"category": r.get("category")}
+        if r.get("video_id") and r.get("stored") and not r.get("compiled") and r.get("privacy") == "public" \
+                and test(st):
             out.append(sid)
     return out
+
+
+def ready_group(state, stories, order="DK"):
+    """First group (in `order`) that has enough stories for a compilation, else None."""
+    for g in order:
+        if len(candidates(state, stories, g)) >= PER_VIDEO:
+            return g
+    return None
 
 
 def _hms(t):
@@ -46,20 +65,22 @@ def collage(thumbs, path, label):
     im.save(path, quality=92)
 
 
-def make(cfg, state, stories, log):
-    if len(candidates(state)) < PER_VIDEO and not cfg["mock_mode"]:
+def make(cfg, state, stories, log, group=None):
+    group = group or ready_group(state, stories) or "K"
+    gname, emoji, _, tags, extra_pl = GROUPS[group]
+    if len(candidates(state, stories, group)) < PER_VIDEO and not cfg["mock_mode"]:
         try:
             store.backfill(state, log)
         except Exception as e:
             log.info(f"  पुराने वीडियो नहीं मिले: {str(getattr(e, 'stderr', '') or e)[:200]}")
-    ids = candidates(state)[:PER_VIDEO]
+    ids = candidates(state, stories, group)[:PER_VIDEO]
     if len(ids) < PER_VIDEO:
         log.info(f"Compilation के लिए अभी {len(ids)} कहानियाँ हैं, {PER_VIDEO} चाहिए।")
         return None
     n = len(state.get("compilations", [])) + 1
     folder = OUTPUT / f"compilation{n:02d}"
     folder.mkdir(parents=True, exist_ok=True)
-    log.info(f"🎞  Compilation {n}: {', '.join(ids)}")
+    log.info(f"🎞  Compilation {n} ({gname}): {', '.join(ids)}")
     vids, thumbs = [], []
     for sid in ids:
         v, t = store.fetch(sid, folder)
@@ -89,23 +110,24 @@ def make(cfg, state, stories, log):
     thumb = folder / "thumbnail.jpg"
     collage(thumbs, thumb, f"{PER_VIDEO} कहानियाँ • {minutes} मिनट")
     short_titles = ", ".join(x.split()[0] if len(x) > 18 else x for x in titles[:2])
-    yt_title = f"हरियाली वन की {PER_VIDEO} कहानियाँ 🌳 {short_titles} और भी | {minutes} मिनट | हिंदी कहानी"[:100]
+    tail = "धार्मिक कहानी" if group == "D" else "हिंदी कहानी"
+    yt_title = f"{gname} {PER_VIDEO} कहानियाँ {emoji} {short_titles} और भी | {minutes} मिनट | {tail}"[:100]
     morals = [by_id[sid]["moral"] for sid in ids if sid in by_id]
-    desc = (f"एक साथ देखिए हरियाली वन की {PER_VIDEO} प्यारी कहानियाँ — हर कहानी में एक नई सीख! 🌳📖\n\n"
+    desc = (f"एक साथ देखिए {gname} {PER_VIDEO} प्यारी कहानियाँ — हर कहानी में एक नई सीख! {emoji}📖\n\n"
             + "\n".join(chapters) + "\n\n"
             + "इन कहानियों की सीख:\n" + "\n".join(f"• {m}" for m in morals) + "\n\n"
             + "KahaniManch4U पर रोज़ नई कहानी आती है। Subscribe करें ताकि कोई कहानी छूटे नहीं!\n\n"
-            + "#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #KahaniManch4U")
+            + f"#हिंदीकहानी #बच्चोंकीकहानी {tags} #hindikahani #kidsstory #KahaniManch4U")
     meta = {"yt_title": yt_title, "yt_description": desc, "title": yt_title,
             "yt_tags": ["हिंदी कहानी", "बच्चों की कहानी", "hindi kahani", "moral stories in hindi", "kids stories hindi",
                         "bedtime stories hindi", "cartoon kahani", "हिंदी कार्टून", "lambi kahani", "kahaniyan",
                         "जंगल की कहानी", "KahaniManch4U"]}
     log.info(f"  {minutes} मिनट का वीडियो तैयार, chapters: {len(chapters)}")
-    rec = {"ids": ids, "made": time.strftime("%Y-%m-%d"), "minutes": minutes}
+    rec = {"ids": ids, "made": time.strftime("%Y-%m-%d"), "minutes": minutes, "group": group}
     if not cfg["mock_mode"]:
         from youtube import upload
         vid, privacy, _ = upload(out, thumb, None, meta, cfg, state, log,
-                                 [f"कहानियों का गुलदस्ता (लंबी वीडियो) | {cfg['channel_name']}"])
+                                 [f"कहानियों का गुलदस्ता (लंबी वीडियो) | {cfg['channel_name']}"] + ([extra_pl] if extra_pl else []))
         state.pop("_last_thumb_ok", None)
         rec.update({"video_id": vid, "privacy": privacy})
     state.setdefault("compilations", []).append(rec)

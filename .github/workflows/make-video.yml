@@ -13,6 +13,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      drama:
+        description: "Family drama ka sample banao (file, jaise data/drama/sample1.json) — upload nahi hota"
+        type: string
+        default: ""
       old_reels:
         description: "Purane videos ki Reels Instagram + Facebook pe daalo (kitni, jaise 3). 0 = nahi"
         type: string
@@ -83,7 +87,9 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ inputs.old_reels }}" != "" ] && [ "${{ inputs.old_reels }}" != "0" ]; then
+          if [ -n "${{ inputs.drama }}" ]; then
+            python app/drama.py "${{ inputs.drama }}"
+          elif [ "${{ inputs.old_reels }}" != "" ] && [ "${{ inputs.old_reels }}" != "0" ]; then
             python app/main.py oldreels "${{ inputs.old_reels }}"
           elif [ "${{ inputs.old_shorts }}" = "true" ]; then
             python app/main.py oldshorts

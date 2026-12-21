@@ -13,6 +13,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      vision_test:
+        description: "AI jaanch test (kuch nahi banta)"
+        type: boolean
+        default: false
       drama:
         description: "Family drama ka sample banao (file, jaise data/drama/sample1.json) — upload nahi hota"
         type: string
@@ -87,7 +91,10 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -n "${{ inputs.drama }}" ]; then
+          if [ "${{ inputs.vision_test }}" = "true" ]; then
+            python app/imagegen.py check refs/krishna.png krishna || true
+            python app/imagegen.py check refs/krishna.png shiv || true
+          elif [ -n "${{ inputs.drama }}" ]; then
             python app/drama.py "${{ inputs.drama }}"
           elif [ "${{ inputs.old_reels }}" != "" ] && [ "${{ inputs.old_reels }}" != "0" ]; then
             python app/main.py oldreels "${{ inputs.old_reels }}"

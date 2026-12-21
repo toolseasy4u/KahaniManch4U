@@ -210,7 +210,7 @@ def backfill_shorts(cfg, state, stories, log, limit=10):
     by_id = {s["id"]: s for s in stories}
     todo = [sid for sid, r in state.get("done", {}).items()
             if r.get("video_id") and r.get("stored") and not r.get("short_id") and r.get("privacy") == "public"
-            and by_id.get(sid, {}).get("category") != "D"][:limit]
+            and (by_id.get(sid, {}).get("category") != "D" or r.get("privacy") == "public")][:limit]
     made = 0
     for sid in todo:
         folder = OUTPUT / f"oldshort_{sid}"
@@ -251,7 +251,7 @@ def backfill_reels(cfg, state, stories, log, limit=2):
     by_id = {s["id"]: s for s in stories}
     todo = [sid for sid, r in sorted(state.get("done", {}).items())
             if r.get("video_id") and r.get("stored") and r.get("privacy") == "public" and not r.get("ig_id")
-            and r.get("reel_tries", 0) < 6 and by_id.get(sid, {}).get("category") != "D"][:limit]
+            and r.get("reel_tries", 0) < 6 and (by_id.get(sid, {}).get("category") != "D" or r.get("privacy") == "public")][:limit]
     made = 0
     for sid in todo:
         rec = state["done"][sid]

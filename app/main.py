@@ -101,7 +101,7 @@ def publish(story, folder, script, thumb, cfg, state, log, stored=False):
                                  cfg["dharmik_privacy"] if story.get("category") == "D" else None)
     record.update({"video_id": vid, "privacy": privacy, "playlists_ok": pl_ok,
                    "thumb_ok": state.pop("_last_thumb_ok", False), "stored": stored})
-    if cfg.get("shorts") and story.get("category") != "D":
+    if cfg.get("shorts") and (story.get("category") != "D" or privacy == "public"):
         try:
             import shorts
             if list(folder.glob("scene[0-9][0-9].mp4")):

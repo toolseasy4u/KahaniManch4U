@@ -38,6 +38,8 @@ DEFAULTS = {
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
     "daily_mix": "SPDD",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
     "images_per_video": 25,
+    "vision_model": "@cf/meta/llama-4-scout-17b-16e-instruct",  # checks gods' pictures in dharmik videos
+    "vision_check": True,
     "shorts": True,
     "branding": True,          # logo intro + question card + subscribe outro around each story
     "character_voices": True,  # dialogue in each character's own voice
@@ -54,7 +56,7 @@ DEFAULTS = {
         "D": "धार्मिक कहानियाँ",
     },
     "series_playlists": {"pari": "परी नगरी की जादुई कहानियाँ | KahaniManch4U"},  # own playlist instead of the Hariyali Van one
-    "dharmik_privacy": "private",   # dharmik videos wait in YouTube Studio until checked; set "public" to skip
+    "dharmik_privacy": "public",    # owner 21 Dec: public (AI checks the gods' look first); "private" = wait in Studio   # dharmik videos wait in YouTube Studio until checked; set "public" to skip
 }
 
 

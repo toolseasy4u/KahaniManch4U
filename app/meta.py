@@ -86,6 +86,31 @@ def post_instagram_reel(acc, video, caption, tok=None, log=None, wait_s=600):
     return _check(r, "Instagram publish")["id"]
 
 
+def post_instagram_reel_by_url(acc, video_url, caption, tok=None, wait_s=600):
+    """Instagram fetches the video itself from a public URL (here: the Facebook Reel we just posted).
+    Used when the direct byte upload keeps answering ProcessingFailedError."""
+    tok = tok or token()
+    ig = acc["ig_id"]
+    r = requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
+        "media_type": "REELS", "video_url": video_url, "caption": caption[:2200], "access_token": tok})
+    cid = _check(r, "Instagram container (url)")["id"]
+    _wait_ig(cid, tok, wait_s)
+    r = requests.post(f"{GRAPH}/{ig}/media_publish", timeout=120, data={"creation_id": cid, "access_token": tok})
+    return _check(r, "Instagram publish (url)")["id"]
+
+
+def facebook_video_url(acc, video_id, tries=12):
+    """Public MP4 address of a Facebook video (ready a minute or two after posting)."""
+    for _ in range(tries):
+        r = requests.get(f"{GRAPH}/{video_id}", timeout=60,
+                         params={"fields": "source,status", "access_token": acc["page_token"]})
+        src = (r.json() if r.ok else {}).get("source")
+        if src:
+            return src
+        time.sleep(15)
+    raise MetaError("Facebook video का link नहीं मिला")
+
+
 def post_instagram_story(acc, video, tok=None, wait_s=600):
     """Same 9:16 Short as a 24-hour Instagram Story (Stories have no caption)."""
     tok = tok or token()
@@ -233,14 +258,21 @@ def share(video, script, youtube_id, cfg, log, moral=None, have=None):
         video = meta_ready(video, log)
     except Exception as e:
         log.info(f"  Instagram वाली कॉपी नहीं बनी, असली Short भेज रहे हैं: {str(e)[:150]}")
-    try:
-        reel = reel_cut(video, log)
-    except Exception as e:
-        reel = video
-        log.info(f"  छोटा Reel नहीं बना: {str(e)[:150]}")
-    jobs = [("ig_id", lambda: _retry(lambda: post_instagram_reel(acc, reel, cap), "Instagram Reel", log),
-             "Instagram Reel"),
-            ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")]
+    reel = video  # (reel_cut() did not help: a 44 s cut failed the same way on 21 Dec)
+    out_ref = {}
+
+    def ig_reel():
+        try:
+            return _retry(lambda: post_instagram_reel(acc, reel, cap), "Instagram Reel", log, tries=2)
+        except MetaError as e:
+            fb = out_ref.get("fb_reel_id") or have.get("fb_reel_id")
+            if "ProcessingFailed" not in str(e) or not fb:
+                raise
+            log.info("  ↻ Instagram Reel: Facebook वाली वीडियो के link से भेज रहे हैं…")
+            return post_instagram_reel_by_url(acc, facebook_video_url(acc, fb), cap)
+
+    jobs = [("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel"),
+            ("ig_id", ig_reel, "Instagram Reel")]
     if cfg.get("meta_stories", True):
         jobs += [("ig_story_id", lambda: _retry(lambda: post_instagram_story(acc, video), "Instagram Story", log),
                   "Instagram Story"),
@@ -249,7 +281,7 @@ def share(video, script, youtube_id, cfg, log, moral=None, have=None):
         if have.get(key):
             continue
         try:
-            out[key] = fn()
+            out[key] = out_ref[key] = fn()
             log.info(f"  ✅ {name} पोस्ट हुई ({out[key]})")
         except Exception as e:
             log.info(f"  ⚠️  {name} नहीं गई: {str(e)[:250]}")

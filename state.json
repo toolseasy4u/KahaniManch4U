@@ -278,9 +278,56 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s013": {
+      "title": "रंगों वाली होली 🌸🎨 | फूलों से बने रंग | हिंदी कहानी",
+      "made": "2026-12-21",
+      "category": "F",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "x6DUtmQC5Zw",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "6tnx7kvp8Xk",
+      "fb_reel_id": "1530118428982186",
+      "ig_story_id": "18134671202475787",
+      "fb_story_id": "1210391684677716"
+    },
+    "s185": {
+      "title": "जुगनू की रोशनी ✨ | परी नगरी | छोटा भी खास है | हिंदी कहानी",
+      "made": "2026-12-21",
+      "category": "C",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "eOFSDQAQTQI",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "ARgCpNoSsbg",
+      "fb_reel_id": "1179901327962631",
+      "ig_story_id": "17953335210367750",
+      "fb_story_id": "1805437460568419"
+    },
+    "s155": {
+      "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
+      "made": "2026-12-21",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "tQMioNKtAv8",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "U9EZFtrKhg4",
+      "fb_reel_id": "2205731730330698",
+      "fb_story_id": "2741193926313707"
     }
   },
-  "last_success": 1797782442.0638096,
+  "last_success": 1797870691.1810334,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -295,8 +342,8 @@
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-20",
-    "n": 4
+    "date": "2026-12-21",
+    "n": 3
   },
   "compilations": [
     {

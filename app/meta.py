@@ -170,6 +170,25 @@ def _retry(fn, name, log, tries=3):
             time.sleep(30)
 
 
+def meta_ready(video, log=None):
+    """A copy that follows Instagram's Reels/Stories spec exactly: H.264 yuv420p, ≤ ~4 Mbps, AAC 128k 48 kHz,
+    moov atom first, under 60 s (Stories limit). 21 Dec 2026: the ~55 s Shorts (≈ 2x bigger files) kept failing
+    with ProcessingFailedError while the ~30 s ones went through."""
+    from common import media_duration, run_ffmpeg
+    src = Path(video)
+    out = src.with_name(src.stem + "_meta.mp4")
+    if out.exists():
+        return out
+    dur = media_duration(src)
+    run_ffmpeg(["-i", src, "-t", f"{min(dur, 59.5):.2f}", "-c:v", "libx264", "-preset", "veryfast",
+                "-profile:v", "high", "-level", "4.1", "-pix_fmt", "yuv420p", "-crf", "23",
+                "-maxrate", "4M", "-bufsize", "8M", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
+                "-ac", "2", "-movflags", "+faststart", out])
+    if log:
+        log.info(f"  Instagram/Facebook के लिए वीडियो तैयार ({out.stat().st_size / 1e6:.1f} MB)")
+    return out
+
+
 def share(video, script, youtube_id, cfg, log, moral=None, have=None):
     """Post one Short to Instagram + Facebook. Returns {"ig_id":..., "fb_reel_id":...}; never raises.
     `have`: the video's state record — anything already posted there (e.g. a Facebook Reel) is skipped."""
@@ -183,6 +202,10 @@ def share(video, script, youtube_id, cfg, log, moral=None, have=None):
         log.info(f"  📵 Instagram/Facebook: {str(e)[:200]}")
         return out
     cap = caption_for(script, youtube_id, moral)
+    try:
+        video = meta_ready(video, log)
+    except Exception as e:
+        log.info(f"  Instagram वाली कॉपी नहीं बनी, असली Short भेज रहे हैं: {str(e)[:150]}")
     jobs = [("ig_id", lambda: _retry(lambda: post_instagram_reel(acc, video, cap), "Instagram Reel", log),
              "Instagram Reel"),
             ("fb_reel_id", lambda: post_facebook_reel(acc, video, cap), "Facebook Reel")]

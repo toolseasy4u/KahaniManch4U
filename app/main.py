@@ -47,7 +47,8 @@ def make_video(story, cfg):
         tts.narrate(scene["narration"], aud, cfg, log, cast=cast,
                     ids=scene.get("characters") or story["characters"])
     from common import media_duration
-    shots = video.shots_per_scene([media_duration(a) for a in auds], cfg["images_per_video"])
+    per_video = cfg.get("images_dharmik", 18) if story.get("category") == "D" else cfg["images_per_video"]
+    shots = video.shots_per_scene([media_duration(a) for a in auds], per_video)  # fewer, but all checked
     log.info(f"  {sum(shots)} तस्वीरें ({n} scenes)")
     for i, (scene, aud, k) in enumerate(zip(script["scenes"], auds, shots), 1):
         log.info(f"  🎨 scene {i}/{n} ({k} shots)")

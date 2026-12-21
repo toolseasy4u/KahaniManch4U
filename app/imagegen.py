@@ -121,7 +121,7 @@ def generate(cfg, prompt, path, refs=(), w=W, h=H, log=None, salt=""):
 
 # ---------- AI check of gods' pictures (dharmik videos) ----------
 DEITIES = {"shiv", "parvati", "ganesh", "kartikeya", "krishna", "krishna_raja", "hanuman", "ram", "sita",
-           "lakshman", "vishnu", "lakshmi", "brahma", "saraswati", "durga", "narad", "balram", "radha"}
+           "lakshman", "vishnu", "lakshmi", "brahma", "saraswati", "durga", "narad", "balram", "radha", "chandra"}
 
 
 def _vision(cfg, image_path, question):
@@ -288,7 +288,7 @@ def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
     r = [refs[c] for c in ids if c in refs]
     if story.get("category") == "D":  # every picture of a dharmik video is checked, also those without a listed god
         # Without a listed character the scene may still show villagers etc., so only elephant/body mistakes count.
-        if not generate_checked(cfg, prompt, path, r, ids, cast, log, tries=3, 
+        if not generate_checked(cfg, prompt, path, r, ids, cast, log, tries=cfg.get("dharmik_tries", 6), 
                                 guest=(story.get("guest") if "guest" in ids else not ids)):
             _safe_picture(scene, path, story, cfg, cast, refs, log)
     else:

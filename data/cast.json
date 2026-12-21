@@ -209,7 +209,7 @@
     "chandra": {
       "name": "Chandra Dev",
       "hindi": "चंद्र देव",
-      "look": "friendly young moon spirit with a glowing pearly-white round face, silver-white clothes, sitting on a big shining crescent moon",
+      "look": "Chandra Dev, the moon god, a MAN (male, never a woman): a calm handsome young man with glowing pearly-white skin, short black hair, a silver crown with a crescent moon on top, white silk dhoti and white upper cloth, pearl necklaces, a soft silver moonlight glow around him; he floats in the night sky next to a big shining full moon",
       "voice_note": "proud at first, later sorry and kind",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -524,5 +524,5 @@
       }
     }
   },
-  "art_style_dharmik": "Original Indian devotional storybook illustration for children, soft painterly 2D style, warm divine golden light, gentle colours, clean outlines, traditional Indian temple-art inspired details. Gods and goddesses are drawn with GROWN-UP ADULT body proportions (tall, mature, serene faces, normal-sized eyes) exactly as in traditional Hindu art — never as cute toddlers or chibi characters — unless the description says 'Bal' (child form). Calm, kind, respectful, graceful devotional poses. No text or letters in the image, 16:9 wide frame, nothing scary."
+  "art_style_dharmik": "Bright, fresh, modern 2D digital cartoon illustration for children, like a new high-quality Indian animated kids series: vivid saturated colours, clean crisp outlines, smooth shading, shiny highlights, sunny cheerful light, sharp and new looking (never faded, old, sepia, aged-paper or vintage painting). Gods and goddesses have GROWN-UP ADULT body proportions (tall, mature, serene faces) as in traditional Hindu iconography — never cute toddlers — unless the description says 'Bal' (child form). Respectful, graceful devotional poses with a soft golden glow. No text or letters, 16:9 wide frame, nothing scary."
 }

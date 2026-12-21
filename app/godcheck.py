@@ -22,7 +22,7 @@ TRAITS = {
     "lakshman": ("human", "other", "man"), "narad": ("human", "other", "man"), "sudama": ("human", "other", "man"),
     "shravan": ("human", "other", "man"), "hiranyakashipu": ("human", "other", "man"),
     "kartikeya": ("human", "other", "boy"), "prahlad": ("human", "other", "boy"), "dhruv": ("human", "other", "boy"),
-    "eklavya": ("human", "other", "boy"), "chandra": ("human", "other", None),
+    "eklavya": ("human", "other", "boy"), "chandra": ("human", "other", "man"),
 }  # surya (a face in the sky) and gilahari (a squirrel) are not human-like figures: not counted
 
 QUESTION = (

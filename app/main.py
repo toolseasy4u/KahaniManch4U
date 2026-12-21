@@ -397,6 +397,30 @@ if __name__ == "__main__":
         shorts.backfill_shorts(cfg, state, stories, log)
         save_state(state)
         sys.exit(0)
+    if cmd == "remake":  # python app/main.py remake s155 s156 [private]  — make these stories again and upload
+        import store
+        cfg, state, stories = load_config(), load_state(), load_stories()
+        by_id = {s["id"]: s for s in stories}
+        if "private" in a[1:]:
+            cfg["dharmik_privacy"] = "private"
+        for sid in [x for x in a[1:] if x in by_id]:
+            story = by_id[sid]
+            old = state["done"].pop(sid, None)
+            if old:
+                state.setdefault("replaced", {})[sid] = old
+            log.info(f"🔁 दोबारा बना रहे हैं: {sid} {story['title']}")
+            try:
+                folder, script, thumb = make_video(story, cfg)
+            except Exception as e:
+                log.info(f"❌ {sid} नहीं बना: {str(e)[:300]}")
+                if old:
+                    state["done"][sid] = old
+                save_state(state)
+                continue
+            stored = store.save_bundle(sid, folder, log) if not cfg["mock_mode"] else False
+            state["done"][sid] = publish(story, folder, script, thumb, cfg, state, log, stored=stored)
+            save_state(state)
+        sys.exit(0)
     if cmd == "oldreels":
         import shorts
         cfg, state, stories = load_config(), load_state(), load_stories()

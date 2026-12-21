@@ -13,6 +13,10 @@ on:
         description: "Kitne video line mein lagane hain (jaise 15). Roz free limit tak bante rahenge. 0 = normal"
         type: string
         default: "0"
+      remake:
+        description: "Ye kahaniyan dobara banao, jaise: s155 s156 private"
+        type: string
+        default: ""
       vision_test:
         description: "AI jaanch test (kuch nahi banta)"
         type: boolean
@@ -91,7 +95,9 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ inputs.vision_test }}" = "true" ]; then
+          if [ -n "${{ inputs.remake }}" ]; then
+            python app/main.py remake ${{ inputs.remake }}
+          elif [ "${{ inputs.vision_test }}" = "true" ]; then
             python app/imagegen.py check refs/krishna.png krishna || true
             python app/imagegen.py check refs/krishna.png shiv || true
             python app/imagegen.py selftest || true

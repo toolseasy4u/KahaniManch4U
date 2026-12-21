@@ -278,6 +278,17 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s155": {
+      "title": "गणेश जी की परिक्रमा",
+      "made": "2026-12-20",
+      "category": "D",
+      "video_id": "pZ0HkJiFS34",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "note": "record restored by hand 21 Dec (lost in a failed state push)"
     }
   },
   "last_success": 1797782442.0638096,

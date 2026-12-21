@@ -128,13 +128,13 @@ def _vision(cfg, image_path, question):
     """Ask Cloudflare's vision model about a picture. Returns the answer text (raises on API errors)."""
     import json as _json
     im = Image.open(image_path).convert("RGB")
-    im.thumbnail((640, 640))
+    im.thumbnail((1024, 1024))
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=85)
     data_url = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
     body = {"messages": [{"role": "user", "content": [
         {"type": "text", "text": question},
-        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 200, "temperature": 0}
+        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 900, "temperature": 0}
     r = requests.post(_url(cfg, cfg.get("vision_model", "@cf/meta/llama-4-scout-17b-16e-instruct")),
                       headers={"Authorization": f"Bearer {cfg['cf_api_token']}"}, json=body, timeout=120)
     if r.status_code != 200:
@@ -148,67 +148,44 @@ def _vision(cfg, image_path, question):
     return str(out or "")
 
 
-def check_deities(cfg, image_path, ids, cast, log=None):
-    """True if every god/goddess in `ids` looks like their description in cast.json (traditional features).
-    Fails open: if the check itself cannot run, the picture is accepted."""
-    import json as _json
-    import re as _re
-    gods = [c for c in ids if c in DEITIES and c in cast.get("characters", {})]
-    if not gods or not cfg.get("vision_check", True) or cfg.get("mock_mode"):
+def check_deities(cfg, image_path, ids, cast, log=None, guest=False):
+    """(ok, reason). Strict (godcheck.py): raises godcheck.CheckUnavailable when the picture cannot be checked."""
+    import godcheck
+    if not cfg.get("vision_check", True) or cfg.get("mock_mode"):
         return True, ""
-    desc = "\n".join(f"- {cast['characters'][g]['name']}: {cast['characters'][g]['look']}" for g in gods)
-    q = ("You check pictures for a Hindu devotional cartoon for children. The picture should show:\n" + desc + "\n"
-         "Answer ok=false ONLY for a BIG mistake: (1) a listed deity is missing or is clearly a different god; "
-         "(2) a grown-up god or goddess is drawn as a small child (only deities called 'Bal' may be children); "
-         "(3) a defining feature is missing: Ganesh's elephant head, Hanuman's monkey face, the blue skin of "
-         "Krishna/Shiv/Vishnu/Ram, or Shiv's crescent moon and snake. "
-         "IGNORE clothes, colour shades, ornaments, crowns, objects held, background and cartoon style. "
-         'Answer ONLY with JSON: {"ok": true or false, "problems": "short reason in English"}')
-    try:
-        ans = _vision(cfg, image_path, q)
-    except QuotaExceeded:
-        raise
-    except Exception as e:
-        if log:
-            log.info(f"  (AI जाँच नहीं चली, तस्वीर रख ली: {str(e)[:120]})")
-        return True, ""
-    m = _re.search(r"\{.*\}", ans, _re.S)
-    try:
-        js = _json.loads(m.group(0)) if m else {}
-    except Exception:
-        js = {}
-    if "ok" not in js:
-        ok = not _re.search(r'"?ok"?\s*:\s*false', ans, _re.I)
-        return ok, ans[:150]
-    return bool(js.get("ok")), str(js.get("problems", ""))[:200]
+
+    def ask(q):
+        try:
+            return retry(lambda: _vision(cfg, image_path, q), tries=2, log=log, what="AI check")
+        except QuotaExceeded:
+            raise
+        except Exception as e:
+            raise godcheck.CheckUnavailable(str(e)[:200])
+    return _with_quota_wait(lambda: godcheck.check(ask, ids, guest), cfg, log)
 
 
-def generate_checked(cfg, prompt, path, refs, ids, cast, log, tries=3, w=W, h=H):
-    """generate() + AI check for gods' looks; draws again (new seed) up to `tries` times."""
-    best = None
+def generate_checked(cfg, prompt, path, refs, ids, cast, log, tries=3, w=W, h=H, guest=False, salt=""):
+    """generate() + strict check, drawn again (new seed) up to `tries` times. A wrong picture is always deleted:
+    returns True with the picture at `path`, or False with no file there."""
+    path = Path(path)
+    draft = path.with_suffix(".draft.png")  # so a crash can never leave an unchecked picture at `path`
     for t in range(tries):
         generate(cfg, prompt if t == 0 else prompt + "\nIMPORTANT: draw each deity exactly with the traditional "
-                 "features in the description.", path, refs=refs, w=w, h=h, log=log, salt="" if t == 0 else f"v{t}")
-        ok, why = check_deities(cfg, path, ids, cast, log)
+                 "features in the description, each one only once.", draft, refs=refs, w=w, h=h, log=log,
+                 salt=f"{salt}v{t}" if t or salt else "")
+        try:
+            ok, why = check_deities(cfg, draft, ids, cast, log, guest)
+        except BaseException:
+            draft.unlink(missing_ok=True)
+            raise
         if ok:
-            if best is not None:
-                best.unlink(missing_ok=True)
+            draft.replace(path)
             if t and log:
                 log.info(f"  ✅ AI जाँच: {t + 1}वीं तस्वीर सही बनी")
             return True
+        draft.unlink(missing_ok=True)
         if log:
-            log.info(f"  🔍 AI जाँच: भगवान का रूप सही नहीं ({why}) — दोबारा बना रहे हैं")
-        if best is None:
-            best = Path(path).with_suffix(".first.png")
-            Path(path).replace(best)
-        else:
-            Path(path).unlink(missing_ok=True)
-    if best and best.exists() and not Path(path).exists():
-        best.replace(path)
-    elif best and best.exists():
-        best.unlink()
-    if log:
-        log.info("  ⚠️  AI जाँच: 3 बार में भी पूरा सही नहीं — पहली तस्वीर रखी")
+            log.info(f"  🔍 AI जाँच: तस्वीर गलत, हटा दी ({why})")
     return False
 
 
@@ -233,7 +210,9 @@ def ensure_character_refs(story, cfg, cast, folder, log):
             if cfg["mock_mode"]:
                 mock(path, 768, 768)
             elif story.get("category") == "D" and cid in DEITIES:
-                generate_checked(cfg, prompt, path, [], [cid], cast, log, tries=4, w=768, h=768)
+                if not generate_checked(cfg, prompt, path, [], [cid], cast, log, tries=4, w=768, h=768):
+                    log.info(f"  ⚠️  {name} का सही reference नहीं बना — इस बार बिना reference के बनाएँगे")
+                    continue
             else:
                 generate(cfg, prompt, path, w=768, h=768, log=log)
         out[cid] = path
@@ -262,6 +241,32 @@ SHOTS = [
 ]
 
 
+def _safe_picture(scene, path, story, cfg, cast, refs, log):
+    """No correct picture of this moment: one deity alone, else a correct picture already made for this scene, else
+    only the scenery. Never a wrong one."""
+    path = Path(path)
+    ids, look = scene["characters"], "\nThe background is simple and peaceful. Only this ONE character, nobody else."
+    earlier = [p for p in sorted(path.parent.glob(path.stem.split("_")[0] + "*.png")) if ".draft" not in p.name]
+    if earlier:
+        ImageOps.fit(Image.open(earlier[-1]).convert("RGB"), (W, H), Image.LANCZOS).save(path)
+        log.info("  ↩ इसी scene की सही तस्वीर दोबारा लगाई")
+        return
+    for cid in [c for c in ids if c != "guest"][:2]:
+        prompt = (f"{cast['art_style']}\nA calm, graceful portrait of ONE character: {describe([cid], cast, None)}. "
+                  f"Gentle smile, looking kindly at the viewer.{look}\nSetting: {story.get('world') or cast['world']}")
+        if generate_checked(cfg, prompt, path, [refs[cid]] if cid in refs else [], [cid], cast, log, tries=2,
+                            salt="solo"):
+            log.info(f"  ↩ सबको साथ सही नहीं बना — सिर्फ़ {cast['characters'][cid]['hindi']} की सही तस्वीर लगाई")
+            return
+    prompt = (f"{cast['art_style']}\nOnly the empty, beautiful scenery of this place with flowers and soft divine "
+              f"golden light. No people, no gods, no figures at all.\nSetting: {story.get('world') or cast['world']}")
+    for t in range(2):
+        if generate_checked(cfg, prompt, path, [], [], cast, log, tries=1, salt=f"view{t}"):
+            log.info("  ↩ सिर्फ़ जगह का दृश्य लगाया")
+            return
+    raise RuntimeError("इस scene की कोई सही तस्वीर नहीं बनी")
+
+
 def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
     if Path(path).exists():
         return
@@ -281,8 +286,11 @@ def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
               + f"\nCharacters: {describe(ids, cast, story.get('guest'))}."
               + f"\nSetting: {story.get('world') or cast['world']}")
     r = [refs[c] for c in ids if c in refs]
-    if story.get("category") == "D" and any(c in DEITIES for c in ids):
-        generate_checked(cfg, prompt, path, r, ids, cast, log, tries=2)
+    if story.get("category") == "D":  # every picture of a dharmik video is checked, also those without a listed god
+        # Without a listed character the scene may still show villagers etc., so only elephant/body mistakes count.
+        if not generate_checked(cfg, prompt, path, r, ids, cast, log, tries=3, 
+                                guest=(story.get("guest") if "guest" in ids else not ids)):
+            _safe_picture(scene, path, story, cfg, cast, refs, log)
     else:
         generate(cfg, prompt, path, refs=r, log=log)
 
@@ -300,7 +308,15 @@ def thumbnail(script, story, folder, cfg, cast, refs, log):
                   f"the top for a title. No text in the image. Idea: {script.get('thumbnail_prompt', story['plot'])}. "
                   f"Keep each character exactly like its reference image. "
                   f"Characters: {describe(ids, cast, story.get('guest'))}.")
-        generate(cfg, prompt, png, refs=[refs[c] for c in ids if c in refs], log=log)
+        r = [refs[c] for c in ids if c in refs]
+        if story.get("category") != "D":
+            generate(cfg, prompt, png, refs=r, log=log)
+        elif not generate_checked(cfg, prompt, png, r, ids, cast, log, tries=3, guest=story.get("guest")):
+            good = [p for p in sorted(Path(folder).glob("scene*.png")) if ".draft" not in p.name]
+            if not good:
+                raise RuntimeError("thumbnail की सही तस्वीर नहीं बनी")
+            log.info("  ↩ thumbnail में वीडियो की ही जाँची हुई तस्वीर लगाई")
+            Image.open(good[min(2, len(good) - 1)]).convert("RGB").save(png)
     im = Image.open(png).convert("RGB")
     _title(im, story["title"])
     im.save(jpg, quality=88, optimize=True)
@@ -338,6 +354,18 @@ def mock(path, w, h):
 if __name__ == "__main__":  # python app/imagegen.py check <image> <cast ids...>
     import sys
     from common import load_config, load_cast, get_logger
+    if sys.argv[1:] == ["selftest"]:  # frames of the wrong s155 video (21 Dec 2026): does the real AI catch them?
+        import json as _j
+        d, right = Path(__file__).resolve().parent.parent / "data" / "checktest", 0
+        tests = _j.loads((d / "list.json").read_text(encoding="utf-8"))
+        for name, ids, want in tests:
+            try:
+                ok, why = check_deities(load_config(), d / f"{name}.jpg", ids, load_cast(), get_logger())
+            except Exception as e:
+                ok, why = None, str(e)[:200]
+            right += ok is want
+            print("✅" if ok is want else "❌", name, "->", ok, why)
+        print(f"{right}/{len(tests)} सही")
     if len(sys.argv) > 3 and sys.argv[1] == "check":
         print(check_deities(load_config(), sys.argv[2], sys.argv[3:], load_cast(), get_logger()))
         print("raw:", _vision(load_config(), sys.argv[2], "Describe this picture in one sentence.")[:300])

@@ -94,6 +94,7 @@ jobs:
           if [ "${{ inputs.vision_test }}" = "true" ]; then
             python app/imagegen.py check refs/krishna.png krishna || true
             python app/imagegen.py check refs/krishna.png shiv || true
+            python app/imagegen.py selftest || true
           elif [ -n "${{ inputs.drama }}" ]; then
             python app/drama.py "${{ inputs.drama }}"
           elif [ "${{ inputs.old_reels }}" != "" ] && [ "${{ inputs.old_reels }}" != "0" ]; then

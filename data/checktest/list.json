@@ -1,0 +1,2 @@
+[["bad1",["parvati","ganesh","kartikeya"],false],["bad2",["shiv","ganesh","kartikeya"],false],["bad3",["ganesh","shiv","parvati"],false],["bad4",["parvati","ganesh","shiv"],false],["bad5",["shiv","parvati","ganesh"],false],["bad6",["ganesh","kartikeya","shiv","parvati"],false],
+["good1",["ganesh","kartikeya"],true],["good2",["parvati","ganesh","kartikeya"],true],["good3",["kartikeya"],true],["good4",["shiv","parvati","ganesh"],true]]

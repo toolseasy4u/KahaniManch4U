@@ -251,7 +251,7 @@ def backfill_reels(cfg, state, stories, log, limit=2):
     by_id = {s["id"]: s for s in stories}
     todo = [sid for sid, r in sorted(state.get("done", {}).items())
             if r.get("video_id") and r.get("stored") and r.get("privacy") == "public" and not r.get("ig_id")
-            and r.get("reel_tries", 0) < 3 and by_id.get(sid, {}).get("category") != "D"][:limit]
+            and r.get("reel_tries", 0) < 6 and by_id.get(sid, {}).get("category") != "D"][:limit]
     made = 0
     for sid in todo:
         rec = state["done"][sid]
@@ -266,7 +266,7 @@ def backfill_reels(cfg, state, stories, log, limit=2):
             res = meta.share(out, script, rec["video_id"], cfg, log, by_id.get(sid, {}).get("moral"), have=rec)
             rec.update(res)
             if not rec.get("ig_id"):
-                rec["reel_tries"] = rec.get("reel_tries", 0) + 1  # try again another day, at most 3 times
+                rec["reel_tries"] = rec.get("reel_tries", 0) + 1  # try again another day, at most 6 times (Instagram Reels API is flaky: ProcessingFailed / 2207076)
             made += bool(res)
         except Exception as e:
             rec["reel_tries"] = rec.get("reel_tries", 0) + 1

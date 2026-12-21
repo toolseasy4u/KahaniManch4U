@@ -56,7 +56,7 @@ DEFAULTS = {
         "D": "धार्मिक कहानियाँ",
     },
     "series_playlists": {"pari": "परी नगरी की जादुई कहानियाँ | KahaniManch4U"},  # own playlist instead of the Hariyali Van one
-    "dharmik_privacy": "public",    # owner 21 Dec: public (AI checks the gods' look first); "private" = wait in Studio   # dharmik videos wait in YouTube Studio until checked; set "public" to skip
+    "dharmik_privacy": "private",   # owner 21 Dec (evening): wait in YouTube Studio until he has checked the gods' pictures; no Short/Reel while private
 }
 
 

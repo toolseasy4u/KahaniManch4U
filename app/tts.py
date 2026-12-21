@@ -94,7 +94,14 @@ def _say(text, voice, rate, pitch, path, cfg, log):
     async def speak():
         await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(str(path))
 
-    retry(lambda: asyncio.run(speak()), log=log, what="voice")
+    try:
+        retry(lambda: asyncio.run(speak()), tries=6, wait=15, log=log, what="voice")
+    except Exception:
+        if voice == cfg.get("voice", "hi-IN-SwaraNeural") and rate == "+0%" and pitch == "+0Hz":
+            raise
+        log.info("  आवाज़ नहीं बनी — कहानी वाली सामान्य आवाज़ से बना रहे हैं")
+        retry(lambda: asyncio.run(edge_tts.Communicate(text, cfg.get("voice", "hi-IN-SwaraNeural")).save(str(path))),
+              tries=4, wait=30, log=log, what="voice (narrator)")
     if Path(path).stat().st_size < 1500:
         Path(path).unlink()
         raise RuntimeError("voice file empty")

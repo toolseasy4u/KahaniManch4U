@@ -207,11 +207,13 @@ def run(force=False, count=0):
         finish(story, record)
 
     # 2) new videos
+    skip = set()
     while not stop and made < want:
         # daily mix (settings "daily_mix", e.g. "SPD"): S = Hariyali Van, P = Pari Nagri series, D = dharmik
         # a festival story goes first when its festival is 0..festival_lead_days away (IST)
         lead = cfg.get("festival_lead_days", 2)
-        open_ids = {s["id"] for s in stories if s["id"] not in state["done"] and s["id"] not in pending}
+        open_ids = {s["id"] for s in stories if s["id"] not in state["done"] and s["id"] not in pending
+                    and s["id"] not in skip}
         fest = [s for s in stories if s.get("festival_date") and s["id"] in open_ids
                 and 0 <= (time.mktime(time.strptime(s["festival_date"], "%Y-%m-%d"))
                           - time.mktime(time.strptime(today, "%Y-%m-%d"))) / 86400 <= lead]
@@ -232,9 +234,18 @@ def run(force=False, count=0):
         try:
             folder, script, thumb = make_video(story, cfg)
         except QuotaExceeded as e:
-            log.info("⏸  Cloudflare की आज की फ्री limit खत्म — बाकी वीडियो कल सुबह अपने-आप बनेंगे।")
+            log.info("⏸  Cloudflare की फ्री limit खत्म — बाकी वीडियो अगले शाम वाले run में बनेंगे।")
             log.info(f"   Cloudflare ने कहा: {str(e)[:300]}")
             break
+        except Exception as e:  # one broken video (voice/picture service) must not stop the whole day
+            import traceback
+            log.info(f"❌ {story['id']} नहीं बना: {str(e)[:300]}")
+            log.info(traceback.format_exc()[-800:])
+            skip.add(story["id"])  # try it again in the next run, go on with the next story now
+            if len(skip) >= 2:
+                log.info("   दो वीडियो फेल — आज यहीं रोक रहे हैं ताकि Cloudflare की limit बर्बाद न हो।")
+                break
+            continue
         stored = False
         if not cfg["mock_mode"]:
             import store

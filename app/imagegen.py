@@ -3,6 +3,7 @@ FLUX.2 klein takes up to 4 reference pictures, which keeps the recurring charact
 import base64
 import hashlib
 import io
+import time
 import random
 from pathlib import Path
 
@@ -59,16 +60,62 @@ def _schnell(cfg, prompt, seed):
     return _decode(r)
 
 
+_waited = [0.0]  # minutes spent this run waiting for Cloudflare's free neurons to come back
+
+
+def _gentle(prompt):
+    """Softer wording for a prompt that Cloudflare's safety filter flagged (code 3030)."""
+    import re
+    soft = re.sub(r"\b(fight\w*|attack\w*|scar\w*|afraid|fear\w*|cry\w*|tears?|angry|anger|demon\w*|asura\w*|"
+                  r"serpent|snake|crocodile|fire|flames?|blood|weapon\w*|bow|arrow\w*|mace|sword|poison\w*|"
+                  r"stranger|dark\w*|night)\b", "", prompt, flags=re.I)
+    return "Cute, gentle, happy children's storybook illustration. " + soft
+
+
+def _with_quota_wait(fn, cfg, log):
+    """Cloudflare's free allocation behaves like a rolling 24 h window (20 Dec 2026: blocked at 19:11 IST,
+    fine at 21:00 IST after the previous evening's run). Wait a little for it to come back before giving up."""
+    while True:
+        try:
+            return fn()
+        except QuotaExceeded:
+            limit = cfg.get("quota_wait_minutes", 30)
+            if _waited[0] >= limit:
+                raise
+            if log:
+                log.info(f"  ⏳ Cloudflare limit अभी भरी है — 3 मिनट रुककर फिर कोशिश ({int(_waited[0])}/{limit} मिनट)")
+            time.sleep(180)
+            _waited[0] += 3
+
+
 def generate(cfg, prompt, path, refs=(), w=W, h=H, log=None):
     seed = int(hashlib.md5(str(path).encode()).hexdigest()[:7], 16)
+
+    def make():
+        try:
+            return retry(lambda: _klein(cfg, prompt, list(refs), w, h, seed), tries=2, log=log, what="image")
+        except QuotaExceeded:
+            raise
+        except Exception as e:
+            flagged = "3030" in str(e) or "flagged" in str(e)
+            if log:
+                log.info("  FLUX.2 नहीं चला, " + ("नरम शब्दों के साथ " if flagged else "") + "FLUX.1 schnell से बना रहे हैं")
+            return retry(lambda: _schnell(cfg, _gentle(prompt) if flagged else prompt, seed), log=log,
+                         what="image (fallback)")
     try:
-        raw = retry(lambda: _klein(cfg, prompt, list(refs), w, h, seed), tries=2, log=log, what="image")
+        raw = _with_quota_wait(make, cfg, log)
     except QuotaExceeded:
         raise
     except Exception:
+        # never lose the whole video for one picture: reuse the newest picture already made for this video
+        done = sorted((p for p in Path(path).parent.glob("*.png") if p != Path(path)), key=lambda p: p.stat().st_mtime)
+        if not done:
+            raise
         if log:
-            log.info("  FLUX.2 नहीं चला, FLUX.1 schnell से बना रहे हैं")
-        raw = retry(lambda: _schnell(cfg, prompt, seed), log=log, what="image (fallback)")
+            log.info(f"  ⚠️  ये तस्वीर नहीं बनी — पिछली तस्वीर दोबारा लगा रहे हैं ({done[-1].name})")
+        im = Image.open(done[-1]).convert("RGB")
+        ImageOps.fit(im, (w, h), Image.LANCZOS).save(path)
+        return
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     ImageOps.fit(im, (w, h), Image.LANCZOS).save(path)
 

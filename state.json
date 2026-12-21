@@ -316,15 +316,24 @@
       "made": "2026-12-21",
       "category": "D",
       "intro_s": 3.0,
-      "outro_s": 11.28,
-      "video_id": "tQMioNKtAv8",
-      "privacy": "deleted",
+      "outro_s": 11.27,
+      "video_id": "YDD-Xg6OkiY",
+      "privacy": "private",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true,
-      "short_id": "U9EZFtrKhg4",
-      "fb_reel_id": "2205731730330698",
-      "fb_story_id": "2741193926313707"
+      "stored": true
+    },
+    "s156": {
+      "title": "गणेश जी और चंदा मामा 🐘🌙 | किसी का मज़ाक मत उड़ाओ | धार्मिक कहानी",
+      "made": "2026-12-21",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "3sb4qMqUZIQ",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
     }
   },
   "last_success": 1797870691.1810334,
@@ -374,5 +383,22 @@
     }
   ],
   "last_compile": "2026-12-20",
-  "pending_upload": []
+  "pending_upload": [],
+  "replaced": {
+    "s155": {
+      "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
+      "made": "2026-12-21",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "tQMioNKtAv8",
+      "privacy": "deleted",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "U9EZFtrKhg4",
+      "fb_reel_id": "2205731730330698",
+      "fb_story_id": "2741193926313707"
+    }
+  }
 }

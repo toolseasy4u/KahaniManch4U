@@ -28,6 +28,8 @@ log = get_logger()
 
 def make_video(story, cfg):
     cast = load_cast()
+    if story.get("category") == "D" and cast.get("art_style_dharmik"):
+        cast = dict(cast, art_style=cast["art_style_dharmik"])  # gods as grown-ups, not cute toddlers (21 Dec)
     folder = OUTPUT / story["id"]
     folder.mkdir(exist_ok=True)
     log.info(f"📖 {story['id']}: {story['title']}")

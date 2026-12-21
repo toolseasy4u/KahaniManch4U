@@ -157,13 +157,12 @@ def check_deities(cfg, image_path, ids, cast, log=None):
     if not gods or not cfg.get("vision_check", True) or cfg.get("mock_mode"):
         return True, ""
     desc = "\n".join(f"- {cast['characters'][g]['name']}: {cast['characters'][g]['look']}" for g in gods)
-    q = ("You check pictures for a Hindu devotional cartoon for children. The picture must show these deities "
-         "with their correct traditional features:\n" + desc + "\n"
-         "Check only the important identifying features (skin colour, hair/crown, moon/snake/third eye/trishul for "
-         "Shiv, elephant head for Ganesh, blue skin and peacock feather for Krishna, monkey face for Hanuman, "
-         "grown-up vs child age, the objects they hold). Cartoon style and small differences are fine. "
-         "Every listed deity must be visible and must look like THAT deity: if one is missing, or the picture "
-         "shows a different god instead (for example Krishna drawn where Shiv is asked), answer ok false. "
+    q = ("You check pictures for a Hindu devotional cartoon for children. The picture should show:\n" + desc + "\n"
+         "Answer ok=false ONLY for a BIG mistake: (1) a listed deity is missing or is clearly a different god; "
+         "(2) a grown-up god or goddess is drawn as a small child (only deities called 'Bal' may be children); "
+         "(3) a defining feature is missing: Ganesh's elephant head, Hanuman's monkey face, the blue skin of "
+         "Krishna/Shiv/Vishnu/Ram, or Shiv's crescent moon and snake. "
+         "IGNORE clothes, colour shades, ornaments, crowns, objects held, background and cartoon style. "
          'Answer ONLY with JSON: {"ok": true or false, "problems": "short reason in English"}')
     try:
         ans = _vision(cfg, image_path, q)

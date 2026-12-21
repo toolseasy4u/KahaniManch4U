@@ -162,7 +162,8 @@ def check_deities(cfg, image_path, ids, cast, log=None):
          "Check only the important identifying features (skin colour, hair/crown, moon/snake/third eye/trishul for "
          "Shiv, elephant head for Ganesh, blue skin and peacock feather for Krishna, monkey face for Hanuman, "
          "grown-up vs child age, the objects they hold). Cartoon style and small differences are fine. "
-         "If a deity is not visible in the picture at all, that is fine too. "
+         "Every listed deity must be visible and must look like THAT deity: if one is missing, or the picture "
+         "shows a different god instead (for example Krishna drawn where Shiv is asked), answer ok false. "
          'Answer ONLY with JSON: {"ok": true or false, "problems": "short reason in English"}')
     try:
         ans = _vision(cfg, image_path, q)

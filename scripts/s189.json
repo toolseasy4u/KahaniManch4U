@@ -1,0 +1,130 @@
+{
+  "title": "सितारों की सफ़ाई",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! चलो आज चलते हैं बादलों के ऊपर, परी नगरी में! यहाँ रात को तारे इतने पास होते हैं कि लगता है, हाथ बढ़ाओ और छू लो। हर रात चंदा परी अपनी मशरूम वाली खिड़की से तारे गिनती है, एक, दो, तीन... पर आज कुछ गड़बड़ है!",
+      "image_prompt": "Wide night view of Pari Nagri on soft pink-and-white clouds: glowing mushroom-shaped cottages, rainbow bridges, glowing moon-flower gardens, a deep-blue sky full of stars that look oddly dull and patchy; Chanda Pari, a little fairy girl with puffy black pigtails, lavender sparkly frock and silver butterfly wings, peeking out of a round cottage window.",
+      "characters": [
+        "chanda"
+      ]
+    },
+    {
+      "narration": "चंदा परी ने आँखें मलीं। चंदा बोली, \"अरे! आज तारे इतने धुँधले क्यों हैं? जैसे किसी ने उन पर चादर डाल दी हो!\" तभी उसका नन्हा दोस्त जुगनू अपनी रोशनी जलाता हुआ आया, ब्लिंक-ब्लिंक! जुगनू ने चीं-चीं करके कहा, \"चंदा, चलो पास जाकर देखते हैं!\"",
+      "image_prompt": "Close-up at the cottage window: Chanda Pari rubbing her eyes with a puzzled face, her star wand in hand, and tiny round firefly Jugnu with a glowing green-yellow tail and red scarf zooming in beside her, excited.",
+      "characters": [
+        "chanda",
+        "jugnu"
+      ]
+    },
+    {
+      "narration": "पर तारों तक पहुँचें कैसे? तभी नीचे से तैरता हुआ आया मेघू बादल, उबासी लेता हुआ, \"हाऽऽ... इतनी रात को कौन जगा रहा है?\" चंदा ने हँसकर कहा, \"मेघू, हमें तारों तक ले चलो ना, प्लीज़!\" मेघू मुस्कुराया, \"बैठो मेरी पीठ पर, नरम-नरम गद्दे जैसी!\"",
+      "image_prompt": "Meghu Badal, a fluffy white cloud with a round sleepy face and rosy cheeks, floating up low like a cushion and yawning; Chanda Pari climbing onto his back with a big grin while Jugnu glows above them; starry night, side view.",
+      "characters": [
+        "meghu",
+        "chanda",
+        "jugnu"
+      ]
+    },
+    {
+      "narration": "तीनों धीरे-धीरे ऊपर तैरते गए। पास जाकर देखा तो... ये क्या? तारों पर चिपके थे टॉफ़ी के रैपर, खाली पैकेट और चिपचिपे कागज़! जुगनू ने नाक सिकोड़ी, \"छी-छी! ये तारे हैं या कचरे के डिब्बे?\" चंदा उदास होकर बोली, \"बेचारे तारे! इनकी चमक ही छिप गई।\"",
+      "image_prompt": "Close view in the night sky: several cute smiling stars covered with crumpled plain sweet wrappers and empty plain snack packets, looking sad; Chanda Pari on Meghu's back with a sad face and Jugnu wrinkling his nose; no labels or letters on any wrapper.",
+      "characters": [
+        "chanda",
+        "jugnu",
+        "meghu"
+      ]
+    },
+    {
+      "narration": "एक छोटा तारा टिमटिमाकर बोला, \"कल बादलों पर पिकनिक हुई थी। कुछ मेहमानों ने अपना कचरा वहीं छोड़ दिया, और हवा उसे उड़ाकर हम तक ले आई।\" मेघू ने सिर हिलाया, \"हाऽऽ... तभी कल रात मुझे भी कुछ चुभ रहा था!\" जुगनू ने अपनी रोशनी गुस्से में तेज़-धीमी की, ब्लिंक-ब्लिंक-ब्लिंक!",
+      "image_prompt": "A tiny cute star with a wrapper stuck on one point talking politely to the team, Meghu Badal nodding with a wrapper stuck on his fluffy side, Jugnu blinking his light fast; medium shot, deep blue night sky.",
+      "characters": [
+        "meghu",
+        "jugnu",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "चंदा ने अपनी छड़ी घुमाई। चंदा बोली, \"टिम-टिम! मैं जादू से सारा कचरा गायब कर दूँगी! कचरा-मचरा, फुर्र-फुर्र-फुर्र!\" छड़ी से सुनहरी चमक निकली... और सारे रैपर गायब होने की जगह तितलियों की तरह फड़फड़ाकर नाचने लगे! फर्र-फर्र, चारों तरफ़!",
+      "image_prompt": "Chanda Pari confidently waving her glowing star wand with golden sparkles bursting out, and all the plain wrappers fluttering up into the air like funny dancing paper butterflies instead of disappearing; playful comic moment, wide framing.",
+      "characters": [
+        "chanda"
+      ]
+    },
+    {
+      "narration": "एक रैपर उड़कर जुगनू के सिर पर चिपक गया। जुगनू चीं-चीं करके चिल्लाया, \"बचाओ! मैं तो चलती-फिरती टॉफ़ी बन गया!\" दूसरा पैकेट मेघू की नाक पर गिरा। मेघू को ज़ोर की छींक आई, आ... आ... आक्छीं! और ढेर सारी नन्ही बूँदें बरस पड़ीं। चंदा अपनी हँसी नहीं रोक पाई।",
+      "image_prompt": "Funny chaos in the sky: tiny Jugnu with a wrapper stuck on his head like a hat, Meghu Badal sneezing a cute spray of tiny raindrops, Chanda Pari giggling with a hand over her mouth, wrappers fluttering around; close comic framing.",
+      "characters": [
+        "jugnu",
+        "meghu",
+        "chanda"
+      ]
+    },
+    {
+      "narration": "फिर चंदा रुकी और सोचने लगी। चंदा बोली, \"जादू से कचरा बस इधर-उधर उड़ता है, कहीं जाता नहीं। हमें इसे सच में उठाना होगा, अपने हाथों से!\" जुगनू ने अपनी रोशनी तेज़ की, \"मैं अँधेरे कोनों में रोशनी दिखाऊँगा!\" मेघू बोला, \"और मैं बूँदों से चिपचिपे तारे धो दूँगा!\"",
+      "image_prompt": "Chanda Pari standing on Meghu's back with a thoughtful finger on her chin, then a bright idea face; Jugnu glowing brighter like a little lantern and Meghu puffing up proudly; team huddle, medium shot.",
+      "characters": [
+        "chanda",
+        "jugnu",
+        "meghu"
+      ]
+    },
+    {
+      "narration": "बस फिर क्या था! चंदा ने एक बड़ा-सा चाँदी का थैला निकाला। एक-एक रैपर उतारा, एक-एक पैकेट थैले में डाला। मेघू ने हल्की-हल्की फुहार से तारों को धोया, छप-छप-छप। जुगनू हर कोने में उड़-उड़कर रोशनी चमकाता, \"यहाँ एक और है! वहाँ भी!\"",
+      "image_prompt": "Teamwork scene: Chanda Pari picking wrappers off a star and putting them into a big shiny silver bag, Meghu Badal gently showering soft drops to wash a sticky star, Jugnu lighting up a dark corner to point at another wrapper; wide busy framing.",
+      "characters": [
+        "chanda",
+        "meghu",
+        "jugnu"
+      ]
+    },
+    {
+      "narration": "धीरे-धीरे एक तारा चमका, फिर दूसरा, फिर दस, फिर सौ! पूरा आसमान झिलमिल-झिलमिल करने लगा। तारों ने एक साथ गाना गाया, \"धन्यवाद, धन्यवाद, नन्हे सफ़ाई वाले दोस्तों!\" मेघू इतना खुश हुआ कि उसके पीछे एक छोटा-सा इंद्रधनुष निकल आया, रात में भी!",
+      "image_prompt": "Magical wide shot: the whole night sky sparkling with hundreds of clean shining stars with happy faces, a small soft rainbow glowing behind Meghu Badal, Chanda Pari and Jugnu cheering with arms and wings raised.",
+      "characters": [
+        "meghu",
+        "chanda",
+        "jugnu"
+      ]
+    },
+    {
+      "narration": "पर चंदा को एक बात और सूझी। चंदा बोली, \"अगर कल फिर कोई कचरा फेंक दे तो? चलो, हर बादल पर एक कूड़ेदान रखते हैं!\" इस बार चंदा ने छड़ी बहुत ध्यान से घुमाई। और हर बादल पर आ गए रंग-बिरंगे कूड़ेदान, गुलाबी, नीले, पीले, मुस्कुराते चेहरों वाले! जुगनू हँसा, \"वाह, ये तो सच में मुस्कुरा रहे हैं!\"",
+      "image_prompt": "Next morning on the cloud islands of Pari Nagri: cute rounded dustbins in pink, blue and yellow with friendly smiling faces appearing on every cloud with soft sparkles, Chanda Pari carefully waving her wand, Jugnu laughing beside her, bright pastel morning.",
+      "characters": [
+        "chanda",
+        "jugnu"
+      ]
+    },
+    {
+      "narration": "अगले दिन फिर पिकनिक हुई। इस बार सबने अपने रैपर मुस्कुराते कूड़ेदानों में डाले, और कूड़ेदान बोले, \"धन्यवाद! डकार!\" तो बच्चों, याद रखना: अपना कचरा हमेशा कूड़ेदान में डालो। पार्क हो, स्कूल हो या घर, कचरा कूड़ेदान में ही जाए, तब हमारी दुनिया तारों जैसी चमकेगी। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Cheerful closing shot on a sunny cloud picnic spot: little fairy visitors putting wrappers into a smiling dustbin that burps a tiny bubble, Chanda Pari, Jugnu and Meghu Badal waving goodbye toward the viewer, rainbow bridge behind.",
+      "characters": [
+        "chanda",
+        "jugnu",
+        "meghu"
+      ]
+    }
+  ],
+  "yt_title": "सितारों की सफ़ाई ⭐🧹 | परी नगरी | कचरा कूड़ेदान में डालो | हिंदी कहानी",
+  "yt_description": "एक रात परी नगरी के तारे अचानक धुँधले हो गए! चंदा परी, जुगनू और मेघू बादल ऊपर जाकर देखते हैं, तो तारों पर चिपके हैं रैपर और पैकेट! क्या चंदा का जादू तारों को फिर से चमका पाएगा?\n\nइस कहानी की सीख: अपना कचरा हमेशा कूड़ेदान में डालो। जहाँ भी जाओ, अपनी जगह साफ़ रखो।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #cleanliness #KahaniManch4U",
+  "yt_tags": [
+    "hindi kahani",
+    "हिंदी कहानी",
+    "परी की कहानी",
+    "pari ki kahani",
+    "fairy tales in hindi",
+    "जादुई कहानी",
+    "jadui kahani",
+    "सफ़ाई की कहानी",
+    "cleanliness story for kids",
+    "swachhta story",
+    "dustbin story",
+    "बच्चों की कहानी",
+    "moral stories for kids",
+    "hindi cartoon",
+    "pari nagri",
+    "chanda pari",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Little fairy Chanda Pari with lavender frock and silver wings peeling a wrapper off a cute smiling star, tiny firefly Jugnu glowing and fluffy cloud Meghu Badal smiling beside her, half the stars dull and half sparkling, magical night sky.",
+  "question": "बच्चों, बताओ, चंदा के जादू से कचरा गायब क्यों नहीं हुआ?"
+}

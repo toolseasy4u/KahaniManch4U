@@ -140,7 +140,7 @@ def main():
     out = Path("output") / f"explainer_{proj['id']}"
     out.mkdir(parents=True, exist_ok=True)
     voice = a.voice or proj.get("voice", "hi-IN-MadhurNeural")
-    tl = {"question": proj.get("question", ""), "title": proj.get("title", ""), "thumb_text": proj.get("thumb_text", ""), "scenes": []}
+    tl = {"topic": Path(a.project).name, "question": proj.get("question", ""), "title": proj.get("title", ""), "thumb_text": proj.get("thumb_text", ""), "scenes": []}
     captions, narr = [], []
     offset = 0.0
     for i, sc in enumerate(proj["scenes"]):

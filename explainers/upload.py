@@ -64,6 +64,8 @@ def main(out):
     except Exception as e:  # noqa: BLE001
         print(f"playlist failed: {str(e)[:200]}")
     (out / "uploaded.txt").write_text(f"https://youtu.be/{vid}\n")
+    if os.environ.get("MAKE_PUBLIC") == "true":
+        publish(vid)
 
 
 

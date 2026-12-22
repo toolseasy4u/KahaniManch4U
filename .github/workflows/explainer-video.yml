@@ -13,6 +13,10 @@ on:
         description: "YouTube pe PRIVATE upload karo (pehle video dekh lo, phir ise tick karke chalao)"
         type: boolean
         default: false
+      make_public:
+        description: "Upload ke baad seedha PUBLIC kar do"
+        type: boolean
+        default: false
       publish_video:
         description: "Sirf ye YouTube video PUBLIC karo (video id, jaise ACZGeUoxfPM) — kuch banta nahi"
         type: string
@@ -107,6 +111,7 @@ jobs:
       - name: Upload to YouTube (private)
         if: ${{ inputs.upload && inputs.publish_video == '' }}
         env:
+          MAKE_PUBLIC: ${{ inputs.make_public }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

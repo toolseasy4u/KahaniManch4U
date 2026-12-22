@@ -3,13 +3,13 @@ const {chromium}=require('playwright');const {spawn}=require('child_process');co
 const args=process.argv.slice(2);const tl=JSON.parse(fs.readFileSync(args[0],'utf8'));const out=args[1];fs.mkdirSync(out,{recursive:true});
 const fps=+(process.env.FPS||30);const only=process.env.ONLY?process.env.ONLY.split(',').map(Number):null;const probe=process.env.PROBE;
 const root=__dirname;
-const types={'.html':'text/html','.js':'text/javascript','.woff2':'font/woff2','.json':'application/json'};
-const srv=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)){r.writeHead(404);return r.end();}
+const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.woff2':'font/woff2','.json':'application/json'};
+const srv=http.createServer((q,r)=>{if(q.url.startsWith('/topic.html')){r.writeHead(200,{'Content-Type':'text/html'});return r.end(fs.readFileSync(path.join(root,'page.tpl'),'utf8').replace('TOPIC',tl.topic));}const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)||!fs.existsSync(f)){r.writeHead(404);return r.end();}
  r.writeHead(200,{'Content-Type':types[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r);}).listen(0);
 (async()=>{const port=srv.address().port;
 const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>{console.error('PAGE ERROR',e.message);process.exit(2);});
-await p.goto(`http://localhost:${port}/engine.html`);await p.waitForFunction('window.ready',null,{timeout:60000});
+await p.goto(`http://localhost:${port}/${tl.topic&&fs.existsSync(path.join(root,tl.topic,'scene.js'))?'topic.html':'engine.html'}`);await p.waitForFunction('window.ready',null,{timeout:60000});
 await p.evaluate(q=>window.QUESTION=q,tl.question||'');
 const draw=async(s,i,t)=>p.evaluate(([s,t,i,n])=>renderShot(s.shot,t,s.dur,s.cues,s.labels,s.chapter,i>0,i===n-1),[s,t,i,tl.scenes.length]);
 if(probe){ // PROBE="sceneIdx:t1,t2;sceneIdx:t"

@@ -13,9 +13,14 @@ on:
         description: "YouTube pe PRIVATE upload karo (pehle video dekh lo, phir ise tick karke chalao)"
         type: boolean
         default: false
+      from_run:
+        description: "Naya mat banao: is run number ka bana video 'explainer-videos' branch pe daal do (dekhne ke liye)"
+        type: string
+        default: ""
 
 permissions:
-  contents: read
+  contents: write   # puts the finished mp4 on the separate 'explainer-videos' branch (main is not touched)
+  actions: read     # fetch the video of an earlier run (from_run)
 
 concurrency:
   group: explainer-video
@@ -36,7 +41,17 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Get the video of an earlier run
+        if: ${{ inputs.from_run != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: explainer-${{ inputs.project }}
+          run-id: ${{ inputs.from_run }}
+          github-token: ${{ github.token }}
+          path: output
+
       - name: Install tools
+        if: ${{ inputs.from_run == '' }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
@@ -44,10 +59,11 @@ jobs:
           cd explainers && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
 
       - name: Make the 3D video (voice + render)
+        if: ${{ inputs.from_run == '' }}
         run: python explainers/build.py "explainers/${{ inputs.project }}"
 
       - name: Keep the video for 14 days (download from this run's page)
-        if: always()
+        if: ${{ always() && inputs.from_run == '' }}
         uses: actions/upload-artifact@v4
         with:
           name: explainer-${{ inputs.project }}
@@ -59,10 +75,28 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+      - name: Put the video on the 'explainer-videos' branch (to watch it)
+        if: ${{ success() }}
+        run: |
+          set -e
+          F=$(ls output/explainer_*/final.mp4 output/final.mp4 2>/dev/null | head -1)
+          D=$(dirname "$F")
+          mkdir -p /tmp/pub && cd /tmp/pub
+          git init -q && git config user.name "cartoon-bot" && git config user.email "cartoon-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git checkout -q --orphan explainer-videos
+          cp "$GITHUB_WORKSPACE/$F" "${{ inputs.project }}.mp4"
+          cp "$GITHUB_WORKSPACE/$D/thumbnail.jpg" "${{ inputs.project }}.jpg" 2>/dev/null || true
+          git add . && git commit -q -m "Explainer video: ${{ inputs.project }}"
+          git push -q -f origin explainer-videos
+
       - name: Upload to YouTube (private)
         if: ${{ inputs.upload }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python explainers/upload.py "output/explainer_${{ inputs.project }}"
+        run: |
+          pip install -q google-api-python-client google-auth
+          D=$(dirname $(ls output/explainer_*/final.mp4 output/final.mp4 2>/dev/null | head -1))
+          python explainers/upload.py "$D"

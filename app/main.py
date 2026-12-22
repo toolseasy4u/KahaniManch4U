@@ -432,8 +432,11 @@ if __name__ == "__main__":
     if cmd == "compile":
         import compile as comp
         cfg, state, stories = load_config(), load_state(), load_stories()
-        if comp.make(cfg, state, stories, log):
-            state["last_compile"] = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
+        try:
+            if comp.make(cfg, state, stories, log):
+                state["last_compile"] = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
+        except UploadLimit as e:
+            log.info(f"⏸  YouTube की आज की upload limit पूरी है — compilation बाद में बनेगा ({str(e)[:120]})")
         save_state(state)
         sys.exit(0)
     if cmd == "channel":

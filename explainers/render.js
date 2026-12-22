@@ -9,7 +9,7 @@ const srv=http.createServer((q,r)=>{if(q.url.startsWith('/topic.html')){r.writeH
 (async()=>{const port=srv.address().port;
 const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const p=await b.newPage({viewport:{width:1280,height:720}});p.on('pageerror',e=>{console.error('PAGE ERROR',e.message);process.exit(2);});
-await p.goto(`http://localhost:${port}/${tl.topic&&fs.existsSync(path.join(root,tl.topic,'scene.js'))?'topic.html':'engine.html'}`);await p.waitForFunction('window.ready',null,{timeout:60000});
+await p.goto(`http://localhost:${port}/${tl.topic&&fs.existsSync(path.join(root,tl.topic,'scene.js'))?'topic.html':'engine.html'}${(process.env.HQ||tl.hq)?'?hq=1'+(process.env.NOAO?'&noao=1':'')+(process.env.NOENV?'&noenv=1':''):''}`);await p.waitForFunction('window.ready',null,{timeout:60000});
 await p.evaluate(q=>window.QUESTION=q,tl.question||'');
 const draw=async(s,i,t)=>p.evaluate(([s,t,i,n])=>renderShot(s.shot,t,s.dur,s.cues,s.labels,s.chapter,i>0,i===n-1),[s,t,i,tl.scenes.length]);
 if(probe){ // PROBE="sceneIdx:t1,t2;sceneIdx:t"

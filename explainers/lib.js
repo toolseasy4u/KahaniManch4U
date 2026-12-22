@@ -1,6 +1,13 @@
 // Shared 3D explainer toolkit: renderer, camera, helpers, labels, overlays, kid character, room.
 import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {GTAOPass} from 'three/addons/postprocessing/GTAOPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 export {THREE};
+export const HQ=new URLSearchParams(location.search).has('hq');
 export const W=1280,H=720;
 export const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 renderer.setSize(W,H);renderer.setPixelRatio(1);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
@@ -12,6 +19,13 @@ export const hemi=new THREE.HemisphereLight('#fff6e0','#c79a6b',1.1);scene.add(h
 export const sun=new THREE.DirectionalLight('#ffffff',1.6);sun.position.set(3,6,4);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
 Object.assign(sun.shadow.camera,{left:-6,right:6,top:6,bottom:-6});scene.add(sun);
 export const fill=new THREE.DirectionalLight('#dbeafe',0.6);fill.position.set(-4,2,-2);scene.add(fill);
+let composer=null;
+if(HQ){sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=4;
+ const pm=new THREE.PMREMGenerator(renderer);if(!new URLSearchParams(location.search).has('noenv'))scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+ const rt=new THREE.WebGLRenderTarget(W,H,{type:THREE.HalfFloatType,samples:2});
+ composer=new EffectComposer(renderer,rt);composer.addPass(new RenderPass(scene,cam));
+ const ao=new GTAOPass(scene,cam,W,H);ao.updateGtaoMaterial({radius:.18,distanceExponent:1.5,thickness:1,scale:1,samples:12});ao.blendIntensity=.9;if(!new URLSearchParams(location.search).has('noao'))composer.addPass(ao);
+ composer.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),.42,.35,.93));composer.addPass(new OutputPass());}
 export const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,...o});
 export const B=(c,o={})=>new THREE.MeshBasicMaterial({color:c,...o});
 export const ss=(a,b,t)=>{if(b===a)return t>=a?1:0;const x=Math.min(1,Math.max(0,(t-a)/(b-a)));return x*x*(3-2*x);};
@@ -65,14 +79,15 @@ function lbl(i){while(pool.length<=i){const d=document.createElement('div');d.cl
 function proj(obj){const v=new THREE.Vector3();obj.getWorldPosition(v);const p=v.project(cam);return [(p.x+1)/2*W,(1-p.y)/2*H,p.z<1&&p.z>-1];}
 export function run(SH,reset){
  window.renderShot=(shot,t,d,cues,labels,chapter,fadeIn,fadeOut)=>{
-  hideOverlays();reset();SH[shot](t,d,cues||{});if(chapter)show('chap',chapter);scene.updateMatrixWorld(true);
+  hideOverlays();reset();SH[shot](t,d,cues||{});if(HQ){hemi.intensity*=.62;fill.intensity*=.7;}if(chapter)show('chap',chapter);scene.updateMatrixWorld(true);
   let n=0;for(const L of (labels||[])){if(t<L.t0||t>=L.t1)continue;const a=anchors[L.anchor];if(!a)continue;let vis=a.visible;a.traverseAncestors(p=>{if(p.visible===false)vis=false;});if(!vis)continue;
    const [x,y,ok]=proj(a);if(!ok)continue;const [el,ln,dot]=lbl(n++);const lx=Math.min(1190,Math.max(90,x+(L.dx||0))),ly=Math.min(650,Math.max(80,y+(L.dy||0)));
    const op=ss(L.t0,L.t0+.35,t)*(1-ss(L.t1-.3,L.t1,t));el.style.display='block';el.className='lbl'+(L.bad?' bad':'');el.textContent=L.text;el.style.left=lx+'px';el.style.top=ly+'px';el.style.opacity=op;
    for(const e of [ln,dot])e.style.display='block';ln.setAttribute('x1',x);ln.setAttribute('y1',y);ln.setAttribute('x2',lx);ln.setAttribute('y2',ly);ln.style.opacity=op;dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.style.opacity=op;}
   for(let i=n;i<pool.length;i++)pool[i].forEach(e=>e.style.display='none');
   document.getElementById('fade').style.opacity=Math.max(fadeIn?1-ss(0,.35,t):0,fadeOut?ss(d-.6,d,t):0);
-  renderer.render(scene,cam);};
+  if(composer)composer.render();else renderer.render(scene,cam);};
+ if(HQ)scene.traverse(o=>{const ms=o.material?(Array.isArray(o.material)?o.material:[o.material]):[];ms.forEach(m=>{if('envMapIntensity' in m)m.envMapIntensity=m.metalness>.5?.9:.3;});});
  document.fonts.load('700 40px B2','पंखा').then(()=>{window.ready=true;});
 }
 // standard outro overlay helper
@@ -80,3 +95,28 @@ export function outroOverlay(t,d,c,question){const q0=cueT(c,'q',d*.45),b0=cueT(
  if(t>=q0&&t<b0)show('qcard','<small>बच्चों, बताओ!</small>'+question,ss(q0,q0+.4,t));
  if(t>=b0)show('title','Knowledge for Kids',ss(b0,b0+.5,t));}
 export function titleOverlay(t,d,title,sub){show('title',title,1-ss(d-1.5,d-.6,t));if(sub)show('sub',sub,1-ss(d-1.5,d-.6,t));}
+
+// Chintu Chooha (channel mascot) as the science guide: grey mouse, pink ears, light-blue kurta, yellow button, red satchel, round glasses on head
+export function makeChintu(parent){const g=new THREE.Group();parent.add(g);
+ const fur=M('#9ca3af',{roughness:.8}),pink=M('#f9a8d4',{roughness:.6}),kurta=M('#7dd3fc',{roughness:.7});
+ const body=mesh(new THREE.CapsuleGeometry(.2,.22,8,20),kurta,g,[0,.42,0]);
+ mesh(new THREE.SphereGeometry(.028,12,12),M('#facc15',{metalness:.3}),g,[0,.5,.2]);
+ const head=new THREE.Group();head.position.set(0,.82,0);g.add(head);
+ mesh(new THREE.SphereGeometry(.2,32,24),fur,head,[0,0,0]);
+ const snout=mesh(new THREE.SphereGeometry(.11,24,16),fur,head,[0,-.04,.15]);snout.scale.set(1,.8,1.1);
+ mesh(new THREE.SphereGeometry(.035,16,12),pink,head,[0,-.02,.27]);
+ for(const s of [-1,1]){const ear=new THREE.Group();ear.position.set(.17*s,.15,-.02);ear.rotation.z=-.35*s;head.add(ear);
+  mesh(new THREE.CylinderGeometry(.13,.13,.03,28),fur,ear,[0,0,0],[Math.PI/2,0,0]);mesh(new THREE.CylinderGeometry(.095,.095,.032,28),pink,ear,[0,0,.004],[Math.PI/2,0,0]);
+  mesh(new THREE.SphereGeometry(.045,16,16),M('#ffffff'),head,[.075*s,.04,.16]);mesh(new THREE.SphereGeometry(.026,12,12),M('#111827',{roughness:.2}),head,[.078*s,.04,.2]);
+  mesh(new THREE.SphereGeometry(.008,8,8),M('#ffffff'),head,[.07*s,.055,.222]);
+  for(const k of [-1,0,1]){const w=mesh(new THREE.CylinderGeometry(.002,.002,.16,4),M('#374151'),head,[.11*s,-.05+k*.018,.21],[0,0,Math.PI/2+k*.15*s]);}
+  const gl=mesh(new THREE.TorusGeometry(.04,.007,8,20),M('#1f2937',{metalness:.5}),head,[.055*s,.17,.1],[-.9,0,0]);}
+ const mouth=mesh(new THREE.SphereGeometry(.035,16,12),M('#7f1d1d'),head,[0,-.1,.2]);mouth.scale.set(1,.25,.5);
+ const arms=[-1,1].map(s=>{const a=new THREE.Group();a.position.set(.2*s,.56,0);g.add(a);mesh(new THREE.CapsuleGeometry(.045,.16,6,10),kurta,a,[0,-.1,0]);mesh(new THREE.SphereGeometry(.045,12,12),fur,a,[0,-.21,0]);return a;});
+ for(const s of [-1,1]){mesh(new THREE.CapsuleGeometry(.05,.08,6,10),fur,g,[.09*s,.1,0]);const ft=mesh(new THREE.SphereGeometry(.06,12,10),pink,g,[.09*s,.03,.04]);ft.scale.set(1,.5,1.5);}
+ const strap=mesh(new THREE.TorusGeometry(.215,.012,6,32),M('#b91c1c'),g,[0,.45,0],[0,0,.75]);strap.scale.set(1,1.25,.7);
+ const bag=mesh(new THREE.BoxGeometry(.14,.12,.06),M('#dc2626',{roughness:.5}),g,[-.19,.28,.08],[0,.4,0]);
+ tube([[0,.25,-.18],[0,.15,-.35],[.1,.1,-.45],[.2,.18,-.5]],.012,pink,g,false,24);
+ g.userData.pose=(t,{talk=0,wave=0,point=0}={})=>{mouth.scale.y=.25+talk*(.6+.4*Math.sin(t*22))*.9;head.rotation.z=Math.sin(t*1.7)*.06;head.rotation.y=Math.sin(t*.9)*.12;
+  arms[1].rotation.set(point?-1.3:0,0,wave?2.7+Math.sin(t*9)*.3:(point?.3:.15));arms[0].rotation.set(0,0,-.15);body.scale.y=1+Math.sin(t*3)*.015;};
+ return g;}

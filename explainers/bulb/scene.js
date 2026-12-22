@@ -1,4 +1,4 @@
-import {THREE,scene,cam,hemi,sun,fill,M,B,ss,lerp,rnd,anchors,V,mesh,anchor,tube,setCam,orbit,cueT,camPath,show,bg,particles,setP,makeKid,makeRoom,run,outroOverlay,titleOverlay} from '../lib.js';
+import {THREE,scene,cam,hemi,sun,fill,M,B,ss,lerp,rnd,anchors,V,mesh,anchor,tube,setCam,orbit,cueT,camPath,show,bg,particles,setP,makeKid,makeRoom,run,outroOverlay,titleOverlay,makeChintu,HQ} from '../lib.js';
 
 // ---------- bulb model ----------
 function makeBulb(parent,named){
@@ -60,6 +60,7 @@ const moon=mesh(new THREE.CircleGeometry(.12,24),B('#fef9c3'),room,[2.05,2.15,-2
 for(const [w,h] of [[1.5,.08],[.08,1.1]])mesh(new THREE.BoxGeometry(w,h,.04),M('#7c4a1e'),room,[1.7,1.9,-2.97]);
 mesh(new THREE.BoxGeometry(1.2,.45,.6),M('#f59e0b'),room,[-2.6,.22,-2.5]);
 mesh(new THREE.BoxGeometry(.9,.06,.5),M('#fde68a'),room,[1.4,.75,-1.6]);for(const x of [1.0,1.8])for(const z of [-1.8,-1.4])mesh(new THREE.BoxGeometry(.05,.72,.05),M('#92400e'),room,[x,.36,z]);
+const chintu=makeChintu(room);chintu.position.set(.55,0,-.6);chintu.rotation.y=-.35;chintu.scale.setScalar(1.25);
 const kid=makeKid(room,'#3b82f6');kid.position.set(-1.35,0,-2.25);kid.rotation.y=-2.6;
 
 // ---------- studio objects ----------
@@ -112,7 +113,7 @@ function reset(){
  big.g.position.set(0,0,0);big.g.scale.setScalar(1);big.g.rotation.set(0,0,0);
  airP.visible=false;heatP.visible=false;elec.visible=false;lever.rotation.z=0;
  domeMat.opacity=1;domeMat.emissiveIntensity=0;chips.forEach(c=>c.material.emissiveIntensity=0);ledLight.intensity=0;ledG.position.set(0,0,0);
- sw.rotation.x=.35;kid.userData.pose(0,{});
+ sw.rotation.x=.35;kid.userData.pose(0,{});chintu.visible=HQ;
 }
 function nightRoom(on){room.visible=true;bg(on?'#fef3c7':'#0f172a');
  hemi.intensity=on?1.0:.22;sun.intensity=on?.9:.05;fill.intensity=on?.5:.15;roomBulb.heat(on?1:0,.9);win.material.color.set(on?'#1e3a8a':'#1e293b');sw.rotation.x=on?-.35:.35;}
@@ -121,7 +122,7 @@ function heatRise(t,amt,cx,cy,spread){heatP.visible=amt>.01;heatP.userData.mat.o
   setP(heatP,i,x,on?y:-50,(rnd(i,3)-.5)*spread*.6,1-ph*.7);}heatP.instanceMatrix.needsUpdate=true;}
 
 const SH={};
-SH.intro=(t,d,c)=>{const p0=cueT(c,'press',d*.25);const on=t>=p0+.7;nightRoom(on);
+SH.intro=(t,d,c)=>{const p0=cueT(c,'press',d*.25);const on=t>=p0+.7;nightRoom(on);chintu.userData.pose(t,{talk:1,point:on?1:0});
  kid.userData.pose(t,{reach:ss(p0-.2,p0+.5,t)*(1-ss(p0+1.5,p0+2.2,t)),happy:on?1:.3});
  camPath(t,[[0,[.6,1.5,2.6],[-1.2,1.3,-2.6]],[p0+1.2,[.3,1.6,2.4],[-1.0,1.6,-2.2]],[d,[1.4,1.5,3.6],[-.3,1.9,-.8]]]);
  titleOverlay(t,d,'बल्ब कैसे जलता है?','3D में देखो बल्ब के अंदर');if(t<p0+1.5){document.getElementById('title').style.opacity=on?1-ss(d-1.5,d-.6,t):0;document.getElementById('sub').style.opacity=on?1-ss(d-1.5,d-.6,t):0;}};

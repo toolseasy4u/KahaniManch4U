@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "app"))
 import youtube  # noqa: E402
 
-PLAYLIST = "कैसे काम करता है? | 3D विज्ञान | KahaniManch4U"
+PLAYLIST = "Knowledge for Kids"
 
 
 def main(out):
@@ -54,7 +54,7 @@ def main(out):
                     pid = p["id"]
         if not pid:
             pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": PLAYLIST, "defaultLanguage": "hi",
-                "description": "बच्चों के लिए 3D में आसान विज्ञान — चीज़ें कैसे काम करती हैं।"},
+                "description": "Knowledge for Kids — बच्चों के लिए 3D में आसान विज्ञान: चीज़ें कैसे काम करती हैं। KahaniManch4U"},
                 "status": {"privacyStatus": "public"}}).execute()["id"]
         yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {
             "kind": "youtube#video", "videoId": vid}}}).execute()

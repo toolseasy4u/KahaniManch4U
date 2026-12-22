@@ -13,6 +13,10 @@ on:
         description: "YouTube pe PRIVATE upload karo (pehle video dekh lo, phir ise tick karke chalao)"
         type: boolean
         default: false
+      publish_video:
+        description: "Sirf ye YouTube video PUBLIC karo (video id, jaise ACZGeUoxfPM) — kuch banta nahi"
+        type: string
+        default: ""
       from_run:
         description: "Naya mat banao: is run number ka bana video 'explainer-videos' branch pe daal do (dekhne ke liye)"
         type: string
@@ -41,8 +45,18 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Make a video public
+        if: ${{ inputs.publish_video != '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python explainers/upload.py --publish "${{ inputs.publish_video }}"
+
       - name: Get the video of an earlier run
-        if: ${{ inputs.from_run != '' }}
+        if: ${{ inputs.from_run != '' && inputs.publish_video == '' }}
         uses: actions/download-artifact@v4
         with:
           name: explainer-${{ inputs.project }}
@@ -51,7 +65,7 @@ jobs:
           path: output
 
       - name: Install tools
-        if: ${{ inputs.from_run == '' }}
+        if: ${{ inputs.from_run == '' && inputs.publish_video == '' }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
@@ -59,11 +73,11 @@ jobs:
           cd explainers && npm install --no-audit --no-fund && npx playwright install --with-deps chromium
 
       - name: Make the 3D video (voice + render)
-        if: ${{ inputs.from_run == '' }}
+        if: ${{ inputs.from_run == '' && inputs.publish_video == '' }}
         run: python explainers/build.py "explainers/${{ inputs.project }}"
 
       - name: Keep the video for 14 days (download from this run's page)
-        if: ${{ always() && inputs.from_run == '' }}
+        if: ${{ always() && inputs.from_run == '' && inputs.publish_video == '' }}
         uses: actions/upload-artifact@v4
         with:
           name: explainer-${{ inputs.project }}
@@ -76,7 +90,7 @@ jobs:
           retention-days: 14
 
       - name: Put the video on the 'explainer-videos' branch (to watch it)
-        if: ${{ success() }}
+        if: ${{ success() && inputs.publish_video == '' }}
         run: |
           set -e
           F=$(ls output/explainer_*/final.mp4 output/final.mp4 2>/dev/null | head -1)
@@ -91,7 +105,7 @@ jobs:
           git push -q -f origin explainer-videos
 
       - name: Upload to YouTube (private)
-        if: ${{ inputs.upload }}
+        if: ${{ inputs.upload && inputs.publish_video == '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

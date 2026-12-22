@@ -56,6 +56,8 @@ def main(out):
             pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": PLAYLIST, "defaultLanguage": "hi",
                 "description": "Knowledge for Kids — बच्चों के लिए 3D में आसान विज्ञान: चीज़ें कैसे काम करती हैं। KahaniManch4U"},
                 "status": {"privacyStatus": "public"}}).execute()["id"]
+            import time
+            time.sleep(8)
         yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {
             "kind": "youtube#video", "videoId": vid}}}).execute()
         print("playlist ok")
@@ -64,5 +66,40 @@ def main(out):
     (out / "uploaded.txt").write_text(f"https://youtu.be/{vid}\n")
 
 
+
+
+def publish(video_id):
+    """Make an uploaded explainer PUBLIC and make sure it is in the playlist."""
+    cfg = {"yt_client_id": os.environ.get("YT_CLIENT_ID", ""), "yt_client_secret": os.environ.get("YT_CLIENT_SECRET", ""),
+           "yt_refresh_token": os.environ.get("YT_REFRESH_TOKEN", "")}
+    yt = youtube.service(cfg)
+    v = yt.videos().list(part="status", id=video_id).execute()["items"][0]
+    st = v["status"]
+    st["privacyStatus"] = "public"
+    r = yt.videos().update(part="status", body={"id": video_id, "status": {
+        "privacyStatus": "public", "selfDeclaredMadeForKids": True, "embeddable": True,
+        "license": st.get("license", "youtube")}}).execute()
+    print("privacy now:", r["status"]["privacyStatus"])
+    pid = None
+    for p in yt.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", []):
+        if p["snippet"]["title"] == PLAYLIST:
+            pid = p["id"]
+    if not pid:
+        print("playlist not found")
+        return
+    items = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50).execute().get("items", [])
+    if any(i["snippet"]["resourceId"].get("videoId") == video_id for i in items):
+        print("already in playlist", PLAYLIST)
+    else:
+        import time
+        time.sleep(3)
+        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {
+            "kind": "youtube#video", "videoId": video_id}}}).execute()
+        print("added to playlist", PLAYLIST)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if sys.argv[1] == "--publish":
+        publish(sys.argv[2])
+    else:
+        main(sys.argv[1])

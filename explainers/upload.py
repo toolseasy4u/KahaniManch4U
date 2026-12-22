@@ -65,7 +65,7 @@ def main(out):
         print(f"playlist failed: {str(e)[:200]}")
     (out / "uploaded.txt").write_text(f"https://youtu.be/{vid}\n")
     if os.environ.get("MAKE_PUBLIC") == "true":
-        publish(vid)
+        (out / "privacy.txt").write_text(publish(vid) or "private")
 
 
 
@@ -82,13 +82,14 @@ def publish(video_id):
         "privacyStatus": "public", "selfDeclaredMadeForKids": True, "embeddable": True,
         "license": st.get("license", "youtube")}}).execute()
     print("privacy now:", r["status"]["privacyStatus"])
+    return r["status"]["privacyStatus"]
     pid = None
     for p in yt.playlists().list(part="snippet", mine=True, maxResults=50).execute().get("items", []):
         if p["snippet"]["title"] == PLAYLIST:
             pid = p["id"]
     if not pid:
         print("playlist not found")
-        return
+        return r["status"]["privacyStatus"]
     items = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50).execute().get("items", [])
     if any(i["snippet"]["resourceId"].get("videoId") == video_id for i in items):
         print("already in playlist", PLAYLIST)
@@ -98,6 +99,7 @@ def publish(video_id):
         yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {
             "kind": "youtube#video", "videoId": video_id}}}).execute()
         print("added to playlist", PLAYLIST)
+    return r["status"]["privacyStatus"]
 
 
 if __name__ == "__main__":

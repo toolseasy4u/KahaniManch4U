@@ -63,7 +63,8 @@
       "fb_reel_id": "2361446974694134",
       "fb_story_id": "4713160802252821",
       "reel_tries": 3,
-      "ig_story_id": "18174768535485464"
+      "ig_story_id": "18174768535485464",
+      "ig_id": "18242790778321393"
     },
     "s005": {
       "title": "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी",
@@ -95,7 +96,7 @@
       "fb_reel_id": "1719708829499994",
       "ig_story_id": "17971408326237858",
       "fb_story_id": "1201772528856611",
-      "reel_tries": 2
+      "reel_tries": 3
     },
     "s007": {
       "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
@@ -129,7 +130,12 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true,
+      "short_id": "lBp_X07c1P8",
+      "fb_reel_id": "1115856124822273",
+      "ig_story_id": "18124953601969200",
+      "fb_story_id": "1792120028552049"
     },
     "s009": {
       "title": "नदी पार का पुल 🌉 | मिलकर काम करने की सीख | हिंदी कहानी",
@@ -186,7 +192,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s011": {
       "title": "गोलू का दाँत 🐘🦷 | रोज़ ब्रश करने की सीख | हिंदी कहानी",
@@ -232,7 +239,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s012": {
       "title": "चिंटू का पहला स्कूल दिन 🐭🎒 | नए दोस्त बनाओ | हिंदी कहानी",
@@ -277,7 +285,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s013": {
       "title": "रंगों वाली होली 🌸🎨 | फूलों से बने रंग | हिंदी कहानी",
@@ -321,7 +330,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s156": {
       "title": "गणेश जी और चंदा मामा 🐘🌙 | किसी का मज़ाक मत उड़ाओ | धार्मिक कहानी",
@@ -334,9 +344,65 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s014": {
+      "title": "दीयों की दिवाली 🪔✨ | पटाखों के बिना दिवाली | हिंदी कहानी",
+      "made": "2026-12-22",
+      "category": "N",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "1fDtEVRBixA",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "crMhnCGcu30",
+      "fb_reel_id": "1511616504501825",
+      "ig_id": "17990817905892288",
+      "ig_story_id": "18113787713643428",
+      "fb_story_id": "3947043278778421"
+    },
+    "s186": {
+      "title": "जादुई झील का सच 🪄 | परी नगरी | सच बोलना सबसे बड़ा जादू | हिंदी कहानी",
+      "made": "2026-12-22",
+      "category": "H",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "TruVWZHUFRQ",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "f_PqFaZ49qU",
+      "fb_reel_id": "1547513687197599",
+      "fb_story_id": "1725315005975892"
+    },
+    "s157": {
+      "title": "बाल हनुमान और सूरज 🐒☀️ | बड़ों की बात सुनो | धार्मिक कहानी",
+      "made": "2026-12-22",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "6jayRMmjC7Y",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s159": {
+      "title": "शबरी के बेर 🙏🍒 | प्यार से दी गई चीज़ सबसे कीमती | धार्मिक कहानी",
+      "made": "2026-12-22",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "1LyZyU2usrI",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
     }
   },
-  "last_success": 1797870691.1810334,
+  "last_success": 1797959989.7662857,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -351,8 +417,8 @@
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-21",
-    "n": 3
+    "date": "2026-12-22",
+    "n": 4
   },
   "compilations": [
     {
@@ -380,9 +446,23 @@
       "minutes": 28,
       "video_id": "QMG8CDXHMyk",
       "privacy": "public"
+    },
+    {
+      "ids": [
+        "s151",
+        "s152",
+        "s153",
+        "s154",
+        "s155"
+      ],
+      "made": "2026-12-22",
+      "minutes": 28,
+      "group": "D",
+      "video_id": "R8CWThQH6l8",
+      "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-20",
+  "last_compile": "2026-12-22",
   "pending_upload": [],
   "replaced": {
     "s155": {

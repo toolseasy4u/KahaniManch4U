@@ -80,6 +80,13 @@ jobs:
           github-token: ${{ github.token }}
           path: output/explainer_${{ steps.pick.outputs.p }}
 
+      - name: Tidy the downloaded files
+        if: ${{ steps.pick.outputs.p != '' && inputs.from_run != '' }}
+        run: |
+          P="${{ steps.pick.outputs.p }}"; F=$(find output -name final.mp4 | head -1); D=$(dirname "$F")
+          if [ "$D" != "output/explainer_$P" ]; then cp "$D"/* "output/explainer_$P"/; fi
+          ls -la "output/explainer_$P"
+
       - uses: actions/setup-node@v4
         if: ${{ steps.pick.outputs.p != '' && inputs.from_run == '' }}
         with:

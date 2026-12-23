@@ -1,0 +1,114 @@
+{
+  "title": "एकलव्य की लगन",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! बहुत पुराने समय की बात है। एक घने हरे जंगल में एक छोटा लड़का रहता था, जिसका नाम था एकलव्य। उसे पेड़, चिड़ियाँ और कल-कल बहती नदी बहुत पसंद थीं। पर सबसे ज़्यादा उसे पसंद था, तीर-कमान चलाना सीखना।",
+      "image_prompt": "Wide establishing shot of a lush green forest at morning with a small river, birds and tall trees, a young forest boy Eklavya with a feather headband walking happily holding a small bow, gentle devotional storybook style.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "एकलव्य ने सुना था कि गुरु द्रोणाचार्य सबसे अच्छे धनुष-गुरु हैं। वो बड़ी हिम्मत करके उनके आश्रम पहुँचा। एकलव्य ने हाथ जोड़कर कहा, \"गुरुदेव, क्या आप मुझे भी तीर चलाना सिखाएँगे?\" गुरु जी ने प्यार से कहा, \"बेटा, अभी मैं केवल राजमहल के बच्चों को ही सिखाता हूँ।\"",
+      "image_prompt": "Calm ashram courtyard in the morning: young Eklavya bowing with folded hands before Guru Dronacharya, a wise teacher with a white beard and saffron clothes, who answers kindly, trees and a small hut behind them.",
+      "characters": [
+        "eklavya",
+        "guest"
+      ]
+    },
+    {
+      "narration": "एकलव्य थोड़ा उदास हुआ, पर उसने हार नहीं मानी। जंगल लौटते हुए एकलव्य ने मन में कहा, \"कोई बात नहीं! मैं गुरु जी को अपने मन में गुरु मानूँगा, और खुद रोज़ मेहनत करूँगा।\" उसके कदम फिर से तेज़ हो गए, टप-टप-टप!",
+      "image_prompt": "Eklavya walking back along a forest path in soft afternoon light, first a little sad, then lifting his head with a determined hopeful smile, fallen leaves and sunbeams through the trees.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "एकलव्य नदी किनारे से गीली मिट्टी लाया। थप-थप, थप-थप! उसने बड़े ध्यान से गुरु द्रोणाचार्य जैसी एक छोटी-सी मूर्ति बनाई, दाढ़ी भी, चेहरे पर मुस्कान भी। फिर फूल चढ़ाकर एकलव्य ने हाथ जोड़कर कहा, \"प्रणाम गुरुदेव! आज से आप ही मेरे गुरु हैं।\"",
+      "image_prompt": "Close-up in a green forest clearing: Eklavya with muddy hands placing flowers before a small clay statue of a bearded teacher, then bowing with folded hands, gentle golden glow, morning light.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "फिर उसने एक पेड़ पर पत्तों का गोल निशाना बनाया और पहला तीर चलाया। सन्न्! तीर झाड़ियों में जा गिरा। दूसरा तीर, सन्न्! पेड़ के ऊपर से निकल गया। एकलव्य हँसकर बोला, \"अरे तीर जी, आपको निशाने का रास्ता नहीं पता क्या?\" एक चिड़िया भी चीं-चीं करके हँसी।",
+      "image_prompt": "Funny wide shot of the forest clearing: Eklavya pulling his small bow with an arrow flying far off into the bushes, a round leaf target on a tree untouched, a little bird on a branch looking amused, sunny morning.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "पर एकलव्य रुका नहीं। हर सुबह सूरज निकलते ही वो मूर्ति को प्रणाम करता, और फिर अभ्यास करता। बारिश हो, ठंडी हवा चले या धूप तेज़ हो। एकलव्य हर बार खुद से कहता, \"एक बार और! बस एक बार और!\" उसके हाथ थक जाते, पर मन नहीं थकता।",
+      "image_prompt": "Montage-style single illustration: Eklavya practising archery in gentle rain with a big leaf over his head, the clay statue nearby with flowers, puddles and soft grey morning light, his face focused and cheerful.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "दिन बीते, हफ़्ते बीते। धीरे-धीरे तीर निशाने के पास लगने लगे। फिर एक दिन, ठक! तीर सीधा निशाने के बीच में लगा। एकलव्य खुशी से उछल पड़ा, \"लगा! बीच में लगा!\" उसने दौड़कर मूर्ति के आगे सिर झुकाया, \"गुरुदेव, ये आपका आशीर्वाद है।\"",
+      "image_prompt": "Joyful medium shot: Eklavya jumping with arms raised in front of the leaf target with an arrow right in its centre, the clay statue with flowers in the foreground, bright sunny clearing.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "अब एकलव्य और अभ्यास करने लगा। वो पत्ते गिरने की आवाज़ सुनकर भी निशाना लगा लेता। एक दिन उसने ऊँची डाल पर लटके एक आम को तीर से छुआ, और आम टप्प से सीधा उसकी टोकरी में गिरा! एकलव्य मुस्कुराकर बोला, \"वाह, आज का नाश्ता तैयार!\"",
+      "image_prompt": "Low angle shot: Eklavya aiming upward at a ripe mango hanging on a high branch, the mango dropping neatly into a small basket at his feet, his face focused then smiling, late afternoon golden light.",
+      "characters": [
+        "eklavya"
+      ]
+    },
+    {
+      "narration": "एक सुबह जब एकलव्य ध्यान लगाकर अभ्यास कर रहा था, तभी एक छोटा कुत्ता दौड़ता हुआ आया, भौं-भौं-भौं! एकलव्य ने प्यार से कहा, \"अरे छोटू, थोड़ा शांत हो जाओ ना।\" फिर उसने बड़ी सावधानी से कुछ तीर चलाए, जो कुत्ते को बिना छुए उसके चारों ओर गोल घेरे में ज़मीन पर लग गए।",
+      "image_prompt": "Gentle scene in the clearing: a cute little dog standing in surprise in the middle of a neat circle of arrows stuck in the grass around it, not touching it at all, Eklavya lowering his bow with a calm kind smile.",
+      "characters": [
+        "eklavya",
+        "guest"
+      ]
+    },
+    {
+      "narration": "कुत्ता हैरान होकर चुप हो गया, पूँछ हिलाई और वापस दौड़ गया। पास ही गुरु द्रोणाचार्य अपने शिष्यों के साथ घूम रहे थे। कुत्ते को देखकर गुरु द्रोणाचार्य ने हैरान होकर कहा, \"ऐसा सधा हुआ निशाना? किसने लगाया? चलो, देखते हैं।\"",
+      "image_prompt": "Forest path scene: the little dog happily running back wagging its tail toward Guru Dronacharya in saffron clothes with a white beard, who looks surprised and curious, young students peeking behind him, morning light through trees.",
+      "characters": [
+        "guest"
+      ]
+    },
+    {
+      "narration": "गुरु जी जंगल के उस हिस्से में पहुँचे, जहाँ एकलव्य था। एकलव्य ने झुककर प्रणाम किया और कहा, \"गुरुदेव, मैं एकलव्य हूँ। आपकी इस मूर्ति को गुरु मानकर रोज़ अभ्यास करता हूँ।\" गुरु द्रोणाचार्य ने मूर्ति देखी और मुस्कुराकर बोले, \"बेटा, तुम्हारी लगन सच में अद्भुत है।\"",
+      "image_prompt": "Emotional wide shot in the clearing: Eklavya bowing respectfully with folded hands before Guru Dronacharya, who smiles warmly while looking at the small clay statue decorated with flowers, a soft golden glow around them.",
+      "characters": [
+        "eklavya",
+        "guest"
+      ]
+    },
+    {
+      "narration": "तो बच्चों, एकलव्य के पास कोई बड़ा स्कूल नहीं था, पर उसके पास थी सच्ची लगन और रोज़ का अभ्यास। याद रखना: लगन और रोज़ के अभ्यास से हुनर आता है। गलती हो जाए तो घबराओ मत, बस फिर से कोशिश करो, और अपने गुरुओं का सम्मान करो। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Closing shot at golden sunset: Eklavya standing proudly with his small bow beside the clay statue and the leaf target, smiling gently at the viewer, the green forest glowing warmly behind him.",
+      "characters": [
+        "eklavya"
+      ]
+    }
+  ],
+  "yt_title": "एकलव्य की लगन 🏹🙏 | रोज़ अभ्यास से हुनर | धार्मिक कहानी",
+  "yt_description": "एकलव्य को तीर चलाना सीखना था, पर उसके पास कोई गुरु नहीं था। तब उसने मिट्टी की मूर्ति को गुरु मानकर रोज़ अभ्यास किया — और फिर एक दिन गुरु द्रोणाचार्य भी हैरान रह गए!\n\nइस कहानी की सीख: लगन और रोज़ के अभ्यास से हुनर आता है।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #एकलव्य #eklavya #KahaniManch4U",
+  "yt_tags": [
+    "eklavya",
+    "एकलव्य",
+    "एकलव्य की कहानी",
+    "eklavya story in hindi",
+    "guru dronacharya",
+    "dharmik kahani",
+    "धार्मिक कहानी",
+    "bhakti kahani",
+    "hindi kahani",
+    "हिंदी कहानी",
+    "बच्चों की कहानी",
+    "mahabharat stories for kids",
+    "practice makes perfect",
+    "sanskar kahani",
+    "kids story hindi",
+    "KahaniManch4U"
+  ],
+  "thumbnail_prompt": "Young forest boy Eklavya with a feather headband and brown dhoti aiming a small bow, an arrow in the centre of a leaf target on a tree, a small clay statue of a bearded teacher with flowers beside him, sunbeams in a green forest, gentle devotional style.",
+  "question": "बच्चों, बताओ, एकलव्य का निशाना इतना अच्छा कैसे हो गया?"
+}

@@ -1,0 +1,28 @@
+name: Share a sample video
+# Copies final.mp4 from an earlier run's "video" artifact to the "samples" release, so it opens with one link.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id that made the sample"
+        required: true
+      name:
+        description: "File name, e.g. anim-s009.mp4"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  share:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Copy the video
+        run: |
+          gh run download "${{ inputs.run_id }}" -R "$GITHUB_REPOSITORY" -n video -D dl
+          f=$(find dl -name final.mp4 | head -1)
+          cp "$f" "${{ inputs.name }}"
+          gh release view samples -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create samples -R "$GITHUB_REPOSITORY" --title "Samples (not on YouTube)" --notes "Test videos only"
+          gh release upload samples "${{ inputs.name }}" -R "$GITHUB_REPOSITORY" --clobber

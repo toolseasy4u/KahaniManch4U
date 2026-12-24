@@ -40,6 +40,7 @@ DEFAULTS = {
     "images_per_video": 25,
     "vision_model": "@cf/meta/llama-4-scout-17b-16e-instruct",  # checks gods' pictures in dharmik videos
     "vision_check": True,
+    "vision_fallbacks": ["@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-3-12b-it"],
     "shorts": True,
     "branding": True,          # logo intro + question card + subscribe outro around each story
     "character_voices": True,  # dialogue in each character's own voice

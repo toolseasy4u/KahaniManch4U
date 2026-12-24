@@ -134,13 +134,25 @@ def _vision(cfg, image_path, question):
     data_url = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
     body = {"messages": [{"role": "user", "content": [
         {"type": "text", "text": question},
-        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 2000, "temperature": 0}
-    r = requests.post(_url(cfg, cfg.get("vision_model", "@cf/meta/llama-4-scout-17b-16e-instruct")),
-                      headers={"Authorization": f"Bearer {cfg['cf_api_token']}"}, json=body, timeout=240)  # slow vision answers timed out at 120 s (23 Dec, s158)
-    if r.status_code != 200:
+        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 1200, "temperature": 0}
+    import os
+    models = os.environ.get("KCS_VISION_MODELS", "").split(",") if os.environ.get("KCS_VISION_MODELS") else \
+        [cfg.get("vision_model", "@cf/meta/llama-4-scout-17b-16e-instruct")] + cfg.get("vision_fallbacks", [])
+    err = None
+    for m in [x for x in models if x]:  # Llama-4 Scout timed out again and again on 24 Dec -> try the next model
+        try:
+            r = requests.post(_url(cfg, m), headers={"Authorization": f"Bearer {cfg['cf_api_token']}"},
+                              json=body, timeout=180)
+        except requests.RequestException as e:
+            err = RuntimeError(f"vision {m}: {e}")
+            continue
+        if r.status_code == 200:
+            break
         if is_cf_quota_error(r.text):
             raise QuotaExceeded(r.text[:200])
-        raise RuntimeError(f"vision {r.status_code}: {r.text[:300]}")
+        err = RuntimeError(f"vision {r.status_code} {m.split('/')[-1]}: {r.text[:300]}")
+    else:
+        raise err or RuntimeError("vision: no model")
     res = r.json().get("result") or {}
     out = res.get("response")
     if isinstance(out, (dict, list)):

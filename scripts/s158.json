@@ -31,7 +31,7 @@
     },
     {
       "narration": "सभा में बैठे लोग आपस में फुसफुसाने लगे, खुस-फुस, खुस-फुस। एक दरबारी बोला, \"अरे, ये इतनी कीमती माला के साथ क्या कर रहे हैं?\" लक्ष्मण जी से रहा नहीं गया। लक्ष्मण जी ने हैरान होकर पूछा, \"हनुमान, तुम हर मोती में क्या ढूँढ रहे हो?\"",
-      "image_prompt": "Medium shot of the court: courtiers whispering behind their hands with puzzled faces; Lakshman, a young prince with golden crown, orange dhoti and a bow on his shoulder, stepping forward with a curious raised eyebrow toward Hanuman.",
+      "image_prompt": "Medium shot in the palace hall with marigold garlands and pillars: Lakshman, a young prince with golden crown, orange dhoti and a bow on his shoulder, stepping forward with a curious raised eyebrow toward Hanuman, who looks up holding pearls; no other people.",
       "characters": [
         "lakshman",
         "hanuman"
@@ -39,7 +39,7 @@
     },
     {
       "narration": "हनुमान जी ने बड़ी मासूमियत से कहा, \"लक्ष्मण भैया, मैं देख रहा हूँ कि इन मोतियों में मेरे प्रभु राम और माता सीता हैं या नहीं। जिस चीज़ में राम-सीता नहीं, वो मेरे लिए किस काम की?\" ये सुनकर पूरी सभा चुप हो गई।",
-      "image_prompt": "Hanuman looking up at Lakshman with innocent, sincere eyes, holding the pearls gently in cupped hands; the courtiers in the background suddenly quiet and thoughtful; warm golden hall light.",
+      "image_prompt": "Hanuman looking up at Lakshman with innocent, sincere eyes, holding the pearls gently in cupped hands; quiet empty palace hall with pillars and diyas behind them; warm golden hall light.",
       "characters": [
         "hanuman",
         "lakshman"
@@ -64,7 +64,7 @@
     },
     {
       "narration": "सभा में बैठे सब लोग हैरान रह गए। किसी ने हाथ जोड़ लिए, किसी की आँखों में खुशी के आँसू आ गए। लक्ष्मण जी ने भी हाथ जोड़कर कहा, \"हनुमान, तुम्हारे जैसा सच्चा भक्त कोई नहीं!\"",
-      "image_prompt": "Wide shot of the court bathed in soft golden light: courtiers folding their hands in wonder, some with happy tears; Lakshman with folded hands smiling at Hanuman.",
+      "image_prompt": "Medium shot of the palace hall bathed in soft golden light: Lakshman with folded hands smiling warmly at Hanuman, who stands humbly with hands on his chest; glowing diyas and floating petals; no other people.",
       "characters": [
         "lakshman",
         "hanuman"
@@ -90,7 +90,7 @@
     },
     {
       "narration": "फिर पूरी सभा ने मिलकर भजन गाया, सीता-राम, सीता-राम! ढोल बजे, मंजीरे बजे, छन-छन-छन! हनुमान जी सबसे आगे खुशी से झूम रहे थे, और भगवान राम, माता सीता और लक्ष्मण जी ताली बजाकर मुस्कुरा रहे थे।",
-      "image_prompt": "Joyful celebration in the palace: Hanuman dancing happily at the front with cymbals, courtiers playing drums; Ram, Sita and Lakshman clapping and smiling from their thrones; diyas and marigold garlands everywhere.",
+      "image_prompt": "Joyful celebration in the palace: Hanuman dancing happily at the front with small cymbals; Ram, Sita and Lakshman clapping and smiling from their thrones behind him; diyas and marigold garlands everywhere; no other people.",
       "characters": [
         "hanuman",
         "ram",

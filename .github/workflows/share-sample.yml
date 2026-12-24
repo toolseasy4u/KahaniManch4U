@@ -9,9 +9,16 @@ on:
       name:
         description: "File name, e.g. anim-s009.mp4"
         required: true
+      youtube_title:
+        description: "If set: also upload to YouTube as PRIVATE with this title (not in any playlist)"
+        required: false
+        default: ""
 permissions:
   contents: write
   actions: read
+concurrency:
+  group: make-video          # wait for the daily run (same YouTube account)
+  cancel-in-progress: false
 jobs:
   share:
     runs-on: ubuntu-latest
@@ -26,3 +33,33 @@ jobs:
           gh release view samples -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
             gh release create samples -R "$GITHUB_REPOSITORY" --title "Samples (not on YouTube)" --notes "Test videos only"
           gh release upload samples "${{ inputs.name }}" -R "$GITHUB_REPOSITORY" --clobber
+
+      - uses: actions/checkout@v4
+        if: inputs.youtube_title != ''
+        with:
+          path: repo
+      - uses: actions/setup-python@v5
+        if: inputs.youtube_title != ''
+        with:
+          python-version: "3.12"
+      - name: Upload to YouTube as private
+        if: inputs.youtube_title != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          TITLE: ${{ inputs.youtube_title }}
+          FILE: ${{ inputs.name }}
+        run: |
+          pip install -q -r repo/requirements.txt
+          thumb=$(find dl -name thumbnail.jpg | head -1)
+          cd repo/app && python - <<'PY'
+          import logging, os, sys
+          logging.basicConfig(level=logging.INFO, format="%(message)s")
+          from common import load_config
+          from youtube import upload
+          t = os.environ["TITLE"]
+          meta = {"yt_title": t, "yt_description": "Test video (private) - KahaniManch4U", "yt_tags": []}
+          upload(os.path.join("..", "..", os.environ["FILE"]), None, None, meta, load_config(), {},
+                 logging.getLogger(), (), privacy_status="private")
+          PY

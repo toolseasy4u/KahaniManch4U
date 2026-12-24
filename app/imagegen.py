@@ -136,7 +136,7 @@ def _vision(cfg, image_path, question):
         {"type": "text", "text": question},
         {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 2000, "temperature": 0}
     r = requests.post(_url(cfg, cfg.get("vision_model", "@cf/meta/llama-4-scout-17b-16e-instruct")),
-                      headers={"Authorization": f"Bearer {cfg['cf_api_token']}"}, json=body, timeout=120)
+                      headers={"Authorization": f"Bearer {cfg['cf_api_token']}"}, json=body, timeout=240)  # slow vision answers timed out at 120 s (23 Dec, s158)
     if r.status_code != 200:
         if is_cf_quota_error(r.text):
             raise QuotaExceeded(r.text[:200])
@@ -156,7 +156,7 @@ def check_deities(cfg, image_path, ids, cast, log=None, guest=False):
 
     def ask(q):
         try:
-            return retry(lambda: _vision(cfg, image_path, q), tries=2, log=log, what="AI check")
+            return retry(lambda: _vision(cfg, image_path, q), tries=3, log=log, what="AI check")
         except QuotaExceeded:
             raise
         except Exception as e:

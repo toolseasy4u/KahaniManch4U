@@ -1,0 +1,70 @@
+{
+  "title": "कान्हा और गौ माता",
+  "scenes": [
+    {
+      "narration": "नमस्ते बच्चों! बहुत पुराने समय की बात है। नीली यमुना नदी के किनारे बसा था प्यारा-सा गाँव गोकुल। वहाँ मिट्टी के घर थे, कदंब के पेड़ थे, और ढेर सारी गायें और बछड़े थे। और गोकुल के सबसे प्यारे ग्वाले थे, हमारे नन्हे कान्हा!",
+      "image_prompt": "Wide sunny morning view of Gokul village on the bank of the blue Yamuna river: mud houses, kadamb trees, clay butter pots hanging from ropes, many cows and calves; little Bal Krishna with soft blue skin, peacock feather and yellow dhoti standing among the cows smiling.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "सुबह-सुबह मैया यशोदा ने कान्हा के लिए माखन-रोटी की पोटली बाँधी। मैया यशोदा ने प्यार से कहा, \"कान्हा, आज गायों को चराने जा रहे हो। उनका पूरा ध्यान रखना, समझे?\" कान्हा ने ज़ोर से सिर हिलाया और हँसकर बोला, \"मैया, गायें तो मेरी सहेलियाँ हैं! मैं उनका सबसे अच्छा ध्यान रखूँगा।\"",
+      "image_prompt": "Courtyard of a mud house in soft morning light: kind mother Mata Yashoda in an orange saree with a green border, hair in a bun with white flowers, tying a small cloth bundle of food for little Krishna, who nods happily holding his flute.",
+      "characters": ["yashoda", "krishna"]
+    },
+    {
+      "narration": "कान्हा ने गायों को एक-एक करके नाम से पुकारा, \"गौरी, श्यामा, धौली, चलो!\" गायें गले की घंटियाँ बजाती चल पड़ीं, टन-टन, टन-टन! सबसे पीछे था एक नन्हा बछड़ा, जो उछलता-कूदता अपनी पूँछ के पीछे भाग रहा था। उसे देखकर कान्हा के दोस्त ग्वाल-बाल ज़ोर से हँस पड़े।",
+      "image_prompt": "Village lane leading to green meadows: little Krishna walking ahead calling the cows with a raised hand, cows with small bells walking behind him, a tiny playful calf chasing its own tail at the back, a few cowherd boys in simple dhotis laughing.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "सब हरे-भरे मैदान में पहुँचे। गायें मज़े से घास खाने लगीं, चर-चर, चर-चर। दोपहर की धूप तेज़ होने लगी। तभी कान्हा ने देखा, वो नन्हा बछड़ा एक पेड़ के नीचे बैठ गया था, उसकी आँखें थकी-थकी थीं और जीभ बाहर निकली थी।",
+      "image_prompt": "Wide meadow at bright noon: cows grazing on green grass, and under a kadamb tree a tiny calf lying down tired with droopy eyes; little Krishna turning his head toward it with a concerned face.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "कान्हा दौड़कर बछड़े के पास गया और उसके सिर पर हाथ फेरा। कान्हा ने प्यार से कहा, \"अरे मेरे नन्हे, तुझे प्यास लगी है ना? रुक, मैं अभी पानी लाता हूँ!\" वो अपना छोटा मिट्टी का लोटा लेकर यमुना की ओर भागा, धप-धप-धप!",
+      "image_prompt": "Close-up: little Krishna kneeling beside the tired calf, gently stroking its head with a caring smile, holding a small clay pot in his other hand; dappled shade under the tree.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "कान्हा ने यमुना से ठंडा-ठंडा पानी भरा और धीरे-धीरे बछड़े को पिलाया। गट-गट-गट! बछड़े ने सारा पानी पी लिया, फिर उठकर कान्हा का गाल चाट लिया। कान्हा खिलखिलाकर हँसा, \"अरे, गुदगुदी हो रही है!\" बछड़ा फिर से उछलने लगा, जैसे कह रहा हो, धन्यवाद कान्हा!",
+      "image_prompt": "Sweet medium shot on the river bank: little Krishna holding a clay pot as the calf drinks, then the calf licking Krishna's cheek while Krishna laughs with eyes closed; sparkling blue Yamuna behind them, soft golden glow.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "एक ग्वाला दोस्त, मनसुखा, हैरान होकर बोला, \"कान्हा, तू तो खेलना छोड़कर बछड़े के पीछे भागा!\" तब कान्हा मुस्कुराकर बोला, \"मनसुखा, गायें हमें दूध देती हैं, माखन देती हैं। पर वो बोल नहीं सकतीं। हमें खुद समझना होगा कि उन्हें क्या चाहिए।\"",
+      "image_prompt": "Group shot in the meadow: a cowherd boy in a simple dhoti with a turban looking surprised, little Krishna explaining with an open palm and a gentle smile, the happy calf beside them and cows grazing behind.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "फिर कान्हा ने घास का एक नरम गुच्छा बनाया और गायों की पीठ सहलाने लगा, सर्र-सर्र, सर्र-सर्र। गौरी गाय ने खुश होकर आँखें मूँद लीं। सारे ग्वाल-बाल भी घास के गुच्छे लेकर आ गए। कान्हा हँसकर बोला, \"देखो, गौरी को मालिश कितनी पसंद है!\"",
+      "image_prompt": "Cheerful wide shot: little Krishna gently brushing a white cow's back with a soft bundle of grass, the cow closing her eyes happily; several cowherd boys copying him, brushing other cows; afternoon sunshine and butterflies.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "धीरे-धीरे सूरज ढलने लगा और आसमान नारंगी हो गया। अब घर लौटने का समय था। पर गायें तो दूर-दूर तक फैली हुई थीं! कान्हा ने अपनी बाँसुरी निकाली और मीठी धुन बजाई, पी-पी-पीऽऽ! धुन पूरे मैदान में फैल गई।",
+      "image_prompt": "Beautiful sunset over the meadow with an orange sky: little Krishna standing on a small rock playing his bamboo flute with closed eyes and a peaceful smile, a soft golden glow around him; cows far away lifting their heads to listen.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "बाँसुरी की धुन सुनते ही सारी गायें घास छोड़कर कान्हा की ओर चल पड़ीं, टन-टन, टन-टन! नन्हा बछड़ा तो सबसे आगे दौड़कर आया। ग्वाल-बाल ताली बजाने लगे। सब मिलकर गाते-गाते, धूल उड़ाते हुए गोकुल की ओर चल पड़े।",
+      "image_prompt": "Wide golden-hour shot: cows walking together toward little Krishna, the tiny calf running in front, cowherd boys clapping and smiling, soft dust glowing in the sunset light, Gokul's mud houses visible far ahead.",
+      "characters": ["krishna"]
+    },
+    {
+      "narration": "गाँव के दरवाज़े पर मैया यशोदा इंतज़ार कर रही थीं। मैया यशोदा ने गायें गिनीं और मुस्कुराकर बोलीं, \"सब गायें सही-सलामत? और बछड़ा भी इतना खुश? वाह मेरे लाल!\" कान्हा ने मैया को सारी बात बताई। मैया यशोदा ने उसे गले लगा लिया और बोलीं, \"जो जानवरों से प्यार करे, वो सबसे प्यारा!\"",
+      "image_prompt": "Evening at the village gate with oil lamps glowing: Mata Yashoda hugging little Krishna with a proud loving smile, cows and the happy calf entering the village behind them, a calm twilight sky.",
+      "characters": ["yashoda", "krishna"]
+    },
+    {
+      "narration": "तो बच्चों, कान्हा ने हमें सिखाया कि पशु-पक्षियों से प्यार करो और उनकी सेवा करो। गली के कुत्ते को पानी दो, चिड़ियों के लिए दाना रखो, और किसी जानवर को कभी मत सताओ। वो बोल नहीं सकते, पर प्यार ज़रूर समझते हैं। जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+      "image_prompt": "Warm devotional closing scene at dusk in a Gokul courtyard: little Krishna sitting with the calf resting its head on his lap, birds pecking grains nearby, Mata Yashoda smiling behind, soft golden glow, everyone looking happily toward the viewer.",
+      "characters": ["krishna", "yashoda"]
+    }
+  ],
+  "yt_title": "कान्हा और गौ माता 🐄🪈 | पशुओं से प्यार करो | धार्मिक कहानी",
+  "yt_description": "नन्हे कान्हा गायों को चराने गए, और एक नन्हा बछड़ा प्यास से थक गया! कान्हा ने क्या किया? और शाम को बाँसुरी की धुन से सारी गायें कैसे घर लौट आईं?\n\nइस कहानी की सीख: पशु-पक्षियों से प्यार करो और उनकी सेवा करो।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #कान्हा #krishna #KahaniManch4U",
+  "yt_tags": ["krishna story", "कान्हा की कहानी", "bal krishna", "बाल कृष्ण", "gau mata", "गौ माता", "krishna and cows", "dharmik kahani", "धार्मिक कहानी", "bhakti kahani", "hindi kahani", "हिंदी कहानी", "बच्चों की कहानी", "love animals story", "sanskar kahani", "kids story hindi", "KahaniManch4U"],
+  "thumbnail_prompt": "Little Bal Krishna with soft blue skin, peacock feather and yellow dhoti hugging a happy tiny calf by the blue Yamuna river at sunset, cows around them, flute in his sash, soft golden glow.",
+  "question": "बच्चों, बताओ, कान्हा ने थके हुए बछड़े की मदद कैसे की? आप जानवरों की मदद कैसे करते हो?"
+}

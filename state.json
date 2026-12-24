@@ -96,7 +96,8 @@
       "fb_reel_id": "1719708829499994",
       "ig_story_id": "17971408326237858",
       "fb_story_id": "1201772528856611",
-      "reel_tries": 4
+      "reel_tries": 4,
+      "ig_id": "18445562026197535"
     },
     "s007": {
       "title": "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी",
@@ -112,7 +113,7 @@
       "fb_reel_id": "1540133184888240",
       "ig_story_id": "18154961008542416",
       "fb_story_id": "2092645244734105",
-      "reel_tries": 1
+      "reel_tries": 2
     },
     "s008": {
       "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
@@ -250,7 +251,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "jpwNd44zM5c",
+      "fb_reel_id": "1055811760147389",
+      "ig_story_id": "17918414556565923",
+      "fb_story_id": "1044970518662185"
     },
     "s012": {
       "title": "चिंटू का पहला स्कूल दिन 🐭🎒 | नए दोस्त बनाओ | हिंदी कहानी",
@@ -331,7 +336,8 @@
       "short_id": "ARgCpNoSsbg",
       "fb_reel_id": "1179901327962631",
       "ig_story_id": "17953335210367750",
-      "fb_story_id": "1805437460568419"
+      "fb_story_id": "1805437460568419",
+      "compiled": true
     },
     "s155": {
       "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
@@ -373,7 +379,8 @@
       "fb_reel_id": "1511616504501825",
       "ig_id": "17990817905892288",
       "ig_story_id": "18113787713643428",
-      "fb_story_id": "3947043278778421"
+      "fb_story_id": "3947043278778421",
+      "compiled": true
     },
     "s186": {
       "title": "जादुई झील का सच 🪄 | परी नगरी | सच बोलना सबसे बड़ा जादू | हिंदी कहानी",
@@ -388,7 +395,8 @@
       "stored": true,
       "short_id": "f_PqFaZ49qU",
       "fb_reel_id": "1547513687197599",
-      "fb_story_id": "1725315005975892"
+      "fb_story_id": "1725315005975892",
+      "compiled": true
     },
     "s157": {
       "title": "बाल हनुमान और सूरज 🐒☀️ | बड़ों की बात सुनो | धार्मिक कहानी",
@@ -427,7 +435,8 @@
       "stored": true,
       "short_id": "TkIuvTcSrIc",
       "fb_reel_id": "1049094877528552",
-      "fb_story_id": "1708115230708824"
+      "fb_story_id": "1708115230708824",
+      "compiled": true
     },
     "s187": {
       "title": "तितली रानी के रंग 🦋🌈 | परी नगरी | सच्चे दोस्त साथ देते हैं | हिंदी कहानी",
@@ -442,7 +451,8 @@
       "stored": true,
       "short_id": "uEZKed_ZOKQ",
       "fb_reel_id": "1175822562035159",
-      "fb_story_id": "1497513422517234"
+      "fb_story_id": "1497513422517234",
+      "compiled": true
     },
     "s160": {
       "title": "गिलहरी और राम सेतु 🐿️🙏 | कोई भी मदद छोटी नहीं होती | धार्मिक कहानी",
@@ -455,9 +465,64 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s015": {
+      "title": "भोलू ने सीखा लाइन में लगना 🐒🍦 | अपनी बारी का इंतज़ार | हिंदी कहानी",
+      "made": "2026-12-24",
+      "category": "H",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "X6oNM1qbO8c",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "6n2A7jHanvA",
+      "fb_reel_id": "1195369846688143",
+      "fb_story_id": "1211288281347433"
+    },
+    "s188": {
+      "title": "बब्बू का गुस्सा-गुब्बारा 🎈 | परी नगरी | गुस्सा आए तो गहरी साँस लो | हिंदी कहानी",
+      "made": "2026-12-24",
+      "category": "G",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "L_R85cRChIg",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "YU6cwsW5h7E",
+      "fb_reel_id": "1195471649650865",
+      "ig_story_id": "18123283892044909",
+      "fb_story_id": "2163627310988314"
+    },
+    "s161": {
+      "title": "भक्त प्रह्लाद 🙏🌈 | सच्चाई और विश्वास की जीत | धार्मिक कहानी",
+      "made": "2026-12-24",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "zlmda-3LrsA",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s162": {
+      "title": "ध्रुव तारा ⭐🙏 | मेहनत और धैर्य से सब मिलता है | धार्मिक कहानी",
+      "made": "2026-12-24",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "OKZZan2JtVY",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
     }
   },
-  "last_success": 1798042163.6867926,
+  "last_success": 1798133537.4575803,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -473,8 +538,8 @@
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-23",
-    "n": 2
+    "date": "2026-12-24",
+    "n": 4
   },
   "compilations": [
     {
@@ -530,9 +595,23 @@
       "group": "K",
       "video_id": "PQRBckOZI1A",
       "privacy": "public"
+    },
+    {
+      "ids": [
+        "s185",
+        "s014",
+        "s186",
+        "s165",
+        "s187"
+      ],
+      "made": "2026-12-24",
+      "minutes": 30,
+      "group": "K",
+      "video_id": "Ie4C_qkH5eE",
+      "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-23",
+  "last_compile": "2026-12-24",
   "pending_upload": [],
   "replaced": {
     "s155": {

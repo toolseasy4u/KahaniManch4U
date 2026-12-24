@@ -618,7 +618,9 @@
     }
   ],
   "last_compile": "2026-12-24",
-  "pending_upload": [],
+  "pending_upload": [
+    "s163"
+  ],
   "replaced": {
     "s155": {
       "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
@@ -644,5 +646,6 @@
       "thumb_ok": true,
       "stored": true
     }
-  }
+  },
+  "_last_thumb_ok": false
 }

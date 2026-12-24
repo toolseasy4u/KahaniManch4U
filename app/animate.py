@@ -24,7 +24,12 @@ _SESSION = None
 
 
 def _cv():
-    import cv2
+    try:
+        import cv2
+    except ImportError:  # only needed for animated videos, so not in requirements.txt
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "opencv-python-headless", "rembg",
+                        "onnxruntime"], check=True)
+        import cv2
     return cv2
 
 
@@ -43,6 +48,7 @@ def _session():
 def prepare(path):
     """-> dict(bg, fg (BGRA or None), anchor, night)"""
     cv2 = _cv()
+    _session()
     from PIL import Image
     from rembg import remove
     im = cv2.resize(cv2.imread(str(path), cv2.IMREAD_COLOR), (CW, CH), interpolation=cv2.INTER_CUBIC)

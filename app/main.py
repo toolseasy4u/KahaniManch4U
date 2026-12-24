@@ -422,7 +422,12 @@ if __name__ == "__main__":
                 save_state(state)
                 continue
             stored = store.save_bundle(sid, folder, log) if not cfg["mock_mode"] else False
-            state["done"][sid] = publish(story, folder, script, thumb, cfg, state, log, stored=stored)
+            try:
+                state["done"][sid] = publish(story, folder, script, thumb, cfg, state, log, stored=stored)
+            except UploadLimit as e:  # saved; the next daily run uploads it first
+                log.info(f"⏸  YouTube upload limit — {sid} अगले run में अपलोड होगा ({str(e)[:100]})")
+                if stored and sid not in state.setdefault("pending_upload", []):
+                    state["pending_upload"].append(sid)
             save_state(state)
         sys.exit(0)
     if cmd == "oldreels":

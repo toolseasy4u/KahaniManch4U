@@ -520,6 +520,12 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "s158": {
+      "title": "हनुमान जी की राम भक्ति",
+      "category": "D",
+      "privacy": "skipped",
+      "note": "owner 24 Dec: skip this story (AI check kept failing), make the next one"
     }
   },
   "last_success": 1798133537.4575803,

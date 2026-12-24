@@ -70,7 +70,7 @@ def parse(answer):
         try:
             js = json.loads(re.sub(r",\s*([\]}])", r"\1", cand))   # also forgive trailing commas
             figs = js["figures"]
-            if isinstance(figs, list) and figs and all(isinstance(f, dict) and "trunk" in f and "face" in f
+            if isinstance(figs, list) and all(isinstance(f, dict) and "trunk" in f and "face" in f
                                                        for f in figs):
                 js["_cut"] = cut
                 return js

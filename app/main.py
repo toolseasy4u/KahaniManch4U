@@ -293,6 +293,9 @@ def run(force=False, count=0):
 
 
 def preview(story_id):
+    if story_id.startswith("anim:"):  # sample with 2.5D animation (owner 24 Dec), not uploaded
+        story_id = story_id[5:]
+        os.environ["KCS_ANIMATE"] = "1"
     cfg = load_config()
     story = next(s for s in load_stories() if s["id"] == story_id)
     make_video(story, cfg)

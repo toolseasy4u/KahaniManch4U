@@ -1,4 +1,5 @@
 """Assemble scene images + narration into a 1080p video with gentle camera moves, music and captions."""
+import os
 import random
 import re
 from pathlib import Path
@@ -28,6 +29,9 @@ def scene_clip(i, images, audio, out):
     """One scene: its narration over one or more shots, each with a gentle camera move, crossfading."""
     if Path(out).exists():
         return media_duration(out)
+    if os.environ.get("KCS_ANIMATE"):  # 2.5D: characters breathe/sway on their own layer, sparkles, parallax
+        import animate
+        return animate.scene_clip(i, images, audio, out, LEAD, TAIL, XF)
     images = [images] if isinstance(images, (str, Path)) else list(images)
     dur = LEAD + media_duration(audio) + TAIL
     k = len(images)

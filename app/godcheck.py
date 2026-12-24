@@ -51,15 +51,31 @@ def _low(v):
     return str(v or "").strip().lower()
 
 
+def _candidates(answer):
+    text = re.sub(r"```(?:json)?", "", answer or "")
+    m = re.search(r"\{.*\}", text, re.S)
+    if m:
+        yield m.group(0), False
+    # cut off in the middle (too many figures for the answer length): keep the complete figures only
+    start = text.find("{")
+    if start >= 0:
+        body = text[start:]
+        for end in [i for i, c in enumerate(body) if c == "}"][::-1]:
+            yield body[:end + 1] + "]}", True
+            yield body[:end + 1], True
+
+
 def parse(answer):
-    m = re.search(r"\{.*\}", answer or "", re.S)
-    try:
-        js = json.loads(m.group(0))
-        figs = js["figures"]
-        if isinstance(figs, list) and all(isinstance(f, dict) and "trunk" in f and "face" in f for f in figs):
-            return js
-    except Exception:
-        pass
+    for cand, cut in _candidates(answer):
+        try:
+            js = json.loads(re.sub(r",\s*([\]}])", r"\1", cand))   # also forgive trailing commas
+            figs = js["figures"]
+            if isinstance(figs, list) and figs and all(isinstance(f, dict) and "trunk" in f and "face" in f
+                                                       for f in figs):
+                js["_cut"] = cut
+                return js
+        except Exception:
+            continue
     raise CheckUnavailable(f"AI जाँच का जवाब समझ नहीं आया: {str(answer)[:120]}")
 
 
@@ -142,6 +158,8 @@ def check(ask, ids, guest=False):
         except CheckUnavailable:
             js = parse(ask(q + "\nReturn valid JSON only, nothing else."))
         bad = problems(js, ids, guest)
+        if js.get("_cut"):  # answer was cut off: some figures were not checked -> never pass, draw again
+            bad = bad + ["AI answer was cut off"]
         if bad:
             return False, "; ".join(bad)
     return True, ""

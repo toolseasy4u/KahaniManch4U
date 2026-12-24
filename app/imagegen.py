@@ -134,7 +134,7 @@ def _vision(cfg, image_path, question):
     data_url = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
     body = {"messages": [{"role": "user", "content": [
         {"type": "text", "text": question},
-        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 1200, "temperature": 0}
+        {"type": "image_url", "image_url": {"url": data_url}}]}], "max_tokens": 2500, "temperature": 0}
     import os
     models = os.environ.get("KCS_VISION_MODELS", "").split(",") if os.environ.get("KCS_VISION_MODELS") else \
         [cfg.get("vision_model", "@cf/meta/llama-4-scout-17b-16e-instruct")] + cfg.get("vision_fallbacks", [])

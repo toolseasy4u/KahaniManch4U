@@ -115,7 +115,7 @@ jobs:
             output/explainer_${{ steps.pick.outputs.p }}/captions.srt
             output/explainer_${{ steps.pick.outputs.p }}/meta.json
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: 1   # free plan: 0.5 GB Actions storage
 
       - name: Put the video on the 'explainer-videos' branch (to watch it)
         if: ${{ success() && steps.pick.outputs.p != '' }}

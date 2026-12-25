@@ -137,7 +137,7 @@ jobs:
             output/*/script.json
             output/*/captions.srt
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 1   # free plan has only 0.5 GB Actions storage; videos are kept in the "videos" release
 
       - name: Save progress
         if: always()

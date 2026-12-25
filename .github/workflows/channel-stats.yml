@@ -36,4 +36,4 @@ jobs:
         with:
           name: channel-stats
           path: stats/stats.json
-          retention-days: 14
+          retention-days: 1   # free plan: 0.5 GB Actions storage

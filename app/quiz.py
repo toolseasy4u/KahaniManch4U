@@ -186,11 +186,13 @@ def _visual(v, w=1000, h=360):
             x0 = 40 + g * (bw + 40) + (w - (a * bw + (a + 1) * 40)) / 2 + 20
             c.set_source_rgb(1, 1, 1); c.set_line_width(5)
             c.rectangle(x0, 60, bw, 240); c.stroke()
-            cols_n = 2 if b > 2 else b
+            cols_n = b if b <= 2 else (2 if b <= 4 else 3)
+            rows = -(-b // cols_n)
+            cw, ch = bw / cols_n, 240 / rows
             for k in range(b):
-                cx = x0 + bw * (0.3 + 0.4 * (k % cols_n)) if cols_n > 1 else x0 + bw / 2
-                cy = 60 + 240 * (0.25 + 0.5 * (k // cols_n) / max(1, (b - 1) // cols_n))
-                _apple(c, cx, cy + 10, 34)
+                cx = x0 + cw * (k % cols_n + 0.5)
+                cy = 60 + ch * (k // cols_n + 0.5)
+                _apple(c, cx, cy + 8, min(34, cw * 0.33, ch * 0.33))
     elif kind == "shape":
         c.set_source_rgb(0.98, 0.82, 0.2)
         c.move_to(w / 2, 20); c.line_to(w / 2 + 200, h - 20); c.line_to(w / 2 - 200, h - 20); c.close_path()

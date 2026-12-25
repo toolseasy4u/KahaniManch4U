@@ -113,7 +113,8 @@
       "fb_reel_id": "1540133184888240",
       "ig_story_id": "18154961008542416",
       "fb_story_id": "2092645244734105",
-      "reel_tries": 2
+      "reel_tries": 2,
+      "ig_id": "18176424274471723"
     },
     "s008": {
       "title": "भोलू की शरारत 🐒 | अच्छा मज़ाक कैसा हो? | हिंदी कहानी",
@@ -125,7 +126,10 @@
       "thumb_ok": true,
       "stored": true,
       "short_id": "GbbldEL4ofo",
-      "compiled": true
+      "compiled": true,
+      "fb_reel_id": "2215542465831123",
+      "fb_story_id": "1533696342155500",
+      "reel_tries": 1
     },
     "s151": {
       "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
@@ -303,7 +307,10 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "B2nEhj_azek",
+      "fb_reel_id": "1646774176743987",
+      "fb_story_id": "1499310612386828"
     },
     "s013": {
       "title": "रंगों वाली होली 🌸🎨 | फूलों से बने रंग | हिंदी कहानी",
@@ -362,7 +369,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s014": {
       "title": "दीयों की दिवाली 🪔✨ | पटाखों के बिना दिवाली | हिंदी कहानी",
@@ -408,7 +416,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s159": {
       "title": "शबरी के बेर 🙏🍒 | प्यार से दी गई चीज़ सबसे कीमती | धार्मिक कहानी",
@@ -420,7 +429,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s165": {
       "title": "हरियाली वन का क्रिसमस पेड़ 🎄⭐ | क्रिसमस की कहानी | हिंदी कहानी",
@@ -464,7 +474,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s015": {
       "title": "भोलू ने सीखा लाइन में लगना 🐒🍦 | अपनी बारी का इंतज़ार | हिंदी कहानी",
@@ -507,7 +518,8 @@
       "privacy": "public",
       "playlists_ok": true,
       "thumb_ok": true,
-      "stored": true
+      "stored": true,
+      "compiled": true
     },
     "s162": {
       "title": "ध्रुव तारा ⭐🙏 | मेहनत और धैर्य से सब मिलता है | धार्मिक कहानी",
@@ -526,9 +538,45 @@
       "category": "D",
       "privacy": "skipped",
       "note": "owner 24 Dec: skip this story (AI check kept failing), make the next one"
+    },
+    "s163": {
+      "title": "श्रवण कुमार की सेवा 🙏🧺 | माता-पिता की सेवा | धार्मिक कहानी",
+      "made": "2026-12-25",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "ahCoADzv9Uk",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s164": {
+      "title": "एकलव्य की लगन 🏹🙏 | रोज़ अभ्यास से हुनर | धार्मिक कहानी",
+      "made": "2026-12-25",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "oRMcufBQ6Lw",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s212": {
+      "title": "कान्हा और गौ माता 🐄🪈 | पशुओं से प्यार करो | धार्मिक कहानी",
+      "made": "2026-12-25",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "JKAiIP4JRhs",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
     }
   },
-  "last_success": 1798133537.4575803,
+  "last_success": 1798214920.0447423,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -540,12 +588,13 @@
     "कहानियों का गुलदस्ता (लंबी वीडियो) | KahaniManch4U": "PLaGsCR3hn1uI",
     "परी नगरी की जादुई कहानियाँ | KahaniManch4U": "PLLJPkCCySosk",
     "दोस्ती और मदद की कहानियाँ | KahaniManch4U": "PLGljbYu0x16I",
-    "त्योहारों की कहानियाँ | KahaniManch4U": "PLJoZn9Z9RNks"
+    "त्योहारों की कहानियाँ | KahaniManch4U": "PLJoZn9Z9RNks",
+    "प्रोफ़ेसर बताओ | बच्चों का Quiz | KahaniManch4U": "PLSK0NVN1qgcU"
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-24",
-    "n": 4
+    "date": "2026-12-25",
+    "n": 3
   },
   "compilations": [
     {
@@ -615,12 +664,24 @@
       "group": "K",
       "video_id": "Ie4C_qkH5eE",
       "privacy": "public"
+    },
+    {
+      "ids": [
+        "s156",
+        "s157",
+        "s159",
+        "s160",
+        "s161"
+      ],
+      "made": "2026-12-25",
+      "minutes": 29,
+      "group": "D",
+      "video_id": "WfGttde7BHo",
+      "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-24",
-  "pending_upload": [
-    "s163"
-  ],
+  "last_compile": "2026-12-25",
+  "pending_upload": [],
   "replaced": {
     "s155": {
       "title": "गणेश जी की परिक्रमा 🐘🙏 | माता-पिता ही हमारी दुनिया | धार्मिक कहानी",
@@ -647,14 +708,19 @@
       "stored": true
     }
   },
-  "_last_thumb_ok": true,
   "quizzes": {
     "q1": {
       "video_id": "pBDtH3kTtY4",
       "privacy": "public",
       "title": "प्रोफ़ेसर बताओ 🎓 | 10 मज़ेदार सवाल | बच्चों का Maths और GK Quiz | KahaniManch4U",
       "made": "2026-12-25"
+    },
+    "q2": {
+      "video_id": "NK4O3mhSzrc",
+      "privacy": "public",
+      "title": "प्रोफ़ेसर बताओ 🎓 | आसान से मुश्किल 12 सवाल | बच्चों का Maths और GK Quiz | KahaniManch4U",
+      "made": "2026-12-25 21:45"
     }
   },
-  "last_quiz": "2026-12-24"
+  "last_quiz": "2026-12-25"
 }

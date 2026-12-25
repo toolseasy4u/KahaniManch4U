@@ -4,7 +4,7 @@ import random
 import re
 from pathlib import Path
 
-from common import MUSIC, media_duration, run_ffmpeg
+from common import MUSIC, ROOT, media_duration, run_ffmpeg
 
 FPS = 25
 LEAD = 0.3   # silence before each scene's narration
@@ -93,8 +93,20 @@ def assemble(clips, out, cfg, log, story=None):
     joined = folder / "joined.mp4"
     run_ffmpeg(["-f", "concat", "-safe", "0", "-i", listfile, "-c", "copy", joined])
     track = pick_music(story)
+    # Channel logo burned into the corner of every frame: YouTube's own branding watermark is never shown on
+    # "made for kids" videos (owner 25 Dec: "watermark nahi aa raha")
+    logo = ROOT / "assets" / "watermark.png"
+    burn = cfg.get("burn_logo", True) and logo.exists()
+    vlogo = (["-i", logo], "[2:v]scale=140:-1,format=rgba,colorchannelmixer=aa=0.85[lg];[0:v][lg]overlay=W-w-34:H-h-30[v];",
+             ["-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p"]) \
+        if burn else ([], "", ["-map", "0:v", "-c:v", "copy"])
     if not track:
-        joined.replace(out)
+        if burn:
+            run_ffmpeg(["-i", joined, "-i", joined, *vlogo[0], "-filter_complex", vlogo[1].rstrip(";"),
+                        "-map", "0:a", *vlogo[2], "-c:a", "copy", out])
+            joined.unlink(missing_ok=True)
+        else:
+            joined.replace(out)
         log.info("  (music/ फ़ोल्डर खाली है, बिना background music के वीडियो बना)")
         return
     total = media_duration(joined)
@@ -103,8 +115,8 @@ def assemble(clips, out, cfg, log, story=None):
           f"[1:a]volume={cfg['music_volume']},afade=t=in:st=0:d=2,afade=t=out:st={max(total - 4, 0):.2f}:d=4[m];"
           f"[m][key]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=500[md];"
           f"[nar][md]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]")
-    run_ffmpeg(["-i", joined, "-stream_loop", "-1", "-i", track, "-filter_complex", fc,
-                "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", out])
+    run_ffmpeg(["-i", joined, "-stream_loop", "-1", "-i", track, *vlogo[0], "-filter_complex", vlogo[1] + fc,
+                *vlogo[2], "-map", "[a]", "-c:a", "aac", "-b:a", "160k", "-shortest", out])
     joined.unlink(missing_ok=True)
     log.info(f"  background music: {track.relative_to(MUSIC)}")
 

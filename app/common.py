@@ -34,12 +34,13 @@ DEFAULTS = {
     "music_volume": 0.55,
     "scenes_min": 10,
     "scenes_max": 14,
-    "max_per_run": 4,
+    "max_per_run": 3,  # owner 25 Dec: Hariyali Van on hold, a daily quiz instead
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
-    "daily_mix": "SPDD",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
+    "daily_mix": "PDD",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
     "images_per_video": 25,
     "vision_model": "@cf/meta/llama-4-scout-17b-16e-instruct",  # checks gods' pictures in dharmik videos
     "vision_check": True,
+    "quiz_days": [0, 1, 2, 3, 4, 5, 6],  # 'प्रोफ़ेसर बताओ' every day (owner 25 Dec), Mon=0
     "vision_fallbacks": ["@cf/mistralai/mistral-small-3.1-24b-instruct"],  # gemma-3 deprecated (410)
     "shorts": True,
     "branding": True,          # logo intro + question card + subscribe outro around each story

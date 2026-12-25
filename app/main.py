@@ -226,7 +226,7 @@ def run(force=False, count=0):
                  "D": [s for s in regular if s.get("category") == "D"]}
         mix = cfg.get("daily_mix") or "S"
         first = mix[(done_today + made) % len(mix)]
-        pools = [group.get(first, [])] + [group[k] for k in "SPD" if k != first]  # falls back to the others
+        pools = [group.get(first, [])] + [group[k] for k in "SPD" if k != first and k in mix]  # others in the mix
         story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] in open_ids), None)
         if fest:
             log.info(f"🎉 त्योहार की कहानी: {story.get('festival')} ({story['festival_date']})")
@@ -274,8 +274,8 @@ def run(force=False, count=0):
             log.info(f"  Compilation नहीं बना: {str(e)[:200]}")
         save_state(state)
     ist_day = time.gmtime(time.time() + 5.5 * 3600).tm_wday
-    if made and ist_day in cfg.get("quiz_days", [2, 6]) and state.get("last_quiz") != today \
-            and not cfg["mock_mode"]:   # 'प्रोफ़ेसर बताओ' quiz on Wednesday and Sunday (owner 25 Dec)
+    if ist_day in cfg.get("quiz_days", [2, 6]) and state.get("last_quiz") != today \
+            and not cfg["mock_mode"]:   # 'प्रोफ़ेसर बताओ' quiz (owner 25 Dec: daily, in Hariyali Van's place)
         try:
             make_quiz(cfg, state, "public")
         except UploadLimit:

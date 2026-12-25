@@ -293,6 +293,17 @@ def run(force=False, count=0):
 
 
 def preview(story_id):
+    if story_id.startswith("quiz:"):  # 'प्रोफ़ेसर बताओ' quiz (owner 25 Dec): made and uploaded PRIVATE
+        import quiz
+        from youtube import upload
+        qid = story_id[5:]
+        cfg, state = load_config(), load_state()
+        out, thumb, q = quiz.make(qid, cfg, log)
+        vid = upload(out, thumb, None, q, cfg, state, log, (), privacy_status="private")[0]
+        state.setdefault("quizzes", {})[qid] = {"video_id": vid, "privacy": "private", "title": q["yt_title"],
+                                               "made": time.strftime("%Y-%m-%d")}
+        save_state(state)
+        return 0
     if story_id.startswith("anim:"):  # sample with 2.5D animation (owner 24 Dec), not uploaded
         story_id = story_id[5:]
         os.environ["KCS_ANIMATE"] = "1"

@@ -273,6 +273,16 @@ def run(force=False, count=0):
         except Exception as e:
             log.info(f"  Compilation नहीं बना: {str(e)[:200]}")
         save_state(state)
+    ist_day = time.gmtime(time.time() + 5.5 * 3600).tm_wday
+    if made and ist_day in cfg.get("quiz_days", [2, 6]) and state.get("last_quiz") != today \
+            and not cfg["mock_mode"]:   # 'प्रोफ़ेसर बताओ' quiz on Wednesday and Sunday (owner 25 Dec)
+        try:
+            make_quiz(cfg, state, "public")
+        except UploadLimit:
+            log.info("⏸  upload limit — quiz अगले quiz-दिन")
+        except Exception as e:
+            log.info(f"  Quiz नहीं बना: {str(e)[:200]}")
+        save_state(state)
     if made and cfg.get("shorts") and not cfg["mock_mode"]:
         try:  # Shorts still missing for older videos; fewer on a compilation day (YouTube ~10 uploads/day)
             import shorts
@@ -292,17 +302,30 @@ def run(force=False, count=0):
     return 0
 
 
+def make_quiz(cfg, state, privacy, qid=None):
+    """Next 'प्रोफ़ेसर बताओ' quiz from data/quiz/ (or qid): make, upload, playlist, record."""
+    import quiz
+    from youtube import upload
+    qid = qid or quiz.next_id(state)
+    if not qid:
+        log.info("  (data/quiz/ में नया quiz नहीं है)")
+        return None
+    made = state.setdefault("quizzes", {})
+    prev = max(made, key=lambda k: made[k].get("made", ""), default=None) if made else None
+    out, thumb, q = quiz.make(qid, cfg, log, prev_id=prev if prev != qid else None)
+    pls = (cfg.get("quiz_playlist", "प्रोफ़ेसर बताओ | बच्चों का Quiz | KahaniManch4U"),) if privacy == "public" else ()
+    vid = upload(out, thumb, None, q, cfg, state, log, pls, privacy_status=privacy)[0]
+    made[qid] = {"video_id": vid, "privacy": privacy, "title": q["yt_title"],
+                 "made": time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 5.5 * 3600))}
+    state["last_quiz"] = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 5.5 * 3600))
+    save_state(state)
+    return vid
+
+
 def preview(story_id):
-    if story_id.startswith("quiz:"):  # 'प्रोफ़ेसर बताओ' quiz (owner 25 Dec): made and uploaded PRIVATE
-        import quiz
-        from youtube import upload
-        qid = story_id[5:]
+    if story_id.startswith("quiz:"):  # 'प्रोफ़ेसर बताओ' sample: made and uploaded PRIVATE
         cfg, state = load_config(), load_state()
-        out, thumb, q = quiz.make(qid, cfg, log)
-        vid = upload(out, thumb, None, q, cfg, state, log, (), privacy_status="private")[0]
-        state.setdefault("quizzes", {})[qid] = {"video_id": vid, "privacy": "private", "title": q["yt_title"],
-                                               "made": time.strftime("%Y-%m-%d")}
-        save_state(state)
+        make_quiz(cfg, state, "private", story_id[5:] or None)
         return 0
     if story_id.startswith("anim:"):  # sample with 2.5D animation (owner 24 Dec), not uploaded
         story_id = story_id[5:]

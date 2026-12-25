@@ -27,6 +27,11 @@ OPT_COL = [(231, 76, 60), (52, 140, 219), (243, 156, 18)]
 GREEN, GREY = (39, 174, 96), (115, 120, 118)
 BOARD = (30, 78, 58)
 CHALK = (250, 250, 240)
+LEVELS = {1: ("आसान", "3 से 5 साल", 5, (46, 204, 113)), 2: ("थोड़ा मुश्किल", "6 से 8 साल", 7, (243, 156, 18)),
+          3: ("मुश्किल", "9 साल और बड़े", 10, (231, 76, 60))}   # name, age, seconds to think, colour
+LEVEL_SAY = {1: "पहले कुछ आसान सवाल, छोटे बच्चों के लिए!",
+             2: "अब आते हैं थोड़े मुश्किल सवाल! अब आपको सात सेकंड मिलेंगे।",
+             3: "और अब सबसे मुश्किल सवाल, बड़े बच्चों के लिए! सोचने के लिए दस सेकंड। छोटे बच्चे भी कोशिश करो!"}
 PRAISE = ["शाबाश!", "बहुत बढ़िया!", "वाह, कमाल कर दिया!", "बिलकुल सही!", "एकदम सही, शाबाश!"]
 
 PROF = ("Professor Batao: a kind cheerful old Indian professor, round golden glasses, fluffy white hair and a white "
@@ -138,26 +143,54 @@ def _candy(c, x, y, r, col, crossed=False):
         c.stroke()
 
 
+def _star(c, x, y, r):
+    c.set_source_rgb(1, 0.85, 0.2)
+    for k in range(10):
+        a = -math.pi / 2 + k * math.pi / 5
+        rr = r if k % 2 == 0 else r * 0.45
+        (c.move_to if k == 0 else c.line_to)(x + rr * math.cos(a), y + rr * math.sin(a))
+    c.close_path(); c.fill()
+
+
 def _visual(v, w=1000, h=360):
     surf, c = _cairo(w, h)
     kind = v.get("kind")
     cols = [(0.95, 0.3, 0.3), (0.3, 0.6, 0.95), (0.98, 0.75, 0.2), (0.6, 0.85, 0.3), (0.85, 0.45, 0.9)]
     if kind == "count":
         n = v["n"]
+        step = min(190, (w - 160) / max(n - 1, 1))
         for i in range(n):
-            _apple(c, w / 2 + (i - (n - 1) / 2) * 190, h / 2 + 25, 70)
+            x = w / 2 + (i - (n - 1) / 2) * step
+            if v.get("item") == "star":
+                _star(c, x, h / 2, min(70, step * 0.45))
+            else:
+                _apple(c, x, h / 2 + 25, min(70, step * 0.4))
     elif kind == "add":
         a, b = v["a"], v["b"]
-        xs = [100 + i * 135 for i in range(a)] + [100 + a * 135 + 150 + i * 135 for i in range(b)]
+        st = min(135, (w - 120 - 150) / max(a + b - 1, 1))
+        x0 = (w - ((a + b - 1) * st + 150)) / 2
+        xs = [x0 + i * st for i in range(a)] + [x0 + (a - 1) * st + 150 + i * st for i in range(b)]
         for i, x in enumerate(xs):
-            _balloon(c, x, 110, 55, cols[i % len(cols)])
-        px = 100 + a * 135 + 40
+            _balloon(c, x, 110, min(55, st * 0.42), cols[i % len(cols)])
+        px = x0 + (a - 1) * st + 75
         c.set_source_rgb(1, 1, 1); c.set_line_width(14)
         c.move_to(px - 30, 150); c.line_to(px + 30, 150); c.move_to(px, 120); c.line_to(px, 180); c.stroke()
     elif kind == "sub":
         a, b = v["a"], v["b"]
         for i in range(a):
             _candy(c, 70 + (i % 5) * 200, 100 + (i // 5) * 160, 42, cols[i % len(cols)], crossed=i >= a - b)
+    elif kind == "groups":   # a groups of b (multiplication): boxes with dots
+        a, b = v["a"], v["b"]
+        bw = min(280, (w - 40 * (a + 1)) / a)
+        for g in range(a):
+            x0 = 40 + g * (bw + 40) + (w - (a * bw + (a + 1) * 40)) / 2 + 20
+            c.set_source_rgb(1, 1, 1); c.set_line_width(5)
+            c.rectangle(x0, 60, bw, 240); c.stroke()
+            cols_n = 2 if b > 2 else b
+            for k in range(b):
+                cx = x0 + bw * (0.3 + 0.4 * (k % cols_n)) if cols_n > 1 else x0 + bw / 2
+                cy = 60 + 240 * (0.25 + 0.5 * (k // cols_n) / max(1, (b - 1) // cols_n))
+                _apple(c, cx, cy + 10, 34)
     elif kind == "shape":
         c.set_source_rgb(0.98, 0.82, 0.2)
         c.move_to(w / 2, 20); c.line_to(w / 2 + 200, h - 20); c.line_to(w / 2 - 200, h - 20); c.close_path()
@@ -202,7 +235,8 @@ def _centered(d, text, font, y, width=1040, fill=CHALK, gap=88, cx=1300):
 def question_frame(bg, prof, n, total, qd, state="ask", count=None):
     """state: ask | count (with the seconds left) | answer"""
     f = _fonts()
-    im = _base(bg, prof, f"सवाल {n}/{total}")
+    lv = qd.get("level")
+    im = _base(bg, prof, f"सवाल {n}/{total}" + (f"  •  {LEVELS[lv][0]}" if lv else ""))
     d = ImageDraw.Draw(im)
     y = _centered(d, qd["q"], f["q"], 140, width=860, cx=1240)   # room for the timer on the right
     vis = _visual(qd.get("visual") or {})
@@ -236,8 +270,9 @@ def question_frame(bg, prof, n, total, qd, state="ask", count=None):
         cx, cy, r = 1765, 175, 72
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 205, 40), outline=(255, 255, 255), width=6)
         t = str(count)
-        w = d.textlength(t, font=f["big"])
-        d.text((cx - w / 2, cy - 118), t, font=f["big"], fill=(70, 30, 20))
+        fb = f["big"] if len(t) == 1 else brand._font("Baloo2.ttf", 105, 800)
+        w = d.textlength(t, font=fb)
+        d.text((cx - w / 2, cy - (118 if len(t) == 1 else 82)), t, font=fb, fill=(70, 30, 20))
     return im
 
 
@@ -250,6 +285,22 @@ def text_frame(bg, prof, chip, lines, big=None):
         y = _centered(d, big, f["title"], 170, fill=(255, 215, 60), gap=130) + 40
     for line in lines:
         y = _centered(d, line, f["q"], y) + 30
+    return im
+
+
+def level_frame(bg, prof, lv):
+    name, age, secs, col = LEVELS[lv]
+    f = _fonts()
+    im = _base(bg, prof, f"स्तर {lv}")
+    d = ImageDraw.Draw(im)
+    for k in range(3):   # filled stars = level
+        cx, cy, r = 1300 + (k - 1) * 170, 300, 70
+        pts = [(cx + (r if j % 2 == 0 else r * 0.45) * math.cos(-math.pi / 2 + j * math.pi / 5),
+                cy + (r if j % 2 == 0 else r * 0.45) * math.sin(-math.pi / 2 + j * math.pi / 5)) for j in range(10)]
+        d.polygon(pts, fill=(255, 210, 40) if k < lv else (70, 110, 90))
+    _centered(d, name, f["title"], 420, fill=col, gap=130)
+    _centered(d, age + " के बच्चों के लिए", f["q"], 600)
+    _centered(d, f"सोचने के लिए {secs} सेकंड", f["q"], 720, fill=(255, 225, 120))
     return im
 
 
@@ -271,7 +322,7 @@ def thumbnail(bg, prof, path):
 
 
 # ---------------------------------------------------------------- sound + clips
-def _ticks(path, secs=5):
+def _ticks(path, secs=5):  # noqa: E302
     sr = 44100
     t = np.arange(int(secs * sr)) / sr
     y = np.zeros_like(t)
@@ -312,23 +363,54 @@ def countdown(frames, ticks, out):
     return out
 
 
-def make(quiz_id, cfg, log):
+def load(quiz_id):
+    return json.loads((QUIZ / f"{quiz_id}.json").read_text(encoding="utf-8"))
+
+
+def all_ids():
+    return sorted((p.stem for p in QUIZ.glob("q*.json")), key=lambda x: int(x[1:]) if x[1:].isdigit() else 999)
+
+
+def next_id(state):
+    made = state.get("quizzes", {})
+    return next((q for q in all_ids() if q not in made), None)
+
+
+def make(quiz_id, cfg, log, prev_id=None):
     from common import load_cast
-    q = json.loads((QUIZ / f"{quiz_id}.json").read_text(encoding="utf-8"))
+    q = load(quiz_id)
     folder = OUTPUT / f"quiz_{quiz_id}"
     bg, prof = pictures(folder, cfg, load_cast(), log)
     clips = [brand.intro(log)]
     n = len(q["questions"])
 
     img, aud = folder / "intro.png", folder / "intro.mp3"
-    text_frame(bg, prof["happy"], "KahaniManch4U", [f"आज के {n} मज़ेदार सवाल!", "5 सेकंड में जवाब दो!"],
+    text_frame(bg, prof["happy"], "KahaniManch4U", [f"आज के {n} मज़ेदार सवाल!",
+               "आसान से मुश्किल तक!" if q["questions"][0].get("level") else "5 सेकंड में जवाब दो!"],
                big="प्रोफ़ेसर बताओ").save(img)
-    _say(q["intro"], aud, cfg, log)
+    intro_text = q["intro"]
+    if prev_id and (QUIZ / f"{prev_id}.json").exists() and load(prev_id).get("bonus_answer"):
+        p = load(prev_id)   # answer last time's bonus question first: children come back for it
+        intro_text += f" लेकिन पहले, पिछली बार के बोनस सवाल का जवाब! सवाल था: {p['bonus']} सही जवाब है, " \
+                      f"{p['bonus_answer']} जिन्होंने कमेंट में सही लिखा, उन सबको बहुत-बहुत शाबाशी!"
+    _say(intro_text, aud, cfg, log)
     clips.append(still(img, aud, folder / "intro.mp4", fade_in=True))
 
-    ticks = folder / "ticks.wav"
-    _ticks(ticks)
+    tick_files = {}
+    level_seen = None
     for i, qd in enumerate(q["questions"], 1):
+        lv = qd.get("level")
+        secs = LEVELS[lv][2] if lv else 5
+        if secs not in tick_files:
+            tick_files[secs] = folder / f"ticks{secs}.wav"
+            _ticks(tick_files[secs], secs)
+        ticks = tick_files[secs]
+        if lv and lv != level_seen:
+            level_seen = lv
+            l_img, l_aud = folder / f"level{lv}.png", folder / f"level{lv}.mp3"
+            level_frame(bg, prof["happy"], lv).save(l_img)
+            _say(LEVEL_SAY[lv], l_aud, cfg, log)
+            clips.append(still(l_img, l_aud, folder / f"level{lv}.mp4", pad=0.8))
         log.info(f"  ❓ सवाल {i}/{n}: {qd['q'][:40]}")
         opts = ", ".join(f"{SAY_LETTER[k]}, {o}" for k, o in enumerate(qd["opts"][:-1]))
         ask = f"सवाल नंबर {i}! {qd['q']} {opts}, या {SAY_LETTER[2]}, {qd['opts'][2]}?"
@@ -337,7 +419,7 @@ def make(quiz_id, cfg, log):
         _say(ask, a_aud, cfg, log)
         clips.append(still(a_img, a_aud, folder / f"q{i:02d}_ask.mp4", pad=0.3))
         frames = []
-        for s in range(5, 0, -1):
+        for s in range(secs, 0, -1):
             fp = folder / f"q{i:02d}_c{s}.png"
             question_frame(bg, prof["think"], i, n, qd, "count", s).save(fp)
             frames.append(fp)

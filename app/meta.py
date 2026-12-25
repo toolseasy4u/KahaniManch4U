@@ -56,10 +56,11 @@ def pick_account(tok=None):
     accs = accounts(tok)
     if not accs:
         raise MetaError("token से कोई Facebook Page नहीं मिला — System User को Page assign करें")
+    # Only the kids' KahaniManch4U Page: the grown-up Kahani4U Page may share the same token.
     for a in accs:
-        if "kahani" in a["page_name"].lower():
+        if "manch" in a["page_name"].lower():
             return a
-    return accs[0]
+    raise MetaError("token में KahaniManch4U Page नहीं मिला (मिले: " + ", ".join(a["page_name"] for a in accs) + ")")
 
 
 def _upload_bytes(url, auth_token, path):

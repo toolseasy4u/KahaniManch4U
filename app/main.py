@@ -342,6 +342,17 @@ def preview(story_id):
     if story_id.startswith("anim:"):  # sample with 2.5D animation (owner 24 Dec), not uploaded
         story_id = story_id[5:]
         os.environ["KCS_ANIMATE"] = "1"
+    if story_id.startswith("delete:"):  # owner asked to remove a PRIVATE sample; public videos are never touched
+        from youtube import service
+        vid = story_id[7:]
+        yt = service(load_config())
+        items = yt.videos().list(part="status,snippet", id=vid).execute().get("items", [])
+        if not items or items[0]["status"]["privacyStatus"] != "private":
+            log.info(f"❌ {vid}: नहीं मिला या private नहीं है — कुछ नहीं हटाया")
+            return 1
+        yt.videos().delete(id=vid).execute()
+        log.info(f"🗑  हटाया: {vid} ({items[0]['snippet']['title']})")
+        return 0
     to_youtube = story_id.startswith("sample:")  # owner review: upload PRIVATE, no playlist (artifacts can be full)
     if to_youtube:
         story_id = story_id[7:]

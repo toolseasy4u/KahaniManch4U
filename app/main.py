@@ -342,9 +342,19 @@ def preview(story_id):
     if story_id.startswith("anim:"):  # sample with 2.5D animation (owner 24 Dec), not uploaded
         story_id = story_id[5:]
         os.environ["KCS_ANIMATE"] = "1"
+    to_youtube = story_id.startswith("sample:")  # owner review: upload PRIVATE, no playlist (artifacts can be full)
+    if to_youtube:
+        story_id = story_id[7:]
     cfg = load_config()
     story = next(s for s in load_stories() if s["id"] == story_id)
-    make_video(story, cfg)
+    folder, script, thumb = make_video(story, cfg)
+    if to_youtube:
+        from youtube import upload
+        state = load_state()
+        srt = folder / "captions.srt"
+        vid = upload(folder / "final.mp4", thumb, srt if srt.exists() else None, script, cfg, state, log, (),
+                     privacy_status="private")[0]
+        log.info(f"🔒 Sample (private): https://youtu.be/{vid}")
     return 0
 
 

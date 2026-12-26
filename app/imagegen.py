@@ -225,6 +225,8 @@ def ensure_character_refs(story, cfg, cast, folder, log):
                 if not generate_checked(cfg, prompt, path, [], [cid], cast, log, tries=4, w=768, h=768):
                     log.info(f"  ⚠️  {name} का सही reference नहीं बना — इस बार बिना reference के बनाएँगे")
                     continue
+            elif cid != "guest" and "NOT a human" in look:
+                _animal_checked(cfg, prompt, path, [], log, w=768, h=768)
             else:
                 generate(cfg, prompt, path, w=768, h=768, log=log)
         out[cid] = path
@@ -303,8 +305,32 @@ def scene_image(scene, path, story, cfg, cast, refs, log, shot=0):
         if not generate_checked(cfg, prompt, path, r, ids, cast, log, tries=cfg.get("dharmik_tries", 6), 
                                 guest=(story.get("guest") if "guest" in ids else not ids)):
             _safe_picture(scene, path, story, cfg, cast, refs, log)
+    elif any("NOT a human" in cast["characters"][c]["look"] for c in ids if c in cast["characters"]):
+        _animal_checked(cfg, prompt, path, r, log)
     else:
         generate(cfg, prompt, path, refs=r, log=log)
+
+
+def _animal_checked(cfg, prompt, path, refs, log, tries=4, w=W, h=H):
+    """Dadu Budhiram (26 Dec): 'Chameli' (a goat) was sometimes drawn as a girl. Redraw until the vision model sees
+    a goat and no girl/woman; keep the last picture if the check is unavailable."""
+    import json as _json, re as _re
+    for t in range(tries):
+        Path(path).unlink(missing_ok=True)
+        generate(cfg, prompt, path, refs=refs, w=w, h=h, log=log, salt=f"a{t}" if t else "")
+        if not cfg.get("vision_check", True):
+            return
+        try:
+            ans = _vision(cfg, path, 'Look at this cartoon. Answer JSON only: {"goat": true/false (is a goat animal '
+                                     'visible?), "girl": true/false (is any girl or woman visible?)}')
+            m = _re.search(r"\{.*?\}", ans, _re.S)
+            js = _json.loads(m.group(0)) if m else {}
+        except Exception as e:
+            log.info(f"    (goat check नहीं हो पाया: {str(e)[:80]})")
+            return
+        if js.get("goat") and not js.get("girl"):
+            return
+        log.info(f"    ↻ बकरी सही नहीं बनी ({js}) — फिर से बना रहे हैं")
 
 
 def thumbnail(script, story, folder, cfg, cast, refs, log):

@@ -526,7 +526,7 @@
     "dadu": {
       "name": "Dadu Budhiram",
       "hindi": "दादू बुधीराम",
-      "look": "a cheerful, slim old village grandfather of about seventy, bald head with a little white hair at the sides, short neat white beard, round brown spectacles, white kurta-pyjama with a mustard-yellow sleeveless jacket, a green checked gamchha on one shoulder, carrying a small brass magnifying glass on a cord around his neck, kind twinkling eyes, no turban, no cap",
+      "look": "an elderly MAN, a cheerful, slim old village grandfather of about seventy, bald head with a little white hair at the sides, short neat white beard, round brown spectacles, white kurta-pyjama with a mustard-yellow sleeveless jacket, a green checked gamchha on one shoulder, carrying a small brass magnifying glass on a cord around his neck, kind twinkling eyes, no turban, no cap",
       "voice_note": "wise, calm, playful, asks children questions",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -541,7 +541,7 @@
     "bhimu": {
       "name": "Bhimu Pehelwan",
       "hindi": "भीमू पहलवान",
-      "look": "a chubby, friendly young village wrestler of about eighteen, normal human height, round cheerful face, short curly black hair, small black moustache, sleeveless sky-blue vest, orange wrestling shorts over brown dhoti, a red thread on his wrist, always holding a snack",
+      "look": "a young MAN, a chubby, friendly young village wrestler of about eighteen, normal human height, round cheerful face, short curly black hair, small black moustache, sleeveless sky-blue vest, orange wrestling shorts over brown dhoti, a red thread on his wrist, always holding a snack",
       "voice_note": "loud, simple, funny, loves food",
       "tts": {
         "voice": "hi-IN-MadhurNeural",
@@ -553,9 +553,9 @@
       }
     },
     "chameli": {
-      "name": "Chameli Bakri",
+      "name": "Chameli the goat",
       "hindi": "चमेली बकरी",
-      "look": "a small naughty white goat with light-brown patches, tiny curved horns, big curious eyes, a pink collar with a little golden bell",
+      "look": "an ANIMAL, NOT a human and NOT a girl: a small naughty white baby GOAT standing on four hooved legs, light-brown patches on her fur, tiny curved horns, floppy goat ears, short tail, big curious eyes, a pink collar with a little golden bell; no clothes, no hair, no human face or hands",
       "voice_note": "cute, naughty, says main-main",
       "tts": {
         "voice": "hi-IN-SwaraNeural",
@@ -569,7 +569,7 @@
     "ramdeen": {
       "name": "Ramdeen Halwai",
       "hindi": "रामदीन हलवाई",
-      "look": "a plump, kind-hearted middle-aged sweet-shop owner with a round belly, thick black moustache, white vest and orange dhoti, a white cloth tied on his head, flour on his hands",
+      "look": "a middle-aged MAN, a plump, kind-hearted middle-aged sweet-shop owner with a round belly, thick black moustache, white vest and orange dhoti, a white cloth tied on his head, flour on his hands",
       "voice_note": "excited, worried, quick",
       "tts": {
         "voice": "hi-IN-MadhurNeural",

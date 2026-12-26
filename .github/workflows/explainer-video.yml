@@ -106,6 +106,7 @@ jobs:
 
       - name: Keep the video for 14 days (download from this run's page)
         if: ${{ always() && steps.pick.outputs.p != '' && inputs.from_run == '' }}
+        continue-on-error: true   # if the 0.5 GB storage is full, the upload to YouTube must still happen
         uses: actions/upload-artifact@v4
         with:
           name: explainer-${{ steps.pick.outputs.p }}

@@ -33,6 +33,7 @@ jobs:
         run: python app/stats.py
 
       - uses: actions/upload-artifact@v4
+        continue-on-error: true   # storage full must not mark the stats run failed
         with:
           name: channel-stats
           path: stats/stats.json

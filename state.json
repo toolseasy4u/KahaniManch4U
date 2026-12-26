@@ -129,7 +129,8 @@
       "compiled": true,
       "fb_reel_id": "2215542465831123",
       "fb_story_id": "1533696342155500",
-      "reel_tries": 1
+      "reel_tries": 2,
+      "ig_story_id": "18037612319681738"
     },
     "s151": {
       "title": "माखन चोर कान्हा 🧈🦚 | सच बोलने की सीख | धार्मिक कहानी",
@@ -171,7 +172,9 @@
       "short_id": "iJQNGeuFe1I",
       "fb_reel_id": "1160655340083227",
       "fb_story_id": "2284406195457588",
-      "compiled": true
+      "compiled": true,
+      "ig_story_id": "18158242255556543",
+      "reel_tries": 1
     },
     "s182": {
       "title": "चंदा की पहली जादू की छड़ी 🪄 | परी नगरी | अभ्यास से सीखो | हिंदी कहानी",
@@ -357,7 +360,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "iORL1aXWpVU",
+      "fb_reel_id": "2283422719263735",
+      "ig_story_id": "18004454069822334",
+      "fb_story_id": "2940160483037125"
     },
     "s156": {
       "title": "गणेश जी और चंदा मामा 🐘🌙 | किसी का मज़ाक मत उड़ाओ | धार्मिक कहानी",
@@ -370,7 +377,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "QvPCDA8hI-0",
+      "fb_reel_id": "2426167541562850",
+      "ig_story_id": "18425209390080820",
+      "fb_story_id": "1205954248629517"
     },
     "s014": {
       "title": "दीयों की दिवाली 🪔✨ | पटाखों के बिना दिवाली | हिंदी कहानी",
@@ -580,10 +591,67 @@
       "privacy": "public",
       "title": "दादू बुधीराम और गायब लड्डू",
       "made": "2026-12-26 16:25",
-      "note": "sample, owner made public"
+      "note": "sample, owner made public",
+      "playlists_ok": true,
+      "thumb_ok": true
+    },
+    "s189": {
+      "title": "सितारों की सफ़ाई ⭐🧹 | परी नगरी | कचरा कूड़ेदान में डालो | हिंदी कहानी",
+      "made": "2026-12-26",
+      "category": "N",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "2v2E8ipSV_Q",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "yRS4q9xhsOs",
+      "fb_reel_id": "1163107353096640",
+      "fb_story_id": "1055362887630268"
+    },
+    "s213": {
+      "title": "कान्हा की बाँसुरी 🪈🦚 | अपना हुनर बाँटो | धार्मिक कहानी",
+      "made": "2026-12-26",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "fQAzyKZvH0o",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s214": {
+      "title": "कान्हा के मुँह में पूरा संसार 🦚🌏 | भगवान हर जगह हैं | धार्मिक कहानी",
+      "made": "2026-12-26",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "jEt1JU_Cr2I",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "x002": {
+      "title": "दादू बुधीराम और गुम हुई घंटी 🔔🐐 | चमेली की घंटी कहाँ गई? | बच्चों की कहानी",
+      "made": "2026-12-26",
+      "category": "H",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "8mUntQupwf8",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "tmCryddzmoU",
+      "fb_reel_id": "1677043573918823",
+      "ig_story_id": "18132466247311997",
+      "fb_story_id": "1403485371721779"
     }
   },
-  "last_success": 1798214920.0447423,
+  "last_success": 1798305084.6229684,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -596,12 +664,13 @@
     "परी नगरी की जादुई कहानियाँ | KahaniManch4U": "PLLJPkCCySosk",
     "दोस्ती और मदद की कहानियाँ | KahaniManch4U": "PLGljbYu0x16I",
     "त्योहारों की कहानियाँ | KahaniManch4U": "PLJoZn9Z9RNks",
-    "प्रोफ़ेसर बताओ | बच्चों का Quiz | KahaniManch4U": "PLSK0NVN1qgcU"
+    "प्रोफ़ेसर बताओ | बच्चों का Quiz | KahaniManch4U": "PLSK0NVN1qgcU",
+    "दादू बुधीराम की जासूसी कहानियाँ | KahaniManch4U": "PLEEC4RS1lZOw"
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-25",
-    "n": 3
+    "date": "2026-12-26",
+    "n": 4
   },
   "compilations": [
     {
@@ -727,7 +796,13 @@
       "privacy": "public",
       "title": "प्रोफ़ेसर बताओ 🎓 | आसान से मुश्किल 12 सवाल | बच्चों का Maths और GK Quiz | KahaniManch4U",
       "made": "2026-12-25 21:45"
+    },
+    "q3": {
+      "video_id": "8d7f8hoNYn0",
+      "privacy": "public",
+      "title": "प्रोफ़ेसर बताओ 🎓 | जानवर, रंग और गिनती | आसान से मुश्किल 12 सवाल | बच्चों का Quiz | KahaniManch4U",
+      "made": "2026-12-26 23:20"
     }
   },
-  "last_quiz": "2026-12-25"
+  "last_quiz": "2026-12-26"
 }

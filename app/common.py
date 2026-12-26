@@ -34,9 +34,9 @@ DEFAULTS = {
     "music_volume": 0.55,
     "scenes_min": 10,
     "scenes_max": 14,
-    "max_per_run": 3,  # owner 25 Dec: Hariyali Van on hold, a daily quiz instead
+    "max_per_run": 4,  # owner 25 Dec: Hariyali Van on hold, a daily quiz instead; 26 Dec: +1 Dadu Budhiram
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
-    "daily_mix": "PDD",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
+    "daily_mix": "PDDB",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
     "images_per_video": 25,
     "vision_model": "@cf/meta/llama-4-scout-17b-16e-instruct",  # checks gods' pictures in dharmik videos
     "vision_check": True,
@@ -57,7 +57,8 @@ DEFAULTS = {
         "L": "सीखो और जानो कहानियाँ",
         "D": "धार्मिक कहानियाँ",
     },
-    "series_playlists": {"pari": "परी नगरी की जादुई कहानियाँ | KahaniManch4U"},  # own playlist instead of the Hariyali Van one
+    "series_playlists": {"pari": "परी नगरी की जादुई कहानियाँ | KahaniManch4U",
+                         "dadu": "दादू बुधीराम की जासूसी कहानियाँ | KahaniManch4U"},  # own playlist instead of the Hariyali Van one
     "dharmik_privacy": "private",   # owner 21 Dec (evening): wait in YouTube Studio until he has checked the gods' pictures; no Short/Reel while private
 }
 

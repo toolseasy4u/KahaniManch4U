@@ -3203,5 +3203,107 @@
   "category": "S",
   "sample": true,
   "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop with glass jars of laddoos and jalebis, mud-and-brick houses with blue doors, a village well, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x002",
+  "title": "दादू बुधीराम और गुम हुई घंटी",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu",
+   "chameli"
+  ],
+  "guest": "",
+  "plot": "Chameli's golden bell goes missing on the morning of the village fair and she is very sad. Bhimu searches loudly everywhere. Dadu listens carefully: a faint tinkling comes from the well-side bush every time the wind blows; a little bird has taken the shiny bell for her nest. Dadu gives the bird a shiny ribbon in exchange and Chameli gets her bell back.",
+  "moral": "घबराने से नहीं, ध्यान से सोचने और सुनने से मुश्किल हल होती है।",
+  "category": "H",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x003",
+  "title": "दादू बुधीराम और पानी की चोरी",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu"
+  ],
+  "guest": "village children",
+  "plot": "Every night water from the village tank vanishes and people suspect each other. Dadu finds a wet trail and a dripping hidden crack in the old pipe under the mud. Bhimu digs, the crack is fixed, and Dadu teaches everyone to save water.",
+  "moral": "पानी अनमोल है, उसे बर्बाद मत करो, और बिना सोचे किसी पर शक मत करो।",
+  "category": "N",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x004",
+  "title": "दादू बुधीराम और भीमू की भूख",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu",
+   "ramdeen"
+  ],
+  "guest": "",
+  "plot": "Bhimu wants to win the village wrestling match by eating only sweets from Ramdeen's shop. He feels tired and slow. Dadu makes a fun plan of roti, dal, fruits, milk and running in the fields; Bhimu feels strong and wins fairly.",
+  "moral": "सेहत के लिए सही खाना और कसरत ज़रूरी है, सिर्फ़ मिठाई नहीं।",
+  "category": "G",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x005",
+  "title": "दादू बुधीराम और नकली साधु",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu"
+  ],
+  "guest": "a smooth-talking stranger with a shiny 'magic' pot",
+  "plot": "A stranger comes to Rampur saying his magic pot doubles gold if people give him their jewellery. Dadu asks him to show it in daylight with everyone watching and notices the double bottom of the pot. The stranger runs away and Dadu teaches children never to trust such tricks.",
+  "moral": "लालच में मत आओ, और अनजान लोगों की बातों पर तुरंत भरोसा मत करो।",
+  "category": "S",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x006",
+  "title": "दादू बुधीराम और चमेली की शरारत",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "chameli",
+   "ramdeen"
+  ],
+  "guest": "",
+  "plot": "Chameli keeps eating the school's flower pots and the teacher is upset. Instead of scolding, Dadu notices Chameli is hungry because her grass field was ploughed. He and the children grow a little grass patch just for her; the flowers stay safe.",
+  "moral": "शरारत के पीछे की वजह समझो, फिर प्यार से हल निकालो।",
+  "category": "F",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x007",
+  "title": "दादू बुधीराम और अंधेरी रात का भूत",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu",
+   "chameli"
+  ],
+  "guest": "",
+  "plot": "Children are scared of a 'ghost' at the old banyan tree: a white shape that moves and makes a whoo-whoo sound at night. Dadu takes a lantern and shows them it is a torn white kite stuck on a branch and the wind whistling through a hollow; everyone laughs and stops being afraid.",
+  "moral": "डर लगे तो सच जानने की कोशिश करो, भूत-प्रेत की अफ़वाहों पर यक़ीन मत करो।",
+  "category": "L",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x008",
+  "title": "दादू बुधीराम और गायब साइकिल",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu"
+  ],
+  "guest": "a village boy named Raju",
+  "plot": "Raju's bicycle disappears from outside the school. Bhimu wants to shout at everyone. Dadu looks at the mud tyre marks and a fallen school notebook, which lead to a small boy who borrowed it to take his sick grandmother's medicine. Raju forgives him and they learn to always ask before taking.",
+  "moral": "किसी की चीज़ बिना पूछे मत लो, और ज़रूरत में मदद करो।",
+  "category": "H",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
  }
 ]

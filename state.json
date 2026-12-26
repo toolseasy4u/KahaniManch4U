@@ -574,6 +574,13 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true
+    },
+    "x001": {
+      "video_id": "mZ_cFHOHZ50",
+      "privacy": "public",
+      "title": "दादू बुधीराम और गायब लड्डू",
+      "made": "2026-12-26 16:25",
+      "note": "sample, owner made public"
     }
   },
   "last_success": 1798214920.0447423,

@@ -30,6 +30,8 @@ def make_video(story, cfg):
     cast = load_cast()
     if story.get("category") == "D" and cast.get("art_style_dharmik"):
         cast = dict(cast, art_style=cast["art_style_dharmik"])  # gods as grown-ups, not cute toddlers (21 Dec)
+    if story.get("series") and cast.get(f"art_style_{story['series']}"):
+        cast = dict(cast, art_style=cast[f"art_style_{story['series']}"])  # e.g. Dadu Budhiram (humans, village)
     folder = OUTPUT / story["id"]
     folder.mkdir(exist_ok=True)
     log.info(f"📖 {story['id']}: {story['title']}")
@@ -221,6 +223,7 @@ def run(force=False, count=0):
                 and 0 <= (time.mktime(time.strptime(s["festival_date"], "%Y-%m-%d"))
                           - time.mktime(time.strptime(today, "%Y-%m-%d"))) / 86400 <= lead]
         regular = [s for s in stories if not s.get("festival_date")]
+        regular = [s for s in regular if not s.get("sample")]  # owner-review samples never go out by themselves
         group = {"S": [s for s in regular if s.get("category") != "D" and not s.get("series")],
                  "P": [s for s in regular if s.get("series") == "pari"],
                  "D": [s for s in regular if s.get("category") == "D"]}

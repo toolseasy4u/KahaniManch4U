@@ -3305,5 +3305,64 @@
   "moral": "किसी की चीज़ बिना पूछे मत लो, और ज़रूरत में मदद करो।",
   "category": "H",
   "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x009",
+  "title": "दादू बुधीराम और नमकीन जलेबी",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "ramdeen",
+   "bhimu"
+  ],
+  "guest": "Ramdeen's new shy helper boy Chhotu, about twelve, in a small white vest and khaki shorts",
+  "plot": "One morning Ramdeen's famous jalebis taste salty and customers make funny faces. Ramdeen is sure someone played a trick on him and Bhimu wants to guard the shop all night. Dadu tastes the syrup, sees two identical white jars on the shelf and a few sugar crystals spilled beside the salt jar, and gently asks Chhotu what he did; the new helper cannot read yet and mixed up the jars. Nobody did it on purpose: Dadu draws a sugar-cube picture and a salt picture on the jars, Bhimu starts teaching Chhotu letters, and the next batch is perfectly sweet.",
+  "moral": "बिना सच जाने किसी पर शक मत करो, पहले प्यार से पूछो।",
+  "category": "H",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x010",
+  "title": "दादू बुधीराम और गायब चप्पलें",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "chameli",
+   "ramdeen"
+  ],
+  "guest": "a gentle brown mother dog with three tiny puppies",
+  "plot": "Every night one slipper disappears from outside the houses of Rampur, and Ramdeen loses his favourite pair. People blame Chameli because she chews everything. Dadu notices small paw prints (not hoof prints), soft chew marks and a trail of slipper straps leading behind the old cowshed, where a mother dog has made a soft bed of slippers for her new puppies. The village gives the puppies an old sack-and-cloth bed, everyone gets their slippers back, and Chameli is proved innocent.",
+  "moral": "जानवर भी अपने बच्चों के लिए घर बनाते हैं, उनसे प्यार से पेश आओ और बिना सबूत किसी को दोष मत दो।",
+  "category": "N",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x011",
+  "title": "दादू बुधीराम और खोया हुआ मुन्ना",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu"
+  ],
+  "guest": "a small lost boy named Munna, about five, in a yellow shirt with a toy whistle",
+  "plot": "On the busy weekly haat day a little boy, Munna, is found crying near the vegetable stalls; he is from the next village and has lost his parents in the crowd. Bhimu wants to lift him on his shoulders and shout loudly. Dadu calms Munna down and asks good questions: what colour was Mummy's saree, what did Papa want to buy, can he remember his full name? Munna remembers his father wanted a new bucket, so they go to the utensil stall where his worried parents are searching. Dadu teaches children to stay in one place, remember their name and parents' phone number, and ask a shopkeeper or a trusted grown-up for help.",
+  "moral": "खो जाओ तो घबराओ मत, अपना नाम और मम्मी-पापा का नंबर याद रखो, और किसी भरोसेमंद बड़े से मदद माँगो।",
+  "category": "S",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "x012",
+  "title": "दादू बुधीराम और बोलता कुआँ",
+  "series": "dadu",
+  "characters": [
+   "dadu",
+   "bhimu",
+   "chameli"
+  ],
+  "guest": "",
+  "plot": "Chameli bleats near the old village well and hears another goat bleating back from inside! She runs around worried, and Bhimu thinks a goat has fallen in and wants to climb down with a rope. Dadu notices that the 'other goat' always says exactly the same thing, a moment later. He claps, and the well claps back; he says 'Ram-Ram', and the well says it too. It is an echo, the sound bouncing back from the water and stone walls. Everyone laughs and plays echo games from a safe distance, and Dadu reminds the children never to lean over a well and to put a cover on it.",
+  "moral": "अजीब बात हो तो डरो या घबराओ नहीं, ध्यान से देखो-सुनो और सच समझो; और कुएँ से हमेशा दूर रहो।",
+  "category": "L",
+  "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
  }
 ]

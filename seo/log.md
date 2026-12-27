@@ -16,3 +16,7 @@
 - El1Ie_3M1oo: "दादी का चश्मा 👓 | शांत मन से सोचो | हिंदी कहानी" → "दादी कछुआ का खोया चश्मा 🐢👓 | शांत मन से सोचो | हिंदी कहानी" — 6 views/11 days; add 'कछुआ', 'खोया'.
 - mTRjSNH_vPE: "चिंटू और चाँद 🌙 | चाँद पीछा क्यों करता है? | हिंदी कहानी" → "चाँद हमारा पीछा क्यों करता है? 🌙 | चिंटू चूहा और चाँद | हिंदी कहानी" — 4 views/12 days; question-style titles (3D series) do better, so the question goes first.
 - All 5: tags reordered/refreshed, Hindi search phrases first (14–15 tags).
+
+**Apply run 52065672926:** 5 ✅, 0 ❌.
+
+**Ideas for owner:** more धार्मिक stories (390 avg vs 36 for Hariyali Van); more "कैसे होता है?" 3D science; Pari Nagri / Dadu / compilations / Shorts get ~2 views each — watch before making more.

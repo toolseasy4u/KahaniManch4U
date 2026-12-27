@@ -80,6 +80,16 @@ def sync_playlists(cfg, state, stories, log):
             rec["playlists_ok"] = True
 
 
+def fit_title(title, limit=100):
+    """YouTube rejects titles over 100 characters ("invalid or empty video title").
+    Drop middle " | " parts (keeping the first and last) until it fits, then cut."""
+    title = (title or "").replace("<", "").replace(">", "").strip()
+    parts = title.split(" | ")
+    while len(" | ".join(parts)) > limit and len(parts) > 2:
+        parts.pop(-2)
+    return " | ".join(parts)[:limit].strip()
+
+
 def upload(video, thumb, srt, script, cfg, state, log, playlists=(), privacy_status=None):
     from googleapiclient.http import MediaFileUpload
 
@@ -88,7 +98,7 @@ def upload(video, thumb, srt, script, cfg, state, log, playlists=(), privacy_sta
     if state.get("playlist_id"):
         state.setdefault("playlists", {}).setdefault(cfg["playlist_title"], state.pop("playlist_id"))
     body = {
-        "snippet": {"title": script["yt_title"], "description": script["yt_description"],
+        "snippet": {"title": fit_title(script["yt_title"]), "description": script["yt_description"],
                     "tags": script.get("yt_tags", []), "categoryId": "1",
                     "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
         "status": {"privacyStatus": privacy_status or cfg["privacy_status"], "selfDeclaredMadeForKids": True,

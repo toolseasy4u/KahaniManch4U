@@ -129,7 +129,7 @@
       "compiled": true,
       "fb_reel_id": "2215542465831123",
       "fb_story_id": "1533696342155500",
-      "reel_tries": 2,
+      "reel_tries": 3,
       "ig_story_id": "18037612319681738"
     },
     "s151": {
@@ -174,7 +174,8 @@
       "fb_story_id": "2284406195457588",
       "compiled": true,
       "ig_story_id": "18158242255556543",
-      "reel_tries": 1
+      "reel_tries": 1,
+      "ig_id": "18047307416832697"
     },
     "s182": {
       "title": "चंदा की पहली जादू की छड़ी 🪄 | परी नगरी | अभ्यास से सीखो | हिंदी कहानी",
@@ -428,7 +429,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "7AuZ2Rk4QGE",
+      "fb_reel_id": "1199140602853622",
+      "ig_story_id": "18126595627938713",
+      "fb_story_id": "1198241466187112"
     },
     "s159": {
       "title": "शबरी के बेर 🙏🍒 | प्यार से दी गई चीज़ सबसे कीमती | धार्मिक कहानी",
@@ -501,7 +506,8 @@
       "stored": true,
       "short_id": "6n2A7jHanvA",
       "fb_reel_id": "1195369846688143",
-      "fb_story_id": "1211288281347433"
+      "fb_story_id": "1211288281347433",
+      "compiled": true
     },
     "s188": {
       "title": "बब्बू का गुस्सा-गुब्बारा 🎈 | परी नगरी | गुस्सा आए तो गहरी साँस लो | हिंदी कहानी",
@@ -517,7 +523,8 @@
       "short_id": "YU6cwsW5h7E",
       "fb_reel_id": "1195471649650865",
       "ig_story_id": "18123283892044909",
-      "fb_story_id": "2163627310988314"
+      "fb_story_id": "2163627310988314",
+      "compiled": true
     },
     "s161": {
       "title": "भक्त प्रह्लाद 🙏🌈 | सच्चाई और विश्वास की जीत | धार्मिक कहानी",
@@ -608,7 +615,8 @@
       "stored": true,
       "short_id": "yRS4q9xhsOs",
       "fb_reel_id": "1163107353096640",
-      "fb_story_id": "1055362887630268"
+      "fb_story_id": "1055362887630268",
+      "compiled": true
     },
     "s213": {
       "title": "कान्हा की बाँसुरी 🪈🦚 | अपना हुनर बाँटो | धार्मिक कहानी",
@@ -648,10 +656,68 @@
       "short_id": "tmCryddzmoU",
       "fb_reel_id": "1677043573918823",
       "ig_story_id": "18132466247311997",
-      "fb_story_id": "1403485371721779"
+      "fb_story_id": "1403485371721779",
+      "compiled": true
+    },
+    "s190": {
+      "title": "चंदा और जादुई दाँत-ब्रश 🪥✨ | परी नगरी | रोज़ दो बार ब्रश करो | हिंदी कहानी",
+      "made": "2026-12-27",
+      "category": "G",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "JPFmtZk_eIg",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "C1DCN0iEIoM",
+      "fb_reel_id": "1570331928453654",
+      "ig_story_id": "18101542847133975",
+      "fb_story_id": "1881344112983113",
+      "compiled": true
+    },
+    "s215": {
+      "title": "दामोदर कान्हा और ऊखल 🦚🪢 | माँ का प्यार सबसे बड़ा | धार्मिक कहानी",
+      "made": "2026-12-27",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "9D4Cg1XDWQQ",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s216": {
+      "title": "बलराम भैया और कान्हा 🦚🐄 | भाई-बहन एक-दूसरे का साथ दें | धार्मिक कहानी",
+      "made": "2026-12-27",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "JKOzTyBedwA",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "x003": {
+      "title": "दादू बुधीराम और पानी की चोरी 💧🔍 | टंकी का पानी कहाँ गया? | बच्चों की कहानी",
+      "made": "2026-12-27",
+      "category": "N",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "VcyXCh4IMh0",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "_pEgLWppnxc",
+      "fb_reel_id": "2438676020239157",
+      "ig_id": "18492392659119679",
+      "fb_story_id": "1854195975868190"
     }
   },
-  "last_success": 1798305084.6229684,
+  "last_success": 1798390992.584523,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -669,7 +735,7 @@
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "n": 4
   },
   "compilations": [
@@ -754,9 +820,23 @@
       "group": "D",
       "video_id": "WfGttde7BHo",
       "privacy": "public"
+    },
+    {
+      "ids": [
+        "s015",
+        "s188",
+        "s189",
+        "x002",
+        "s190"
+      ],
+      "made": "2026-12-27",
+      "minutes": 28,
+      "group": "K",
+      "video_id": "0EOiEqmgSIA",
+      "privacy": "public"
     }
   ],
-  "last_compile": "2026-12-25",
+  "last_compile": "2026-12-27",
   "pending_upload": [],
   "replaced": {
     "s155": {

@@ -231,6 +231,10 @@ def run(force=False, count=0):
                  "T": [s for s in regular if s.get("series") == "tenali"],  # Tenali Rama (owner 28 Dec)
                  "N": [s for s in regular if s.get("series") == "panch"]}  # Panchatantra (owner 28 Dec)
         mix = cfg.get("daily_mix") or "S"
+        if "R" in mix:  # owner 28 Dec: one slot rotates day by day between Tenali / Panchatantra / Dadu
+            import datetime as _dt
+            rot = cfg.get("rotate", "TNB")
+            mix = mix.replace("R", rot[_dt.date.fromisoformat(today[:10]).toordinal() % len(rot)])
         # pick the first group in the mix that is still short today. Counting by position alone let a
         # dharmik video left over from yesterday (pending upload) take the Pari slot: 25 Dec made 3 dharmik, 0 Pari.
         def _grp(s):

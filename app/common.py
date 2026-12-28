@@ -34,9 +34,10 @@ DEFAULTS = {
     "music_volume": 0.55,
     "scenes_min": 10,
     "scenes_max": 14,
-    "max_per_run": 5,  # owner 25 Dec: Hariyali Van on hold, a daily quiz instead; 26 Dec: +1 Dadu Budhiram; 28 Dec: Pari Nagri on hold (≈3 views); owner: Tenali Rama + Panchatantra in the Pari/Hariyali places
+    "max_per_run": 3,  # owner 25 Dec: Hariyali Van on hold, a daily quiz instead; 26 Dec: +1 Dadu Budhiram; 28 Dec: Pari Nagri on hold (≈3 views); owner: Tenali Rama + Panchatantra in the Pari/Hariyali places
     "start_hour_ist": 17,      # daily videos only from 17:00 IST (one evening batch)
-    "daily_mix": "DDBTN",  # order of each day's videos: S = Hariyali Van, P = Pari Nagri (परी और जादू), D = dharmik
+    "daily_mix": "DDR",  # owner 28 Dec night: 3/day = 2 dharmik + 1 rotating (YouTube mass-production policy)
+    "rotate": "TNB",  # R slot: T = Tenali, N = Panchatantra, B = Dadu, one per day in turn; D = dharmik, S = Hariyali, P = Pari
     "images_per_video": 25,
     "vision_model": "@cf/meta/llama-4-scout-17b-16e-instruct",  # checks gods' pictures in dharmik videos
     "vision_check": True,

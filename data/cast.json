@@ -579,8 +579,84 @@
           "रामदीन"
         ]
       }
+    },
+    "tenali": {
+      "name": "Tenali Raman",
+      "hindi": "तेनाली रामा",
+      "look": "a clever, cheerful South Indian court poet of about forty, a man, slim, small black moustache, bright mischievous eyes, a red tilak on his forehead, a white turban with a red border, a cream kurta with a maroon shawl over one shoulder, white dhoti",
+      "voice_note": "witty, calm, playful, always one step ahead",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "+2Hz",
+        "rate": "+4%",
+        "aliases": [
+          "तेनाली",
+          "रामा"
+        ]
+      }
+    },
+    "maharaj": {
+      "name": "Maharaj",
+      "hindi": "महाराज",
+      "look": "a kind, dignified king of an old South Indian kingdom, a man in his forties, neat black moustache, a tall golden crown, golden silk robes with jewels, a pearl necklace, sitting on a carved golden throne",
+      "voice_note": "royal, warm, laughs loudly",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "-12Hz",
+        "rate": "-6%",
+        "aliases": [
+          "महाराज",
+          "राजा"
+        ]
+      }
+    },
+    "sharda": {
+      "name": "Sharda",
+      "hindi": "शारदा",
+      "look": "Tenali Raman's cheerful wife, a woman in her thirties, a green silk sari with a golden border, hair in a long braid with jasmine flowers, a small red bindi, gold bangles",
+      "voice_note": "practical, sweet, a little worried",
+      "tts": {
+        "voice": "hi-IN-SwaraNeural",
+        "pitch": "+0Hz",
+        "rate": "+2%",
+        "aliases": [
+          "शारदा"
+        ]
+      }
+    },
+    "kapi": {
+      "name": "Kapi the monkey",
+      "hindi": "कपि बंदर",
+      "look": "(an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree",
+      "voice_note": "cheerful, quick-thinking, kind",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "+18Hz",
+        "rate": "+8%",
+        "aliases": [
+          "कपि",
+          "बंदर"
+        ]
+      }
+    },
+    "magru": {
+      "name": "Magru the crocodile",
+      "hindi": "मगरू मगरमच्छ",
+      "look": "(an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river",
+      "voice_note": "slow, greedy, a bit silly",
+      "tts": {
+        "voice": "hi-IN-MadhurNeural",
+        "pitch": "-20Hz",
+        "rate": "-8%",
+        "aliases": [
+          "मगरू",
+          "मगरमच्छ"
+        ]
+      }
     }
   },
   "art_style_dharmik": "Bright, fresh, modern 2D digital cartoon illustration for children, like a new high-quality Indian animated kids series: vivid saturated colours, clean crisp outlines, smooth shading, shiny highlights, sunny cheerful light, sharp and new looking (never faded, old, sepia, aged-paper or vintage painting). Gods and goddesses have GROWN-UP ADULT body proportions (tall, mature, serene faces) as in traditional Hindu iconography — never cute toddlers — unless the description says 'Bal' (child form). Respectful, graceful devotional poses with a soft golden glow. No text or letters, 16:9 wide frame, nothing scary.",
-  "art_style_dadu": "Original bright 2D children's cartoon in a fresh modern Indian style, soft rounded shapes, clean thick outlines, cheerful warm colours, sunny Indian village backgrounds, big expressive eyes, friendly faces, gentle comedy, storybook look, no text or letters in the image, 16:9 wide frame, safe and gentle for children."
+  "art_style_dadu": "Original bright 2D children's cartoon in a fresh modern Indian style, soft rounded shapes, clean thick outlines, cheerful warm colours, sunny Indian village backgrounds, big expressive eyes, friendly faces, gentle comedy, storybook look, no text or letters in the image, 16:9 wide frame, safe and gentle for children.",
+  "art_style_tenali": "Original bright 2D children's cartoon in a warm Indian folk-tale style inspired by old South Indian temple towns, soft rounded shapes, clean outlines, rich warm colours (saffron, maroon, gold, green), stone palaces with carved pillars, big expressive eyes, friendly comic faces, gentle humour, storybook look, no text or letters in the image, 16:9 wide frame, safe for children.",
+  "art_style_panch": "Original bright 2D children's cartoon of a classic Indian animal fable, soft rounded shapes, thick clean outlines, lush green riverside jungle, big expressive eyes, friendly cute animals with clear animal bodies, warm sunlight, painted storybook backgrounds, no text or letters in the image, 16:9 wide frame, safe and gentle for children."
 }

@@ -3364,5 +3364,36 @@
   "moral": "अजीब बात हो तो डरो या घबराओ नहीं, ध्यान से देखो-सुनो और सच समझो; और कुएँ से हमेशा दूर रहो।",
   "category": "L",
   "world": "Rampur, a cheerful Indian village with a big peepal tree in the square, a small sweet shop, mud-and-brick houses with blue doors, a village well, a little school, mustard fields and a dusty lane."
+ },
+ {
+  "id": "t001",
+  "title": "तेनाली रामा और कुएँ के चोर",
+  "series": "tenali",
+  "sample": true,
+  "characters": [
+   "tenali",
+   "sharda",
+   "maharaj"
+  ],
+  "guest": "two comical clumsy thieves with striped shirts, one tall and thin, one short and round",
+  "plot": "Tenali hears two thieves hiding in his garden at night. Loudly he tells his wife the jewellery box is in the well; the thieves draw water all night to reach it, watering his whole dry garden. In the morning Tenali thanks them, the guards catch them, and the king laughs.",
+  "moral": "घबराने की जगह दिमाग़ लगाओ — सूझबूझ हर मुश्किल का हल है।",
+  "category": "H",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a small house with a garden and a well, coconut trees, warm sunlight and a moonlit night."
+ },
+ {
+  "id": "p001",
+  "title": "बंदर और मगरमच्छ",
+  "series": "panch",
+  "sample": true,
+  "characters": [
+   "kapi",
+   "magru"
+  ],
+  "guest": "Magru's wife, a lady crocodile with a pink flower behind one eye and a greedy smile",
+  "plot": "Kapi the monkey shares sweet jamuns with Magru the crocodile every day. Magru's wife wants the monkey's 'sweet heart'. Magru gives Kapi a ride on his back and tells the truth in the middle of the river. Kapi calmly says he left his heart on the tree; back at the bank he jumps to safety and ends the friendship with a smile and a lesson.",
+  "moral": "मुसीबत में घबराओ मत, ठंडे दिमाग़ से सोचो। और जो दोस्ती में धोखा दे, उस पर भरोसा मत करो।",
+  "category": "F",
+  "world": "A lush green riverside jungle in India with a big jamun tree full of purple fruit leaning over a wide calm river, lotus leaves and warm sunlight."
  }
 ]

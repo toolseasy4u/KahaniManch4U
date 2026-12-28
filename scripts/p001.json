@@ -1,0 +1,108 @@
+{
+ "title": "बंदर और मगरमच्छ",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! आज की कहानी है पंचतंत्र की, बंदर और मगरमच्छ। एक घने जंगल में एक बड़ी नदी बहती थी। नदी किनारे जामुन का एक बड़ा सा पेड़ था, और उस पेड़ पर रहता था कपि बंदर। मीठे-मीठे जामुन खाना और डाल-डाल पर झूलना, यही उसका काम था।",
+   "image_prompt": "A lush riverside jungle: a giant jamun tree full of purple fruit leaning over a wide calm river; Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree swinging happily on a branch, eating jamuns.",
+   "characters": [
+    "kapi"
+   ]
+  },
+  {
+   "narration": "एक दिन नदी से एक बड़ा मगरमच्छ धीरे-धीरे पेड़ के नीचे आया। उसका नाम था मगरू। मगरू बहुत थका और भूखा लग रहा था। कपि ने उसे देखा, और प्यार से कहा, \"नमस्ते भाई! भूख लगी है? लो, ये मीठे जामुन खाओ!\"",
+   "image_prompt": "Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river resting tiredly at the river bank under the jamun tree, looking up; Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree leaning down from a branch, offering a bunch of purple jamuns with a friendly smile.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "मगरू ने जामुन खाए, और उसकी आँखें चमक उठीं। फिर मगरू बोला, \"वाह! इतने मीठे जामुन मैंने कभी नहीं खाए!\" उस दिन से दोनों पक्के दोस्त बन गए। रोज़ कपि जामुन तोड़कर नीचे फेंकता, और मगरू मज़े से खाता।",
+   "image_prompt": "Happy friendship montage: Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree tossing jamuns down from the tree and Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river catching them in his mouth at the water's edge, both laughing; sunny day.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "एक दिन कपि ने कुछ जामुन मगरू की पत्नी के लिए भी भेजे। मगरू की पत्नी ने जामुन खाए और सोचने लगी। फिर मगरनी लालच से बोली, \"जो बंदर रोज़ इतने मीठे जामुन खाता है, उसका दिल कितना मीठा होगा! मुझे उस बंदर का दिल खाना है!\"",
+   "image_prompt": "Inside a muddy riverbank home: (an animal) Magru's wife, a lady crocodile with a pink flower behind one eye and a greedy smile eating jamuns and rubbing her chin greedily, Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river looking shocked and worried.",
+   "characters": [
+    "magru"
+   ]
+  },
+  {
+   "narration": "मगरू घबरा गया। वो बोला, \"नहीं-नहीं, कपि तो मेरा सबसे अच्छा दोस्त है!\" पर पत्नी ज़िद पर अड़ गई, और रूठकर मुँह फेर लिया। बेचारा मगरू क्या करता? वो दुखी मन से जामुन के पेड़ की तरफ़ चल पड़ा।",
+   "image_prompt": "Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river swimming slowly and sadly through the river towards the jamun tree, head down; in the background (an animal) Magru's wife, a lady crocodile with a pink flower behind one eye and a greedy smile with arms crossed, turned away.",
+   "characters": [
+    "magru"
+   ]
+  },
+  {
+   "narration": "मगरू पेड़ के नीचे पहुँचा। फिर मगरू बोला, \"दोस्त, मेरी पत्नी तुमसे मिलना चाहती है। चलो, मेरी पीठ पर बैठ जाओ, मैं तुम्हें अपने घर ले चलता हूँ।\" भोला कपि ख़ुश हो गया, और उछलकर मगरू की पीठ पर बैठ गया।",
+   "image_prompt": "Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree jumping happily onto the back of Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river at the river bank; the river sparkling, the jamun tree behind.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "मगरू नदी में तैरने लगा। चारों तरफ़ पानी ही पानी था। जब वो बीच नदी में पहुँचा, तो मगरू बोला, \"कपि, मुझे माफ़ करना। मेरी पत्नी तुम्हारा दिल खाना चाहती है।\"",
+   "image_prompt": "Middle of a wide river, no land nearby: Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree sitting on the back of Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river, the crocodile looking guilty, the monkey's eyes going wide in surprise.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "कपि डर गया, पर उसने घबराने की जगह ठंडे दिमाग़ से सोचा। फिर कपि मुस्कुराकर बोला, \"अरे भाई, ये बात पहले क्यों नहीं बताई? मेरा दिल तो मैं जामुन के पेड़ पर ही छोड़ आया! हम बंदर अपना दिल पेड़ पर रखते हैं। चलो, वापस चलकर ले आते हैं।\"",
+   "image_prompt": "Close-up: Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree on the crocodile's back, tapping his head with one finger and smiling calmly as if he has a clever idea; Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river looking puzzled.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "भोले मगरू ने बात मान ली, और वापस किनारे की तरफ़ तैर पड़ा। जैसे ही वो पेड़ के पास पहुँचा, कपि एक ही छलाँग में उछलकर सबसे ऊँची डाल पर पहुँच गया! धप्प!",
+   "image_prompt": "Action shot: Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree leaping from the crocodile's back high up into the jamun tree branches; Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river in the water below looking up in surprise, splash.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "पेड़ पर बैठकर कपि ने कहा, \"मगरू, दिल कोई पेड़ पर रखता है क्या? मैंने अपनी जान बचाने के लिए तरकीब लगाई। तुमने दोस्ती में धोखा दिया। अब हमारी दोस्ती ख़त्म।\" मगरू शर्म से सिर झुकाकर चुपचाप पानी में चला गया।",
+   "image_prompt": "Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree sitting safely on a high branch, wagging a finger wisely; below, Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river lowering his head in shame and slowly sinking back into the river.",
+   "characters": [
+    "kapi",
+    "magru"
+   ]
+  },
+  {
+   "narration": "तो बच्चों, इस कहानी से हमें दो सीख मिलती हैं। पहली, मुसीबत में घबराओ मत, ठंडे दिमाग़ से सोचो, तो रास्ता ज़रूर निकलता है। और दूसरी, जो दोस्ती में धोखा दे, उस पर फिर कभी आँख मूँदकर भरोसा मत करो।",
+   "image_prompt": "Golden evening over the river: Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree sitting peacefully on the jamun tree eating a jamun, the sun setting, birds flying home.",
+   "characters": [
+    "kapi"
+   ]
+  }
+ ],
+ "yt_title": "बंदर और मगरमच्छ 🐒🐊 | पंचतंत्र की कहानी | Monkey and Crocodile | बच्चों की कहानी",
+ "yt_description": "चतुर कपि बंदर रोज़ अपने दोस्त मगरू मगरमच्छ को मीठे जामुन खिलाता था। पर एक दिन बीच नदी में मगरू ने बताया कि उसकी पत्नी बंदर का दिल खाना चाहती है! फिर कपि ने अपनी जान कैसे बचाई? देखिए पंचतंत्र की ये मशहूर कहानी।\n\nइस कहानी की सीख: मुसीबत में घबराओ मत, ठंडे दिमाग़ से सोचो। और जो दोस्ती में धोखा दे, उस पर भरोसा मत करो।\n\nKahaniManch4U पर बच्चों के लिए पंचतंत्र की सीख भरी कहानियाँ।\n\n#पंचतंत्र #panchatantra #बंदरऔरमगरमच्छ #हिंदीकहानी #बच्चोंकीकहानी #hindikahani #kidsstory #KahaniManch4U",
+ "yt_tags": [
+  "बंदर और मगरमच्छ",
+  "bandar aur magarmach",
+  "monkey and crocodile story",
+  "पंचतंत्र की कहानियाँ",
+  "panchatantra stories in hindi",
+  "panchtantra ki kahani",
+  "hindi kahani",
+  "हिंदी कहानी",
+  "बच्चों की कहानी",
+  "kids story hindi",
+  "moral story",
+  "jungle ki kahani",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "Kapi, (an animal) a friendly, clever brown monkey with a long curly tail, cream face, big bright eyes and a cheeky smile, living on a big jamun tree sitting on the back of Magru, (an animal) a big green crocodile with a long snout, round friendly-silly eyes and a toothy but comical grin, living in the river in the middle of a sparkling river, the monkey looking surprised, the crocodile with a sneaky grin, the jamun tree far behind.",
+ "question": "बच्चों, बताओ, कपि ने अपनी जान बचाने के लिए क्या तरकीब लगाई? कमेंट में लिखो!"
+}

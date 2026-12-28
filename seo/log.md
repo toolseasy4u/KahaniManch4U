@@ -20,3 +20,14 @@
 **Apply run 52065672926:** 5 ✅, 0 ❌.
 
 **Ideas for owner:** more धार्मिक stories (390 avg vs 36 for Hariyali Van); more "कैसे होता है?" 3D science; Pari Nagri / Dadu / compilations / Shorts get ~2 views each — watch before making more.
+
+## 2026-12-28
+**Key numbers:** subscribers 44 (+1 vs 27 Dec) · total views 7,670 (+470) · 100 uploads (oldest 13 days). Analytics now WORKS (28d watch data + traffic sources); search-terms query returned a YouTube HTTP 500 (temporary API error), so no search terms yet.
+
+**Traffic sources (28d):** Suggested/related videos 6,498 of ~6,966 views (93%) · channel page 218 · other YT pages 106 · subscribers 54 · YouTube search only 37 · Shorts feed 2. → Views come from YouTube recommending our videos next to other videos, not from search; topic matters far more than keyword tweaks.
+
+**Views per video by series:** Dharmik 372 avg (median 130, 18 videos, avg view % 23) · Knowledge 3D 56 (median 38, 8) · Hariyali Van/other 32 (median 4.5, 18) · Quiz 21 (3; avg view % 31, best retention) · Pari Nagri 4 (9) · Shorts 2 (34) · Compilations 2 (7; avg view % <1) · Dadu Budhiram 1 (3, all ≤2 days old).
+
+**Top 5:** 0voFetaJM58 गणेश जी और चंदा मामा 1,834 · maX24oGjbDg गोवर्धन पर्वत 1,292 · 2B5H1J25-Jw कान्हा और साफ़ यमुना 777 · DqdlJvLovjk सुदामा और कृष्ण की दोस्ती 658 · 6jayRMmjC7Y बाल हनुमान और सूरज 538.
+
+**Changes:** none this run — the weekly limit (5) was already used on 27 Dec; those 5 videos are locked until 26 Jan. Next candidates (≥10 days, low views): d01WYH4yfWs गोलू का बड़ा दिल 12, g2KW5BTKjEM मीठू का गाना 10 (avg view % 6.6), dygoRTbA4aI बारिश की पहली बूँद 28, cQmiecJMsHw नदी पार का पुल 6, nzCanlSSR_0 मीठू और झूठी कहानी 5. Re-check the 27 Dec changes next week.

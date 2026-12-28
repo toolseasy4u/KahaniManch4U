@@ -1,119 +1,120 @@
 {
-  "title": "मीठू की उड़ान",
-  "scenes": [
-    {
-      "narration": "नमस्ते बच्चों! हरियाली वन की नदी आज धूप में चम-चम चमक रही है। नदी के इस पार बड़ा-सा बरगद है, और उस पार है रसीले आमों का बाग़। सारे पंछी फुर्र-फुर्र उड़कर उस पार जाते हैं। पर हमारा मीठू तोता? वो किनारे की डाल पर बैठा बस देखता रहता है।",
-      "image_prompt": "Wide sunny morning view across the sparkling river of Hariyali Van: the banyan tree on this side, a mango orchard full of yellow mangoes on the far side, small birds flying across, and Mithu the parrot sitting alone on a riverside branch looking across.",
-      "characters": [
-        "mithu"
-      ]
-    },
-    {
-      "narration": "मीठू पेड़ पर बैठकर गाने तो खूब गाता था, \"टें-टें, मैं हूँ मीठू, गाना गाऊँ सबसे मीठा!\" पर जैसे ही नदी की तरफ़ देखता, उसके पंख काँपने लगते। नीचे पानी बहता, कल-कल-कल। मीठू सोचता, \"अगर बीच में थक गया तो? अगर छपाक से पानी में गिर गया तो?\"",
-      "image_prompt": "Close-up of Mithu the parrot on a branch, first singing happily with beak open, then peeking down nervously at the flowing water below with trembling wing tips and wide worried eyes; river glittering beneath.",
-      "characters": [
-        "mithu"
-      ]
-    },
-    {
-      "narration": "इसलिए मीठू आम खाने के लिए नदी के पत्थरों पर फुदक-फुदककर जाता, टप, टप, टप! बहुत धीरे-धीरे। एक मेंढक ने टर्राकर पूछा, \"अरे मीठू, तुम तो तोते हो, उड़ते क्यों नहीं?\" मीठू ने चोंच नीचे कर ली और धीरे से बोला, \"बस... आज पैदल चलने का मन है।\"",
-      "image_prompt": "Low angle along the river: Mithu the parrot hopping carefully from one stepping stone to another, a cheerful green frog on a lily pad asking him something with a puzzled face, Mithu looking down shyly.",
-      "characters": [
-        "mithu"
-      ]
-    },
-    {
-      "narration": "एक दिन पत्थर पर फुदकते हुए मीठू का पैर फिसला, छपाक! उसकी पूँछ भीग गई। किनारे पर धूप सेंकती दादी कछुआ ने ये देखा। दादी ने प्यार से पूछा, \"मीठू बेटा, तुम उड़कर क्यों नहीं जाते?\" मीठू की आँखें भर आईं। मीठू बोला, \"दादी, मुझे नदी के ऊपर उड़ने से डर लगता है।\"",
-      "image_prompt": "Mithu the parrot sitting on a stone with a dripping wet tail and teary eyes, Dadi the tortoise resting on the sunny river bank in her white shawl, looking at him kindly over her round spectacles; gentle midday light.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "दादी मुस्कुराईं और बोलीं, \"डर लगना कोई बुरी बात नहीं, मीठू। जब मैं छोटी थी, मुझे भी तैरने से डर लगता था। तो मैंने पहले दिन सिर्फ़ पैर भिगोए। दूसरे दिन थोड़ा आगे गई। एक-एक छोटा कदम!\" मीठू ने हैरानी से पूछा, \"सच में दादी? आप भी डरती थीं?\"",
-      "image_prompt": "Two-shot on the river bank: Dadi the tortoise telling a story with one hand raised, a soft dreamy thought-cloud picture of a tiny baby tortoise dipping one foot in the water; Mithu listening with big surprised eyes.",
-      "characters": [
-        "dadi",
-        "mithu"
-      ]
-    },
-    {
-      "narration": "दादी ने कहा, \"चलो, हम भी छोटे-छोटे कदमों से शुरू करते हैं। आज तुम सिर्फ़ इस डाल से उस डाल तक उड़ोगे।\" दोनों डालें बिल्कुल पास-पास थीं। मीठू ने गहरी साँस ली, एक, दो, तीन... फुर्र! और वो दूसरी डाल पर था। मीठू चहका, \"अरे! ये तो बहुत आसान था!\"",
-      "image_prompt": "Mithu the parrot mid-hop between two close branches of a low guava tree, wings open, a surprised happy face; Dadi the tortoise watching from below and clapping; leafy close framing.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "अगले दिन दादी ने दो डालों के बीच थोड़ी ज़्यादा दूरी चुनी। फिर उसके अगले दिन, एक पेड़ से दूसरे पेड़ तक। हर दिन मीठू थोड़ा और दूर उड़ता। और हर शाम दादी उसकी डाल पर एक लाल फूल बाँध देतीं। मीठू ने गाना बनाया, \"आज थोड़ा, कल थोड़ा, रोज़ उड़ूँ मैं थोड़ा-थोड़ा!\"",
-      "image_prompt": "Sequence-style wide shot at sunset: a row of trees with little red flowers tied on several branches marking Mithu's practice flights, Mithu flying happily between two trees while singing, Dadi the tortoise smiling below.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "फिर एक दिन दादी बोलीं, \"आज नदी के बीच वाले बड़े पत्थर तक उड़ना है। मैं नीचे पानी में तुम्हारे साथ-साथ तैरूँगी।\" मीठू का दिल धक्-धक् करने लगा। पर नीचे देखा, तो दादी पानी में मुस्कुरा रही थीं। मीठू ने पंख फैलाए, फड़-फड़-फड़, और... धप्प! वो पत्थर पर पहुँच गया!",
-      "image_prompt": "Dynamic shot over the river: Mithu the parrot flapping hard toward a big round rock in the middle of the water, Dadi the tortoise swimming just below him with her head up and an encouraging smile, sparkling ripples, bright morning.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "पत्थर पर बैठकर मीठू ज़ोर से हँसा। मीठू बोला, \"दादी, बीच में हवा का झोंका आया, मैं थोड़ा डगमगाया, पर गिरा नहीं!\" दादी ने पानी से सिर निकालकर कहा, \"देखा? डर तब छोटा होता है, जब हम उसके सामने एक छोटा कदम रखते हैं।\" उस रात मीठू सपने में भी उड़ता रहा।",
-      "image_prompt": "Mithu the parrot proudly standing on the middle rock with wings on his hips and a huge laugh, Dadi the tortoise floating beside the rock with only her head and shell above water, both happy; then a small inset feeling of night with stars.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "और फिर आया वो बड़ा दिन! सुबह-सुबह मीठू नदी के किनारे खड़ा था। सामने पूरी चौड़ी नदी, और उस पार आमों का बाग़। मीठू ने आँखें बंद कीं, अपना गाना गुनगुनाया, और उड़ चला! इस पार से... बीच वाले पत्थर के ऊपर से... और... उस पार!",
-      "image_prompt": "Big wide heroic shot: Mithu the parrot flying high over the whole wide river with wings fully spread and a joyful face, the middle rock below, the mango orchard ahead glowing in golden morning sunlight.",
-      "characters": [
-        "mithu"
-      ]
-    },
-    {
-      "narration": "उस पार पहुँचकर मीठू ने एक बड़ा-सा पीला आम पकड़ा। मीठू खुशी से चिल्लाया, \"दादी! मैंने कर दिखाया! मैं नदी पार कर गया!\" उधर से दादी ने अपनी छड़ी हिलाई। फिर मीठू आम लेकर वापस उड़ आया। दादी को आम देकर मीठू बोला, \"ये आपके लिए, मेरी सबसे प्यारी टीचर!\"",
-      "image_prompt": "Mithu the parrot landing beside Dadi the tortoise on the river bank and offering her a big ripe yellow mango with both wings, Dadi laughing happily with her walking stick raised; warm late-morning light.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "मीठू के पंख सहलाते हुए दादी बोलीं, \"शाबाश मीठू! तुमने एक दिन में नहीं, रोज़ थोड़ा-थोड़ा करके अपना डर जीता है। बच्चों, कोई काम डरावना लगे, तो उसे छोटे-छोटे कदमों में बाँट लो। याद रखना, छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं।\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
-      "image_prompt": "Warm closing shot on the river bank: Dadi the tortoise gently stroking Mithu's wing, both sitting with the half-eaten mango between them, waving goodbye toward the viewer, the river and mango orchard glowing behind.",
-      "characters": [
-        "dadi",
-        "mithu"
-      ]
-    }
-  ],
-  "yt_title": "मीठू की उड़ान 🦜 | छोटे कदमों से डर भगाओ | हिंदी कहानी",
-  "yt_description": "मीठू तोता गाने तो सबसे मीठे गाता है, पर नदी के ऊपर उड़ने से उसे बहुत डर लगता है! क्या दादी कछुआ की छोटी-छोटी कदमों वाली तरकीब मीठू को नदी पार करवा पाएगी?\n\nइस कहानी की सीख: छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं। डर लगना बुरी बात नहीं, रोज़ थोड़ी-सी कोशिश करो।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
-  "yt_tags": [
-    "hindi kahani",
-    "हिंदी कहानी",
-    "बच्चों की कहानी",
-    "bachon ki kahani",
-    "moral stories for kids",
-    "parrot story",
-    "तोते की कहानी",
-    "dar ko kaise bhagaye",
-    "courage story for kids",
-    "fear story hindi",
-    "tortoise story",
-    "hindi cartoon",
-    "bedtime stories hindi",
-    "hariyali van",
-    "naitik kahaniyan",
-    "KahaniManch4U"
-  ],
-  "thumbnail_prompt": "Mithu the green parrot flying bravely over a sparkling river with a big joyful face, Dadi the tortoise swimming below cheering him on, mango orchard on the far bank, bright sunny sky.",
-  "question": "बच्चों, बताओ, दादी ने मीठू का डर भगाने के लिए कौन-सी तरकीब बताई?"
+ "title": "मीठू की उड़ान",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! हरियाली वन की नदी आज धूप में चम-चम चमक रही है। नदी के इस पार बड़ा-सा बरगद है, और उस पार है रसीले आमों का बाग़। सारे पंछी फुर्र-फुर्र उड़कर उस पार जाते हैं। पर हमारा मीठू तोता? वो किनारे की डाल पर बैठा बस देखता रहता है।",
+   "image_prompt": "Wide sunny morning view across the sparkling river of Hariyali Van: the banyan tree on this side, a mango orchard full of yellow mangoes on the far side, small birds flying across, and Mithu the parrot sitting alone on a riverside branch looking across.",
+   "characters": [
+    "mithu"
+   ]
+  },
+  {
+   "narration": "मीठू पेड़ पर बैठकर गाने तो खूब गाता था, \"टें-टें, मैं हूँ मीठू, गाना गाऊँ सबसे मीठा!\" पर जैसे ही नदी की तरफ़ देखता, उसके पंख काँपने लगते। नीचे पानी बहता, कल-कल-कल। मीठू सोचता, \"अगर बीच में थक गया तो? अगर छपाक से पानी में गिर गया तो?\"",
+   "image_prompt": "Close-up of Mithu the parrot on a branch, first singing happily with beak open, then peeking down nervously at the flowing water below with trembling wing tips and wide worried eyes; river glittering beneath.",
+   "characters": [
+    "mithu"
+   ]
+  },
+  {
+   "narration": "इसलिए मीठू आम खाने के लिए नदी के पत्थरों पर फुदक-फुदककर जाता, टप, टप, टप! बहुत धीरे-धीरे। एक मेंढक ने टर्राकर पूछा, \"अरे मीठू, तुम तो तोते हो, उड़ते क्यों नहीं?\" मीठू ने चोंच नीचे कर ली और धीरे से बोला, \"बस... आज पैदल चलने का मन है।\"",
+   "image_prompt": "Low angle along the river: Mithu the parrot hopping carefully from one stepping stone to another, a cheerful green frog on a lily pad asking him something with a puzzled face, Mithu looking down shyly.",
+   "characters": [
+    "mithu"
+   ]
+  },
+  {
+   "narration": "एक दिन पत्थर पर फुदकते हुए मीठू का पैर फिसला, छपाक! उसकी पूँछ भीग गई। किनारे पर धूप सेंकती दादी कछुआ ने ये देखा। दादी ने प्यार से पूछा, \"मीठू बेटा, तुम उड़कर क्यों नहीं जाते?\" मीठू की आँखें भर आईं। मीठू बोला, \"दादी, मुझे नदी के ऊपर उड़ने से डर लगता है।\"",
+   "image_prompt": "Mithu the parrot sitting on a stone with a dripping wet tail and teary eyes, Dadi the tortoise resting on the sunny river bank in her white shawl, looking at him kindly over her round spectacles; gentle midday light.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "दादी मुस्कुराईं और बोलीं, \"डर लगना कोई बुरी बात नहीं, मीठू। जब मैं छोटी थी, मुझे भी तैरने से डर लगता था। तो मैंने पहले दिन सिर्फ़ पैर भिगोए। दूसरे दिन थोड़ा आगे गई। एक-एक छोटा कदम!\" मीठू ने हैरानी से पूछा, \"सच में दादी? आप भी डरती थीं?\"",
+   "image_prompt": "Two-shot on the river bank: Dadi the tortoise telling a story with one hand raised, a soft dreamy thought-cloud picture of a tiny baby tortoise dipping one foot in the water; Mithu listening with big surprised eyes.",
+   "characters": [
+    "dadi",
+    "mithu"
+   ]
+  },
+  {
+   "narration": "दादी ने कहा, \"चलो, हम भी छोटे-छोटे कदमों से शुरू करते हैं। आज तुम सिर्फ़ इस डाल से उस डाल तक उड़ोगे।\" दोनों डालें बिल्कुल पास-पास थीं। मीठू ने गहरी साँस ली, एक, दो, तीन... फुर्र! और वो दूसरी डाल पर था। मीठू चहका, \"अरे! ये तो बहुत आसान था!\"",
+   "image_prompt": "Mithu the parrot mid-hop between two close branches of a low guava tree, wings open, a surprised happy face; Dadi the tortoise watching from below and clapping; leafy close framing.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "अगले दिन दादी ने दो डालों के बीच थोड़ी ज़्यादा दूरी चुनी। फिर उसके अगले दिन, एक पेड़ से दूसरे पेड़ तक। हर दिन मीठू थोड़ा और दूर उड़ता। और हर शाम दादी उसकी डाल पर एक लाल फूल बाँध देतीं। मीठू ने गाना बनाया, \"आज थोड़ा, कल थोड़ा, रोज़ उड़ूँ मैं थोड़ा-थोड़ा!\"",
+   "image_prompt": "Sequence-style wide shot at sunset: a row of trees with little red flowers tied on several branches marking Mithu's practice flights, Mithu flying happily between two trees while singing, Dadi the tortoise smiling below.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "फिर एक दिन दादी बोलीं, \"आज नदी के बीच वाले बड़े पत्थर तक उड़ना है। मैं नीचे पानी में तुम्हारे साथ-साथ तैरूँगी।\" मीठू का दिल धक्-धक् करने लगा। पर नीचे देखा, तो दादी पानी में मुस्कुरा रही थीं। मीठू ने पंख फैलाए, फड़-फड़-फड़, और... धप्प! वो पत्थर पर पहुँच गया!",
+   "image_prompt": "Dynamic shot over the river: Mithu the parrot flapping hard toward a big round rock in the middle of the water, Dadi the tortoise swimming just below him with her head up and an encouraging smile, sparkling ripples, bright morning.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "पत्थर पर बैठकर मीठू ज़ोर से हँसा। मीठू बोला, \"दादी, बीच में हवा का झोंका आया, मैं थोड़ा डगमगाया, पर गिरा नहीं!\" दादी ने पानी से सिर निकालकर कहा, \"देखा? डर तब छोटा होता है, जब हम उसके सामने एक छोटा कदम रखते हैं।\" उस रात मीठू सपने में भी उड़ता रहा।",
+   "image_prompt": "Mithu the parrot proudly standing on the middle rock with wings on his hips and a huge laugh, Dadi the tortoise floating beside the rock with only her head and shell above water, both happy; then a small inset feeling of night with stars.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "और फिर आया वो बड़ा दिन! सुबह-सुबह मीठू नदी के किनारे खड़ा था। सामने पूरी चौड़ी नदी, और उस पार आमों का बाग़। मीठू ने आँखें बंद कीं, अपना गाना गुनगुनाया, और उड़ चला! इस पार से... बीच वाले पत्थर के ऊपर से... और... उस पार!",
+   "image_prompt": "Big wide heroic shot: Mithu the parrot flying high over the whole wide river with wings fully spread and a joyful face, the middle rock below, the mango orchard ahead glowing in golden morning sunlight.",
+   "characters": [
+    "mithu"
+   ]
+  },
+  {
+   "narration": "उस पार पहुँचकर मीठू ने एक बड़ा-सा पीला आम पकड़ा। मीठू खुशी से चिल्लाया, \"दादी! मैंने कर दिखाया! मैं नदी पार कर गया!\" उधर से दादी ने अपनी छड़ी हिलाई। फिर मीठू आम लेकर वापस उड़ आया। दादी को आम देकर मीठू बोला, \"ये आपके लिए, मेरी सबसे प्यारी टीचर!\"",
+   "image_prompt": "Mithu the parrot landing beside Dadi the tortoise on the river bank and offering her a big ripe yellow mango with both wings, Dadi laughing happily with her walking stick raised; warm late-morning light.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "मीठू के पंख सहलाते हुए दादी बोलीं, \"शाबाश मीठू! तुमने एक दिन में नहीं, रोज़ थोड़ा-थोड़ा करके अपना डर जीता है। बच्चों, कोई काम डरावना लगे, तो उसे छोटे-छोटे कदमों में बाँट लो। याद रखना, छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं।\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+   "image_prompt": "Warm closing shot on the river bank: Dadi the tortoise gently stroking Mithu's wing, both sitting with the half-eaten mango between them, waving goodbye toward the viewer, the river and mango orchard glowing behind.",
+   "characters": [
+    "dadi",
+    "mithu"
+   ]
+  }
+ ],
+ "yt_title": "मीठू की उड़ान 🦜 | छोटे कदमों से डर भगाओ | हिंदी कहानी",
+ "yt_description": "मीठू तोता गाने तो सबसे मीठे गाता है, पर नदी के ऊपर उड़ने से उसे बहुत डर लगता है! क्या दादी कछुआ की छोटी-छोटी कदमों वाली तरकीब मीठू को नदी पार करवा पाएगी?\n\nइस कहानी की सीख: छोटे-छोटे कदमों से बड़ा डर भी जीत लेते हैं। डर लगना बुरी बात नहीं, रोज़ थोड़ी-सी कोशिश करो।\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #cartoon #bedtimestories #हरियालीवन #KahaniManch4U",
+ "yt_tags": [
+  "hindi kahani",
+  "हिंदी कहानी",
+  "बच्चों की कहानी",
+  "bachon ki kahani",
+  "moral stories for kids",
+  "parrot story",
+  "तोते की कहानी",
+  "dar ko kaise bhagaye",
+  "courage story for kids",
+  "fear story hindi",
+  "tortoise story",
+  "hindi cartoon",
+  "bedtime stories hindi",
+  "hariyali van",
+  "naitik kahaniyan",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "Mithu the green parrot flying bravely over a sparkling river with a big joyful face, Dadi the tortoise swimming below cheering him on, mango orchard on the far bank, bright sunny sky.",
+ "question": "बच्चों, बताओ, दादी ने मीठू का डर भगाने के लिए कौन-सी तरकीब बताई?",
+ "thumb_text_en": "Mithu's Big Flight"
 }

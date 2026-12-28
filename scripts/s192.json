@@ -1,132 +1,133 @@
 {
-  "title": "अजनबी की मीठी बात",
-  "scenes": [
-    {
-      "narration": "नमस्ते बच्चों! आज चलते हैं बादलों पर तैरती हमारी प्यारी परी नगरी में। सुबह की धूप में इंद्रधनुष के पुल चमक रहे थे और चाँद-फूल धीरे-धीरे झूम रहे थे। चंदा परी अपनी नन्ही छड़ी घुमा-घुमाकर नया जादू सीख रही थी, और उसके कंधे पर बैठा था उसका पक्का दोस्त, जुगनू।",
-      "image_prompt": "Wide sunny morning view of Pari Nagri floating on soft pink and white clouds: mushroom cottages, shining rainbow bridges, moon-flowers swaying; little fairy Chanda Pari with warm brown skin, two puffy pigtails with star clips, lavender sparkly frock and small silver butterfly wings, twirling her star wand, tiny firefly Jugnu with a red scarf sitting on her shoulder.",
-      "characters": [
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "चंदा परी ने छड़ी घुमाई और बोली, \"टिम-टिम, फूल बनो तितली!\" पर फूल बन गया एक छोटा-सा हरा मेंढक, टर्र-टर्र! जुगनू हँसते-हँसते लोटपोट होकर बोला, \"चंदा, तुम्हारा जादू तो आज मेंढक-मोड में है!\" दोनों खिलखिलाते हुए खेलने के लिए सितारों वाली सीढ़ियों की ओर उड़ चले।",
-      "image_prompt": "Funny close-up in a glowing garden: Chanda Pari looking surprised with her wand sparkling as a small cute green frog sits where a flower was, Jugnu rolling with laughter in the air, his tail light blinking; bright morning light.",
-      "characters": [
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "सितारों वाली सीढ़ियाँ नीचे धरती के गाँव तक जाती थीं। जाते-जाते जुगनू को याद आया। जुगनू ने धीरे से कहा, \"चंदा, नानी परी ने कहा था ना, सीढ़ियों के पास खेलना हो तो पहले बताकर आना।\" चंदा परी ने सिर हिलाया, \"हाँ जुगनू, बस यहीं पास में खेलेंगे।\"",
-      "image_prompt": "Medium shot at the edge of the cloud town: a path of glowing golden stepping stars curving down toward a tiny green village far below; Chanda Pari and Jugnu hovering near the top step, Jugnu raising a tiny finger as if reminding her, Chanda nodding.",
-      "characters": [
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "तभी अचानक एक बैंगनी छाता हवा में तैरता हुआ आया, फुर्र्र! छाते के नीचे लटके थे एक अजीब-से अंकल। लंबा बैंगनी कोट, ऊँची हिलती-डुलती टोपी, और घुँघराली मूँछें। अंकल ने मीठी आवाज़ में कहा, \"अरे वाह! कितनी प्यारी नन्ही परी है!\"",
-      "image_prompt": "Wide shot in the bright sky beside the star steps: a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary), floating down under the umbrella with a big cheesy grin; Chanda Pari and Jugnu looking up at him curiously, pink clouds around.",
-      "characters": [
-        "chanda",
-        "jugnu",
-        "guest"
-      ]
-    },
-    {
-      "narration": "अंकल ने जेब से एक चमकती टॉफ़ी निकाली। वो टॉफ़ी कभी लाल होती, कभी नीली, कभी पीली, टिंग-टिंग! अंकल मुस्कुराकर बोले, \"ये जादुई टॉफ़ी है। इसे खाओगी तो सबसे तेज़ उड़ोगी! मेरे पास बादलों के पीछे टॉफ़ियों का पूरा महल है। चलो मेरे साथ!\"",
-      "image_prompt": "Close-up: the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) holding out a glowing candy that shines in rainbow colours, sparkles around it; Chanda Pari's eyes wide with wonder, Jugnu peeking from behind her pigtail.",
-      "characters": [
-        "chanda",
-        "jugnu",
-        "guest"
-      ]
-    },
-    {
-      "narration": "फिर अंकल ने आँख मारकर धीरे से कहा, \"पर सुनो, ये हमारा सीक्रेट है। किसी को बताना मत, नानी परी को भी नहीं!\" टॉफ़ी से स्ट्रॉबेरी की खुशबू आ रही थी, म्म्म! चंदा परी का मन ललचा गया। जुगनू की रोशनी डर के मारे टिम-टिम करने लगी।",
-      "image_prompt": "Medium shot: the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) winking and putting a finger to his lips, holding the colourful candy; Chanda Pari sniffing the sweet smell with a tempted look, little Jugnu beside her with a worried face and a flickering tail light.",
-      "characters": [
-        "chanda",
-        "jugnu",
-        "guest"
-      ]
-    },
-    {
-      "narration": "तभी चंदा परी को नानी परी की बात याद आई। नानी परी ने एक दिन समझाया था, \"जो अजनबी कहे कि बात छुपाओ, उसके साथ कभी मत जाना। अच्छे लोग कभी नहीं कहते कि बड़ों से छुपाओ।\" चंदा परी ने अपनी छड़ी कसकर पकड़ ली और गहरी साँस ली।",
-      "image_prompt": "Dreamy memory scene with a soft rainbow glow: kind grandmother fairy Nani Pari with silver hair in a bun, round spectacles, pale pink saree with silver stars and rainbow-tinted wings, gently explaining with a raised finger to Chanda Pari in a cosy mushroom cottage; Chanda listening carefully.",
-      "characters": [
-        "nani_pari",
-        "chanda"
-      ]
-    },
-    {
-      "narration": "चंदा परी ने हाथ पीछे करके ज़ोर से कहा, \"नहीं अंकल! मैं आपको नहीं जानती। मैं नानी परी से पूछे बिना कहीं नहीं जाऊँगी!\" अंकल बोले, \"अरे, बस एक मिनट...\" पर चंदा परी रुकी नहीं। उसने जुगनू का हाथ पकड़ा और सीधे सितारा-मीनार की ओर उड़ चली, ज़ूऊऊम!",
-      "image_prompt": "Action shot: Chanda Pari flying away fast toward a tall silver star-tower with a determined brave face, holding Jugnu's tiny hand, sparkles trailing behind; the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) left behind looking puzzled, still holding out the candy.",
-      "characters": [
-        "chanda",
-        "jugnu",
-        "guest"
-      ]
-    },
-    {
-      "narration": "सितारा-मीनार में नानी परी चाय की चुस्की ले रही थीं। चंदा परी हाँफते हुए बोली, \"नानी! नानी! एक अजनबी अंकल मुझे जादुई टॉफ़ी देकर अपने साथ ले जाना चाहते थे, और कह रहे थे किसी को मत बताना!\" नानी परी ने कप रखा और चंदा को प्यार से गले लगा लिया।",
-      "image_prompt": "Inside a round silver star-tower room with big windows and floating books: Chanda Pari rushing in breathless and telling Nani Pari, who puts down a teacup and opens her arms to hug her; Jugnu hovering close; warm daylight.",
-      "characters": [
-        "chanda",
-        "nani_pari",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "नानी परी अपनी टेढ़ी छड़ी लेकर चंदा और जुगनू के साथ सीढ़ियों तक आईं। अंकल ने नानी परी को देखा। फिर अंकल ने कंधे उचकाए और बोले, \"ओहो, बड़ी परी आ गईं!\" उन्होंने अपना बैंगनी छाता खोला और गुब्बारे की तरह फुर्र से उड़ गए। उनकी टोपी भी पीछे-पीछे उछलती चली गई, पॉप!",
-      "image_prompt": "Funny wide shot at the star steps: Nani Pari standing calmly with her crooked silver wand, Chanda Pari and Jugnu beside her; the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) shrugging and floating far away under his open umbrella like a balloon, his tall hat bouncing after him in the sky.",
-      "characters": [
-        "nani_pari",
-        "chanda",
-        "jugnu",
-        "guest"
-      ]
-    },
-    {
-      "narration": "नानी परी मुस्कुराकर बोलीं, \"शाबाश चंदा! तुमने तीन सबसे बड़े जादू किए। पहला, ज़ोर से नहीं बोला। दूसरा, तुरंत दूर चली गई। तीसरा, आकर बड़ों को बता दिया।\" जुगनू खुशी से चमका और गाने लगा, \"ना बोलो, दूर भागो, घर आकर सब बताओ!\"",
-      "image_prompt": "Cheerful medium shot on a rainbow bridge in the afternoon: Nani Pari proudly counting three on her fingers, Chanda Pari beaming, Jugnu dancing in the air singing with his light glowing brightly, little sparkle stars bursting around them.",
-      "characters": [
-        "nani_pari",
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "नानी परी ने सबकी ओर देखकर कहा, \"मेरे नन्हे सितारों, किसी अजनबी के साथ कहीं मत जाओ, चाहे वो टॉफ़ी दे, खिलौना दे या मीठी बातें करे। और जो भी हो, बड़ों को तुरंत बताओ। मम्मी-पापा से कोई सीक्रेट नहीं!\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
-      "image_prompt": "Warm closing scene at golden sunset in the moon-flower garden: Nani Pari with her arms around Chanda Pari and Jugnu, all three smiling and waving toward the viewer, rainbow bridges and glowing mushroom cottages behind them.",
-      "characters": [
-        "nani_pari",
-        "chanda",
-        "jugnu"
-      ]
-    }
-  ],
-  "yt_title": "अजनबी की जादुई टॉफ़ी 🍬🪄 | परी नगरी | अजनबी के साथ मत जाओ | हिंदी कहानी",
-  "yt_description": "एक अजनबी अंकल चंदा परी को चमकती जादुई टॉफ़ी देकर अपने साथ ले जाना चाहते थे, और बोले, किसी को मत बताना! चंदा परी ने क्या किया?\n\nइस कहानी की सीख: किसी अजनबी के साथ कहीं मत जाओ, बड़ों को तुरंत बताओ।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ हर हफ़्ते नया जादू और नई सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #strangerdanger #KahaniManch4U",
-  "yt_tags": [
-    "परी नगरी",
-    "pari nagri",
-    "परी की कहानी",
-    "fairy tales in hindi",
-    "chanda pari",
-    "चंदा परी",
-    "stranger danger for kids",
-    "अजनबी से सावधान",
-    "safety story for kids",
-    "hindi kahani",
-    "हिंदी कहानी",
-    "बच्चों की कहानी",
-    "kids story hindi",
-    "moral story",
-    "jadui kahani",
-    "KahaniManch4U"
-  ],
-  "thumbnail_prompt": "Little fairy Chanda Pari with puffy pigtails, lavender sparkly frock and silver wings bravely holding up her hand to say no, Jugnu the firefly beside her, a silly stranger in a purple coat and wobbly hat floating away under a purple umbrella in a bright pink-cloud sky.",
-  "question": "बच्चों, बताओ, अगर कोई अजनबी आपको टॉफ़ी दे और साथ चलने को कहे, तो आप क्या करोगे?"
+ "title": "अजनबी की मीठी बात",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! आज चलते हैं बादलों पर तैरती हमारी प्यारी परी नगरी में। सुबह की धूप में इंद्रधनुष के पुल चमक रहे थे और चाँद-फूल धीरे-धीरे झूम रहे थे। चंदा परी अपनी नन्ही छड़ी घुमा-घुमाकर नया जादू सीख रही थी, और उसके कंधे पर बैठा था उसका पक्का दोस्त, जुगनू।",
+   "image_prompt": "Wide sunny morning view of Pari Nagri floating on soft pink and white clouds: mushroom cottages, shining rainbow bridges, moon-flowers swaying; little fairy Chanda Pari with warm brown skin, two puffy pigtails with star clips, lavender sparkly frock and small silver butterfly wings, twirling her star wand, tiny firefly Jugnu with a red scarf sitting on her shoulder.",
+   "characters": [
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "चंदा परी ने छड़ी घुमाई और बोली, \"टिम-टिम, फूल बनो तितली!\" पर फूल बन गया एक छोटा-सा हरा मेंढक, टर्र-टर्र! जुगनू हँसते-हँसते लोटपोट होकर बोला, \"चंदा, तुम्हारा जादू तो आज मेंढक-मोड में है!\" दोनों खिलखिलाते हुए खेलने के लिए सितारों वाली सीढ़ियों की ओर उड़ चले।",
+   "image_prompt": "Funny close-up in a glowing garden: Chanda Pari looking surprised with her wand sparkling as a small cute green frog sits where a flower was, Jugnu rolling with laughter in the air, his tail light blinking; bright morning light.",
+   "characters": [
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "सितारों वाली सीढ़ियाँ नीचे धरती के गाँव तक जाती थीं। जाते-जाते जुगनू को याद आया। जुगनू ने धीरे से कहा, \"चंदा, नानी परी ने कहा था ना, सीढ़ियों के पास खेलना हो तो पहले बताकर आना।\" चंदा परी ने सिर हिलाया, \"हाँ जुगनू, बस यहीं पास में खेलेंगे।\"",
+   "image_prompt": "Medium shot at the edge of the cloud town: a path of glowing golden stepping stars curving down toward a tiny green village far below; Chanda Pari and Jugnu hovering near the top step, Jugnu raising a tiny finger as if reminding her, Chanda nodding.",
+   "characters": [
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "तभी अचानक एक बैंगनी छाता हवा में तैरता हुआ आया, फुर्र्र! छाते के नीचे लटके थे एक अजीब-से अंकल। लंबा बैंगनी कोट, ऊँची हिलती-डुलती टोपी, और घुँघराली मूँछें। अंकल ने मीठी आवाज़ में कहा, \"अरे वाह! कितनी प्यारी नन्ही परी है!\"",
+   "image_prompt": "Wide shot in the bright sky beside the star steps: a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary), floating down under the umbrella with a big cheesy grin; Chanda Pari and Jugnu looking up at him curiously, pink clouds around.",
+   "characters": [
+    "chanda",
+    "jugnu",
+    "guest"
+   ]
+  },
+  {
+   "narration": "अंकल ने जेब से एक चमकती टॉफ़ी निकाली। वो टॉफ़ी कभी लाल होती, कभी नीली, कभी पीली, टिंग-टिंग! अंकल मुस्कुराकर बोले, \"ये जादुई टॉफ़ी है। इसे खाओगी तो सबसे तेज़ उड़ोगी! मेरे पास बादलों के पीछे टॉफ़ियों का पूरा महल है। चलो मेरे साथ!\"",
+   "image_prompt": "Close-up: the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) holding out a glowing candy that shines in rainbow colours, sparkles around it; Chanda Pari's eyes wide with wonder, Jugnu peeking from behind her pigtail.",
+   "characters": [
+    "chanda",
+    "jugnu",
+    "guest"
+   ]
+  },
+  {
+   "narration": "फिर अंकल ने आँख मारकर धीरे से कहा, \"पर सुनो, ये हमारा सीक्रेट है। किसी को बताना मत, नानी परी को भी नहीं!\" टॉफ़ी से स्ट्रॉबेरी की खुशबू आ रही थी, म्म्म! चंदा परी का मन ललचा गया। जुगनू की रोशनी डर के मारे टिम-टिम करने लगी।",
+   "image_prompt": "Medium shot: the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) winking and putting a finger to his lips, holding the colourful candy; Chanda Pari sniffing the sweet smell with a tempted look, little Jugnu beside her with a worried face and a flickering tail light.",
+   "characters": [
+    "chanda",
+    "jugnu",
+    "guest"
+   ]
+  },
+  {
+   "narration": "तभी चंदा परी को नानी परी की बात याद आई। नानी परी ने एक दिन समझाया था, \"जो अजनबी कहे कि बात छुपाओ, उसके साथ कभी मत जाना। अच्छे लोग कभी नहीं कहते कि बड़ों से छुपाओ।\" चंदा परी ने अपनी छड़ी कसकर पकड़ ली और गहरी साँस ली।",
+   "image_prompt": "Dreamy memory scene with a soft rainbow glow: kind grandmother fairy Nani Pari with silver hair in a bun, round spectacles, pale pink saree with silver stars and rainbow-tinted wings, gently explaining with a raised finger to Chanda Pari in a cosy mushroom cottage; Chanda listening carefully.",
+   "characters": [
+    "nani_pari",
+    "chanda"
+   ]
+  },
+  {
+   "narration": "चंदा परी ने हाथ पीछे करके ज़ोर से कहा, \"नहीं अंकल! मैं आपको नहीं जानती। मैं नानी परी से पूछे बिना कहीं नहीं जाऊँगी!\" अंकल बोले, \"अरे, बस एक मिनट...\" पर चंदा परी रुकी नहीं। उसने जुगनू का हाथ पकड़ा और सीधे सितारा-मीनार की ओर उड़ चली, ज़ूऊऊम!",
+   "image_prompt": "Action shot: Chanda Pari flying away fast toward a tall silver star-tower with a determined brave face, holding Jugnu's tiny hand, sparkles trailing behind; the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) left behind looking puzzled, still holding out the candy.",
+   "characters": [
+    "chanda",
+    "jugnu",
+    "guest"
+   ]
+  },
+  {
+   "narration": "सितारा-मीनार में नानी परी चाय की चुस्की ले रही थीं। चंदा परी हाँफते हुए बोली, \"नानी! नानी! एक अजनबी अंकल मुझे जादुई टॉफ़ी देकर अपने साथ ले जाना चाहते थे, और कह रहे थे किसी को मत बताना!\" नानी परी ने कप रखा और चंदा को प्यार से गले लगा लिया।",
+   "image_prompt": "Inside a round silver star-tower room with big windows and floating books: Chanda Pari rushing in breathless and telling Nani Pari, who puts down a teacup and opens her arms to hug her; Jugnu hovering close; warm daylight.",
+   "characters": [
+    "chanda",
+    "nani_pari",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "नानी परी अपनी टेढ़ी छड़ी लेकर चंदा और जुगनू के साथ सीढ़ियों तक आईं। अंकल ने नानी परी को देखा। फिर अंकल ने कंधे उचकाए और बोले, \"ओहो, बड़ी परी आ गईं!\" उन्होंने अपना बैंगनी छाता खोला और गुब्बारे की तरह फुर्र से उड़ गए। उनकी टोपी भी पीछे-पीछे उछलती चली गई, पॉप!",
+   "image_prompt": "Funny wide shot at the star steps: Nani Pari standing calmly with her crooked silver wand, Chanda Pari and Jugnu beside her; the stranger (a silly smiling stranger with a curly moustache in a long purple coat with big shiny buttons and a tall wobbly purple hat, holding a purple umbrella (funny, never scary)) shrugging and floating far away under his open umbrella like a balloon, his tall hat bouncing after him in the sky.",
+   "characters": [
+    "nani_pari",
+    "chanda",
+    "jugnu",
+    "guest"
+   ]
+  },
+  {
+   "narration": "नानी परी मुस्कुराकर बोलीं, \"शाबाश चंदा! तुमने तीन सबसे बड़े जादू किए। पहला, ज़ोर से नहीं बोला। दूसरा, तुरंत दूर चली गई। तीसरा, आकर बड़ों को बता दिया।\" जुगनू खुशी से चमका और गाने लगा, \"ना बोलो, दूर भागो, घर आकर सब बताओ!\"",
+   "image_prompt": "Cheerful medium shot on a rainbow bridge in the afternoon: Nani Pari proudly counting three on her fingers, Chanda Pari beaming, Jugnu dancing in the air singing with his light glowing brightly, little sparkle stars bursting around them.",
+   "characters": [
+    "nani_pari",
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "नानी परी ने सबकी ओर देखकर कहा, \"मेरे नन्हे सितारों, किसी अजनबी के साथ कहीं मत जाओ, चाहे वो टॉफ़ी दे, खिलौना दे या मीठी बातें करे। और जो भी हो, बड़ों को तुरंत बताओ। मम्मी-पापा से कोई सीक्रेट नहीं!\" फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+   "image_prompt": "Warm closing scene at golden sunset in the moon-flower garden: Nani Pari with her arms around Chanda Pari and Jugnu, all three smiling and waving toward the viewer, rainbow bridges and glowing mushroom cottages behind them.",
+   "characters": [
+    "nani_pari",
+    "chanda",
+    "jugnu"
+   ]
+  }
+ ],
+ "yt_title": "अजनबी की जादुई टॉफ़ी 🍬🪄 | परी नगरी | अजनबी के साथ मत जाओ | हिंदी कहानी",
+ "yt_description": "एक अजनबी अंकल चंदा परी को चमकती जादुई टॉफ़ी देकर अपने साथ ले जाना चाहते थे, और बोले, किसी को मत बताना! चंदा परी ने क्या किया?\n\nइस कहानी की सीख: किसी अजनबी के साथ कहीं मत जाओ, बड़ों को तुरंत बताओ।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ हर हफ़्ते नया जादू और नई सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #strangerdanger #KahaniManch4U",
+ "yt_tags": [
+  "परी नगरी",
+  "pari nagri",
+  "परी की कहानी",
+  "fairy tales in hindi",
+  "chanda pari",
+  "चंदा परी",
+  "stranger danger for kids",
+  "अजनबी से सावधान",
+  "safety story for kids",
+  "hindi kahani",
+  "हिंदी कहानी",
+  "बच्चों की कहानी",
+  "kids story hindi",
+  "moral story",
+  "jadui kahani",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "Little fairy Chanda Pari with puffy pigtails, lavender sparkly frock and silver wings bravely holding up her hand to say no, Jugnu the firefly beside her, a silly stranger in a purple coat and wobbly hat floating away under a purple umbrella in a bright pink-cloud sky.",
+ "question": "बच्चों, बताओ, अगर कोई अजनबी आपको टॉफ़ी दे और साथ चलने को कहे, तो आप क्या करोगे?",
+ "thumb_text_en": "A Stranger's Sweet Talk"
 }

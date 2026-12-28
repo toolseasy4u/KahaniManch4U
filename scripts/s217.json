@@ -1,117 +1,118 @@
 {
-  "title": "फल वाली अम्मा और कान्हा",
-  "scenes": [
-    {
-      "narration": "नमस्ते बच्चों! बहुत पुराने समय की बात है। गोकुल की गलियों में रोज़ सुबह एक बूढ़ी फल वाली अम्मा आती थीं। सिर पर बड़ी-सी टोकरी, और चेहरे पर प्यारी मुस्कान। फल वाली अम्मा आवाज़ लगातीं, \"फल ले लो, मीठे-मीठे फल! आम ले लो, केले ले लो!\"",
-      "image_prompt": "Bright morning in a Gokul lane with mud houses and kadamb trees: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits walking with the fruit basket on her head, calling out with a warm smile, mangoes, bananas and guavas in the basket, a cow resting by a doorway, wide shot.",
-      "characters": [
-        "guest"
-      ]
-    },
-    {
-      "narration": "अम्मा के मन में एक छोटी-सी इच्छा थी। वो नन्हे कान्हा से बहुत प्यार करती थीं। हर दिन यशोदा मैया के घर के सामने रुककर सोचतीं, कभी तो वो नटखट लल्ला मेरे फल लेने आएगा। और फिर धीरे-धीरे आगे बढ़ जातीं।",
-      "image_prompt": "Gentle medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits pausing in front of a mud house with a blue-painted wooden door and clay pots hanging inside, looking hopefully toward the courtyard with loving eyes, soft morning light.",
-      "characters": [
-        "guest"
-      ]
-    },
-    {
-      "narration": "आज कान्हा आँगन में खेल रहे थे। गली से फल वाली अम्मा पुकार रही थीं, \"फल ले लो!\" कान्हा के मुँह में पानी आ गया। उन्होंने देखा, गाँव की एक काकी अनाज देकर फल ले रही थीं। कान्हा ने सोचा, \"अच्छा! तो फल अनाज से मिलते हैं। मैं भी लाता हूँ!\"",
-      "image_prompt": "Courtyard shot: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash peeking over a low mud wall with wide excited eyes and a hand on his tummy, in the lane beyond a village woman pouring grain into the fruit basket of a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits in exchange for mangoes.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    },
-    {
-      "narration": "कान्हा दौड़कर अनाज की कोठरी में गए। उन्होंने अपनी दोनों नन्ही हथेलियाँ जोड़कर अनाज भर लिया, जितना आया उतना! फिर कसकर मुट्ठी बंद की, और बाहर की ओर भागे, धप-धप-धप! उनकी पायल बज रही थी, छन-छन-छन।",
-      "image_prompt": "Cute close-up in a dim storeroom with sacks of grain: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash scooping grain with both small cupped hands, tongue out in concentration, grains spilling a little; then running out of the door with anklets jingling.",
-      "characters": [
-        "krishna"
-      ]
-    },
-    {
-      "narration": "पर नन्ही उँगलियों के बीच से दाने गिरने लगे, टप-टप-टप! रास्ते भर अनाज बिखरता गया, और पीछे-पीछे चिड़ियाँ चुगती आईं, चीं-चीं! जब कान्हा अम्मा के पास पहुँचे, तो हथेली में बस चार-पाँच दाने बचे थे।",
-      "image_prompt": "Funny wide shot in the lane: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash running with cupped hands, a trail of grains falling behind him on the dusty path, a line of happy little sparrows hopping and pecking along the trail, sunny morning.",
-      "characters": [
-        "krishna"
-      ]
-    },
-    {
-      "narration": "कान्हा ने हाथ खोले और बोले, \"अम्मा, ये लो अनाज, मुझे मीठे फल दो!\" फिर हथेली देखी, तो बस चार दाने! कान्हा का मुँह छोटा-सा हो गया। वो धीरे से बोले, \"अरे, बाक़ी दाने तो चिड़ियाँ खा गईं।\"",
-      "image_prompt": "Sweet close-up: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash holding out his open palms with only four tiny grains in them, looking down shyly with a small pout, a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits bending down toward him with a surprised loving face, the fruit basket beside her.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    },
-    {
-      "narration": "फल वाली अम्मा की आँखों में ख़ुशी के आँसू आ गए। अम्मा ने प्यार से कहा, \"अरे मेरे लल्ला, तुम आ गए, बस यही बहुत है!\" अम्मा ने वो चार दाने अपनी टोकरी में रख लिए, और कान्हा की बाँहें आम, केले और अमरूदों से भर दीं।",
-      "image_prompt": "Heartwarming medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits with happy tears smiling, piling mangoes, bananas and guavas into the arms of little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash, the fruits overflowing, four little grains placed carefully in her basket, warm golden morning light.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    },
-    {
-      "narration": "इतने सारे फल! कुछ फल नीचे लुढ़कने लगे, ढुलुक-ढुलुक! कान्हा खिलखिलाकर हँसे और अम्मा के गले लग गए। कान्हा बोले, \"अम्मा, तुम कितनी अच्छी हो!\" फल वाली अम्मा बोलीं, \"मेरे लिए तो तुम्हारी मुस्कान ही सबसे मीठा फल है।\"",
-      "image_prompt": "Joyful close-up: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash laughing and hugging a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits with fruits tumbling from his arms onto the ground, a mango rolling away, both faces glowing with happiness.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    },
-    {
-      "narration": "अम्मा गीत गुनगुनाती हुई घर लौटीं। पर रास्ते में टोकरी अजीब तरह भारी लगने लगी। घर पहुँचकर अम्मा ने टोकरी उतारी, और कपड़ा हटाया। अरे वाह! टोकरी में सुनहरी रोशनी चमक रही थी, और वो चमकते रत्नों से भरी थी, लाल, हरे, नीले मोती!",
-      "image_prompt": "Magical devotional close-up inside a simple hut in the afternoon: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits lifting a cloth from her basket in amazement, the basket filled with shining red, green and blue gems and pearls, a soft golden glow lighting up her astonished face.",
-      "characters": [
-        "guest"
-      ]
-    },
-    {
-      "narration": "अम्मा समझ गईं कि ये सब नन्हे कान्हा का आशीर्वाद है। उन्होंने हाथ जोड़कर आँखें बंद कीं। फल वाली अम्मा भावुक होकर बोलीं, \"मैंने तो बस थोड़ा-सा प्यार दिया था, और भगवान ने मेरी झोली भर दी।\"",
-      "image_prompt": "Devotional medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits sitting with folded hands and closed eyes, a peaceful grateful smile, the glowing gem basket before her, a small clay lamp burning, soft golden halo.",
-      "characters": [
-        "guest"
-      ]
-    },
-    {
-      "narration": "अगले दिन से अम्मा और भी ख़ुश रहने लगीं। अब वो गाँव के हर बच्चे को एक मीठा फल मुफ़्त देतीं, और भूखों को खाना खिलातीं। दूर पेड़ के पीछे से नन्हे कान्हा ये सब देखते और मुस्कुराते।",
-      "image_prompt": "Cheerful wide shot in the village lane: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits handing out fruits to a happy crowd of village children, while little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash peeks from behind a kadamb tree with a twinkling smile, bright sunny morning.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    },
-    {
-      "narration": "तो बच्चों, इस कहानी से हमने सीखा कि प्यार से दिया गया दान कभी ख़ाली नहीं जाता। चीज़ छोटी हो या बड़ी, मन बड़ा होना चाहिए। आप भी अपना खाना और खिलौने प्यार से बाँटना! जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
-      "image_prompt": "Warm devotional closing scene: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash sitting on the lap of a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits under a tree, holding a mango and smiling toward the viewer, the fruit basket beside them with a gentle golden glow, peaceful evening light.",
-      "characters": [
-        "krishna",
-        "guest"
-      ]
-    }
-  ],
-  "yt_title": "फल वाली अम्मा और कान्हा 🦚🥭 | प्यार से दिया दान कभी ख़ाली नहीं जाता | धार्मिक कहानी",
-  "yt_description": "नन्हे कान्हा फल लेने के लिए मुट्ठी भर अनाज लेकर दौड़े, पर रास्ते में सारे दाने गिर गए! फिर भी फल वाली अम्मा ने क्या किया, और उनकी टोकरी में कौन-सा चमत्कार हुआ?\n\nइस कहानी की सीख: प्यार से दिया गया दान कभी ख़ाली नहीं जाता।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #कान्हा #krishna #KahaniManch4U",
-  "yt_tags": [
-    "krishna story",
-    "कान्हा की कहानी",
-    "phal wali amma",
-    "फल वाली अम्मा",
-    "bal krishna",
-    "बाल कृष्ण",
-    "krishna leela",
-    "कृष्ण लीला",
-    "daan ki kahani",
-    "dharmik kahani",
-    "धार्मिक कहानी",
-    "bhakti kahani",
-    "hindi kahani",
-    "हिंदी कहानी",
-    "बच्चों की कहानी",
-    "KahaniManch4U"
-  ],
-  "thumbnail_prompt": "little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash with arms full of mangoes and bananas laughing, a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits smiling lovingly beside him, her basket glowing with shining gems in soft golden light, bright cheerful colours.",
-  "question": "बच्चों, बताओ, कान्हा के हाथ में कितने दाने बचे थे? फिर भी अम्मा ने उन्हें क्या दिया?"
+ "title": "फल वाली अम्मा और कान्हा",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! बहुत पुराने समय की बात है। गोकुल की गलियों में रोज़ सुबह एक बूढ़ी फल वाली अम्मा आती थीं। सिर पर बड़ी-सी टोकरी, और चेहरे पर प्यारी मुस्कान। फल वाली अम्मा आवाज़ लगातीं, \"फल ले लो, मीठे-मीठे फल! आम ले लो, केले ले लो!\"",
+   "image_prompt": "Bright morning in a Gokul lane with mud houses and kadamb trees: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits walking with the fruit basket on her head, calling out with a warm smile, mangoes, bananas and guavas in the basket, a cow resting by a doorway, wide shot.",
+   "characters": [
+    "guest"
+   ]
+  },
+  {
+   "narration": "अम्मा के मन में एक छोटी-सी इच्छा थी। वो नन्हे कान्हा से बहुत प्यार करती थीं। हर दिन यशोदा मैया के घर के सामने रुककर सोचतीं, कभी तो वो नटखट लल्ला मेरे फल लेने आएगा। और फिर धीरे-धीरे आगे बढ़ जातीं।",
+   "image_prompt": "Gentle medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits pausing in front of a mud house with a blue-painted wooden door and clay pots hanging inside, looking hopefully toward the courtyard with loving eyes, soft morning light.",
+   "characters": [
+    "guest"
+   ]
+  },
+  {
+   "narration": "आज कान्हा आँगन में खेल रहे थे। गली से फल वाली अम्मा पुकार रही थीं, \"फल ले लो!\" कान्हा के मुँह में पानी आ गया। उन्होंने देखा, गाँव की एक काकी अनाज देकर फल ले रही थीं। कान्हा ने सोचा, \"अच्छा! तो फल अनाज से मिलते हैं। मैं भी लाता हूँ!\"",
+   "image_prompt": "Courtyard shot: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash peeking over a low mud wall with wide excited eyes and a hand on his tummy, in the lane beyond a village woman pouring grain into the fruit basket of a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits in exchange for mangoes.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  },
+  {
+   "narration": "कान्हा दौड़कर अनाज की कोठरी में गए। उन्होंने अपनी दोनों नन्ही हथेलियाँ जोड़कर अनाज भर लिया, जितना आया उतना! फिर कसकर मुट्ठी बंद की, और बाहर की ओर भागे, धप-धप-धप! उनकी पायल बज रही थी, छन-छन-छन।",
+   "image_prompt": "Cute close-up in a dim storeroom with sacks of grain: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash scooping grain with both small cupped hands, tongue out in concentration, grains spilling a little; then running out of the door with anklets jingling.",
+   "characters": [
+    "krishna"
+   ]
+  },
+  {
+   "narration": "पर नन्ही उँगलियों के बीच से दाने गिरने लगे, टप-टप-टप! रास्ते भर अनाज बिखरता गया, और पीछे-पीछे चिड़ियाँ चुगती आईं, चीं-चीं! जब कान्हा अम्मा के पास पहुँचे, तो हथेली में बस चार-पाँच दाने बचे थे।",
+   "image_prompt": "Funny wide shot in the lane: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash running with cupped hands, a trail of grains falling behind him on the dusty path, a line of happy little sparrows hopping and pecking along the trail, sunny morning.",
+   "characters": [
+    "krishna"
+   ]
+  },
+  {
+   "narration": "कान्हा ने हाथ खोले और बोले, \"अम्मा, ये लो अनाज, मुझे मीठे फल दो!\" फिर हथेली देखी, तो बस चार दाने! कान्हा का मुँह छोटा-सा हो गया। वो धीरे से बोले, \"अरे, बाक़ी दाने तो चिड़ियाँ खा गईं।\"",
+   "image_prompt": "Sweet close-up: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash holding out his open palms with only four tiny grains in them, looking down shyly with a small pout, a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits bending down toward him with a surprised loving face, the fruit basket beside her.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  },
+  {
+   "narration": "फल वाली अम्मा की आँखों में ख़ुशी के आँसू आ गए। अम्मा ने प्यार से कहा, \"अरे मेरे लल्ला, तुम आ गए, बस यही बहुत है!\" अम्मा ने वो चार दाने अपनी टोकरी में रख लिए, और कान्हा की बाँहें आम, केले और अमरूदों से भर दीं।",
+   "image_prompt": "Heartwarming medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits with happy tears smiling, piling mangoes, bananas and guavas into the arms of little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash, the fruits overflowing, four little grains placed carefully in her basket, warm golden morning light.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  },
+  {
+   "narration": "इतने सारे फल! कुछ फल नीचे लुढ़कने लगे, ढुलुक-ढुलुक! कान्हा खिलखिलाकर हँसे और अम्मा के गले लग गए। कान्हा बोले, \"अम्मा, तुम कितनी अच्छी हो!\" फल वाली अम्मा बोलीं, \"मेरे लिए तो तुम्हारी मुस्कान ही सबसे मीठा फल है।\"",
+   "image_prompt": "Joyful close-up: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash laughing and hugging a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits with fruits tumbling from his arms onto the ground, a mango rolling away, both faces glowing with happiness.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  },
+  {
+   "narration": "अम्मा गीत गुनगुनाती हुई घर लौटीं। पर रास्ते में टोकरी अजीब तरह भारी लगने लगी। घर पहुँचकर अम्मा ने टोकरी उतारी, और कपड़ा हटाया। अरे वाह! टोकरी में सुनहरी रोशनी चमक रही थी, और वो चमकते रत्नों से भरी थी, लाल, हरे, नीले मोती!",
+   "image_prompt": "Magical devotional close-up inside a simple hut in the afternoon: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits lifting a cloth from her basket in amazement, the basket filled with shining red, green and blue gems and pearls, a soft golden glow lighting up her astonished face.",
+   "characters": [
+    "guest"
+   ]
+  },
+  {
+   "narration": "अम्मा समझ गईं कि ये सब नन्हे कान्हा का आशीर्वाद है। उन्होंने हाथ जोड़कर आँखें बंद कीं। फल वाली अम्मा भावुक होकर बोलीं, \"मैंने तो बस थोड़ा-सा प्यार दिया था, और भगवान ने मेरी झोली भर दी।\"",
+   "image_prompt": "Devotional medium shot: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits sitting with folded hands and closed eyes, a peaceful grateful smile, the glowing gem basket before her, a small clay lamp burning, soft golden halo.",
+   "characters": [
+    "guest"
+   ]
+  },
+  {
+   "narration": "अगले दिन से अम्मा और भी ख़ुश रहने लगीं। अब वो गाँव के हर बच्चे को एक मीठा फल मुफ़्त देतीं, और भूखों को खाना खिलातीं। दूर पेड़ के पीछे से नन्हे कान्हा ये सब देखते और मुस्कुराते।",
+   "image_prompt": "Cheerful wide shot in the village lane: a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits handing out fruits to a happy crowd of village children, while little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash peeks from behind a kadamb tree with a twinkling smile, bright sunny morning.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  },
+  {
+   "narration": "तो बच्चों, इस कहानी से हमने सीखा कि प्यार से दिया गया दान कभी ख़ाली नहीं जाता। चीज़ छोटी हो या बड़ी, मन बड़ा होना चाहिए। आप भी अपना खाना और खिलौने प्यार से बाँटना! जय श्री कृष्ण! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+   "image_prompt": "Warm devotional closing scene: little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash sitting on the lap of a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits under a tree, holding a mango and smiling toward the viewer, the fruit basket beside them with a gentle golden glow, peaceful evening light.",
+   "characters": [
+    "krishna",
+    "guest"
+   ]
+  }
+ ],
+ "yt_title": "फल वाली अम्मा और कान्हा 🦚🥭 | प्यार से दिया दान कभी ख़ाली नहीं जाता | धार्मिक कहानी",
+ "yt_description": "नन्हे कान्हा फल लेने के लिए मुट्ठी भर अनाज लेकर दौड़े, पर रास्ते में सारे दाने गिर गए! फिर भी फल वाली अम्मा ने क्या किया, और उनकी टोकरी में कौन-सा चमत्कार हुआ?\n\nइस कहानी की सीख: प्यार से दिया गया दान कभी ख़ाली नहीं जाता।\n\nKahaniManch4U पर बच्चों के लिए धार्मिक कहानियाँ — प्यार, भक्ति और अच्छे संस्कारों के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #धार्मिककहानी #bhaktikahani #hindikahani #kidsstory #कान्हा #krishna #KahaniManch4U",
+ "yt_tags": [
+  "krishna story",
+  "कान्हा की कहानी",
+  "phal wali amma",
+  "फल वाली अम्मा",
+  "bal krishna",
+  "बाल कृष्ण",
+  "krishna leela",
+  "कृष्ण लीला",
+  "daan ki kahani",
+  "dharmik kahani",
+  "धार्मिक कहानी",
+  "bhakti kahani",
+  "hindi kahani",
+  "हिंदी कहानी",
+  "बच्चों की कहानी",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "little Bal Krishna, a cheerful little boy about six with soft blue skin, big kind eyes, curly black hair tied up with a peacock feather, yellow dhoti, small golden armlets and necklace, a little bamboo flute tucked in his waist sash with arms full of mangoes and bananas laughing, a kind old fruit seller lady with grey hair in a bun, a simple green saree, a big round bamboo basket of fruits smiling lovingly beside him, her basket glowing with shining gems in soft golden light, bright cheerful colours.",
+ "question": "बच्चों, बताओ, कान्हा के हाथ में कितने दाने बचे थे? फिर भी अम्मा ने उन्हें क्या दिया?",
+ "thumb_text_en": "Kanha and the Fruit Seller"
 }

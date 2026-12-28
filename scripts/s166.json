@@ -1,130 +1,131 @@
 {
-  "title": "नए साल का वादा",
-  "scenes": [
-    {
-      "narration": "नमस्ते बच्चों! आज हरियाली वन में बड़ी चहल-पहल है, क्योंकि आज साल की आखिरी शाम है! बरगद के पेड़ पर रंग-बिरंगी झालरें टँगी हैं, मिट्टी के दीये टिमटिमा रहे हैं, और हवा में गुड़ और तिल की मीठी खुशबू है। कल से शुरू होगा नया साल!",
-      "image_prompt": "Wide evening establishing shot of Hariyali Van on New Year's eve: the giant banyan tree decorated with colourful paper garlands and small clay lamps, mud houses with rangoli, a pink-orange sunset sky with the first stars.",
-      "characters": []
-    },
-    {
-      "narration": "भोलू बंदर डाल से उल्टा लटककर झालर बाँध रहा था, झूम-झूम! मीठू तोता पंख फैलाकर गा रहा था, \"नया साल आएगा, खुशियाँ लाएगा, सबको खूब हँसाएगा!\" चिंटू चूहा अपनी लाल थैली से चमकीले कागज़ के तारे निकाल रहा था। चिंटू ने गर्व से बताया, \"ये तारे मैंने खुद काटे हैं!\"",
-      "image_prompt": "Medium shot under the banyan tree: Bholu the monkey hanging upside down from a branch tying a paper garland, Mithu the parrot singing with wings spread wide, Chintu the mouse pulling shiny paper stars out of his red satchel, all cheerful, warm evening light.",
-      "characters": [
-        "bholu",
-        "mithu",
-        "chintu"
-      ]
-    },
-    {
-      "narration": "तभी अपनी छड़ी टेकती हुई दादी कछुआ आईं, ठक-ठक-ठक। उनके हाथ में एक बड़ा-सा लकड़ी का तख़्ता था। दादी मुस्कुराकर बोलीं, \"बच्चों, नए साल पर हम सब एक छोटा-सा वादा करेंगे। कोई ऐसा अच्छा काम, जो पूरे साल रोज़ निभा सको।\" चिंटू ने तुरंत पूछा, \"दादी, वादा छोटा क्यों? बड़ा क्यों नहीं?\"",
-      "image_prompt": "Dadi the tortoise arriving slowly with her walking stick and carrying a big plain wooden board under one arm, smiling through her round spectacles; Chintu raising his tiny hand curiously in the foreground; lamps glowing.",
-      "characters": [
-        "dadi",
-        "chintu"
-      ]
-    },
-    {
-      "narration": "दादी हँसीं, \"क्योंकि छोटा वादा निभाना आसान होता है, चिंटू। और जब रोज़ निभाओ, तो वही छोटा वादा बहुत बड़ा बन जाता है।\" दादी ने तख़्ता बरगद के तने पर टिका दिया। ये था वादों का बोर्ड! सबसे पहले भोलू कूदकर आगे आया, धप्प!",
-      "image_prompt": "Dadi the tortoise leaning the big wooden board against the banyan trunk, the board blank with only small painted doodles; Bholu the monkey jumping forward eagerly with a big grin, Chintu and Mithu watching.",
-      "characters": [
-        "dadi",
-        "bholu",
-        "chintu",
-        "mithu"
-      ]
-    },
-    {
-      "narration": "भोलू ने सीना फुलाकर कहा, \"मैं वादा करता हूँ कि रोज़ सुबह जल्दी उठूँगा! सूरज से भी पहले!\" मीठू ठहाका मारकर हँसा, \"भोलू, तुम तो दोपहर तक खर्राटे लेते हो, खर्र-खर्र!\" सब हँस पड़े। भोलू ने शर्माकर पूँछ घुमाई, \"इसीलिए तो वादा कर रहा हूँ!\" दादी ने बोर्ड पर एक सूरज बना दिया।",
-      "image_prompt": "Close-up of Bholu the monkey puffing out his chest proudly, then blushing and twirling his curly tail, while Mithu the parrot laughs with a wing over his beak; Dadi painting a small yellow sun doodle on the board.",
-      "characters": [
-        "bholu",
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "अब मीठू की बारी थी। मीठू ने अपनी बेरियों की टोकरी पकड़ी और धीरे से बोला, \"मैं अपनी बेरियाँ किसी को नहीं देता। पर इस साल मैं अपनी बेरियाँ दोस्तों के साथ बाँटूँगा!\" दादी ने बोर्ड पर एक लाल बेरी बना दी। दादी बोलीं, \"वाह मीठू, बाँटने से खुशी डबल हो जाती है!\"",
-      "image_prompt": "Mithu the parrot hugging a small basket of red berries with both wings, a shy but brave expression; Dadi the tortoise painting a red berry doodle next to the sun on the wooden board, smiling warmly.",
-      "characters": [
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "चिंटू ने अपना चश्मा ठीक किया और बोला, \"मैं हर शाम खेलने भाग जाता हूँ। तो मेरा वादा है, पहले होमवर्क, फिर खेल!\" दादी ने बोर्ड पर एक छोटी-सी किताब बना दी। फिर दादी ने आँख मारकर कहा, \"और मेरा वादा है, मैं रोज़ तुम सबको एक नई कहानी सुनाऊँगी!\"",
-      "image_prompt": "Chintu the mouse pushing his round glasses up on his head and holding up a tiny notebook with determination; Dadi winking playfully while painting a little book doodle on the board; low angle from Chintu's height.",
-      "characters": [
-        "chintu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "फिर आई आधी रात! सब दोस्त बरगद के नीचे गोल घेरे में खड़े हो गए और मिलकर गिनती गिनी, \"दस, नौ, आठ... तीन, दो, एक!\" और सब एक साथ चिल्लाए, \"नया साल मुबारक!\" मीठू ने सीटी बजाई, ट्वी-ट्वी! भोलू ने ढोल बजाया, ढम-ढम-ढम! और सबने एक-दूसरे को गले लगाया।",
-      "image_prompt": "Joyful night scene under the banyan tree: Chintu, Bholu, Mithu and Dadi in a happy circle hugging, Bholu beating a small dhol, Mithu whistling, clay lamps and a starry sky with soft sparkly lights, no fireworks.",
-      "characters": [
-        "chintu",
-        "bholu",
-        "mithu",
-        "dadi"
-      ]
-    },
-    {
-      "narration": "अगली सुबह मुर्गे ने बाँग दी, कुकड़ू-कूँ! भोलू की आँखें बार-बार बंद हो रही थीं। भोलू बड़बड़ाया, \"बस पाँच मिनट और...\" फिर उसे बोर्ड पर बना सूरज याद आया। भोलू उछलकर उठ बैठा, \"नहीं! वादा तो वादा है!\"",
-      "image_prompt": "Early dawn, blue-pink sky: sleepy Bholu the monkey in his tree-house bed with one eye open and messy fur, a rooster crowing on a fence nearby; split moment as he springs up wide awake with a determined grin.",
-      "characters": [
-        "bholu"
-      ]
-    },
-    {
-      "narration": "उधर मीठू को ताज़ी-ताज़ी बेरियाँ मिलीं। उसका मन हुआ कि सारी खुद खा जाए, गप-गप-गप! पर उसने आधी बेरियाँ भोलू और चिंटू के लिए रख दीं। और चिंटू? शाम को दोस्त खेलने बुला रहे थे, पर चिंटू बोला, \"बस थोड़ी देर रुको, पहले मेरा होमवर्क!\" और उसने चटपट होमवर्क पूरा किया।",
-      "image_prompt": "Two-part cosy scene: on the left Mithu the parrot sharing red berries on a leaf plate with Bholu, on the right Chintu the mouse sitting at a tiny desk under the neem tree finishing his homework while a football waits beside him; afternoon light.",
-      "characters": [
-        "mithu",
-        "bholu",
-        "chintu"
-      ]
-    },
-    {
-      "narration": "देखते-देखते एक महीना बीत गया। दादी ने पूछा, \"तो बताओ, किसने अपना वादा निभाया?\" भोलू बोला, \"मैं ज़्यादातर दिन जल्दी उठा! बस तीन दिन थोड़ी देर हो गई।\" दादी ने कहा, \"कोई बात नहीं भोलू, रोज़ की कोशिश ही असली जीत है!\" सबने बोर्ड पर चमकीले तारे चिपकाए।",
-      "image_prompt": "Bright winter morning a month later: the friends gathered around the wooden promise board now covered with shiny paper star stickers next to the sun, berry and book doodles; Dadi pointing at it proudly, Bholu scratching his head sheepishly but smiling.",
-      "characters": [
-        "dadi",
-        "bholu",
-        "chintu",
-        "mithu"
-      ]
-    },
-    {
-      "narration": "दादी ने प्यार से सबको देखा, \"शाबाश मेरे बच्चों! बड़े-बड़े वादे नहीं, छोटे-छोटे अच्छे वादे चाहिए, जो रोज़ निभाए जाएँ। याद रखना, छोटे-छोटे अच्छे वादे रोज़ निभाओ, तो पूरा साल अच्छा बनता है।\" सबने ज़ोर से ताली बजाई। आप सबको नए साल की ढेर सारी शुभकामनाएँ! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
-      "image_prompt": "Warm closing shot under the decorated banyan tree: Dadi the tortoise beaming, Chintu, Bholu and Mithu clapping and waving goodbye toward the viewer beside the star-covered promise board, soft golden light.",
-      "characters": [
-        "dadi",
-        "chintu",
-        "bholu",
-        "mithu"
-      ]
-    }
-  ],
-  "yt_title": "नए साल का वादा 🎉⭐ | नया साल 2027 | रोज़ एक अच्छी आदत | हिंदी कहानी",
-  "yt_description": "साल की आखिरी शाम हरियाली वन में दादी कछुआ सबसे एक छोटा-सा वादा माँगती हैं। भोलू जल्दी उठेगा, मीठू बेरियाँ बाँटेगा और चिंटू पहले होमवर्क करेगा! पर क्या वो अपने वादे निभा पाएँगे?\n\nइस कहानी की सीख: छोटे-छोटे अच्छे वादे रोज़ निभाओ, तो पूरा साल अच्छा बनता है। आप सबको नए साल की ढेर सारी शुभकामनाएँ!\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #HappyNewYear #नयासाल #NewYear2027 #हरियालीवन #KahaniManch4U",
-  "yt_tags": [
-    "hindi kahani",
-    "हिंदी कहानी",
-    "बच्चों की कहानी",
-    "bachon ki kahani",
-    "new year story for kids",
-    "happy new year 2027",
-    "नए साल की कहानी",
-    "naya saal",
-    "new year resolution for kids",
-    "good habits story",
-    "moral stories for kids",
-    "hindi cartoon",
-    "bedtime stories hindi",
-    "hariyali van",
-    "monkey story",
-    "KahaniManch4U"
-  ],
-  "thumbnail_prompt": "Chintu the mouse, Bholu the monkey and Mithu the parrot cheering together in front of a wooden board covered with shiny paper stars, Dadi the tortoise smiling behind them, banyan tree with colourful garlands and glowing lamps, festive starry evening.",
-  "question": "बच्चों, बताओ, इस नए साल में आप रोज़ कौन-सा छोटा अच्छा वादा निभाओगे?"
+ "title": "नए साल का वादा",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! आज हरियाली वन में बड़ी चहल-पहल है, क्योंकि आज साल की आखिरी शाम है! बरगद के पेड़ पर रंग-बिरंगी झालरें टँगी हैं, मिट्टी के दीये टिमटिमा रहे हैं, और हवा में गुड़ और तिल की मीठी खुशबू है। कल से शुरू होगा नया साल!",
+   "image_prompt": "Wide evening establishing shot of Hariyali Van on New Year's eve: the giant banyan tree decorated with colourful paper garlands and small clay lamps, mud houses with rangoli, a pink-orange sunset sky with the first stars.",
+   "characters": []
+  },
+  {
+   "narration": "भोलू बंदर डाल से उल्टा लटककर झालर बाँध रहा था, झूम-झूम! मीठू तोता पंख फैलाकर गा रहा था, \"नया साल आएगा, खुशियाँ लाएगा, सबको खूब हँसाएगा!\" चिंटू चूहा अपनी लाल थैली से चमकीले कागज़ के तारे निकाल रहा था। चिंटू ने गर्व से बताया, \"ये तारे मैंने खुद काटे हैं!\"",
+   "image_prompt": "Medium shot under the banyan tree: Bholu the monkey hanging upside down from a branch tying a paper garland, Mithu the parrot singing with wings spread wide, Chintu the mouse pulling shiny paper stars out of his red satchel, all cheerful, warm evening light.",
+   "characters": [
+    "bholu",
+    "mithu",
+    "chintu"
+   ]
+  },
+  {
+   "narration": "तभी अपनी छड़ी टेकती हुई दादी कछुआ आईं, ठक-ठक-ठक। उनके हाथ में एक बड़ा-सा लकड़ी का तख़्ता था। दादी मुस्कुराकर बोलीं, \"बच्चों, नए साल पर हम सब एक छोटा-सा वादा करेंगे। कोई ऐसा अच्छा काम, जो पूरे साल रोज़ निभा सको।\" चिंटू ने तुरंत पूछा, \"दादी, वादा छोटा क्यों? बड़ा क्यों नहीं?\"",
+   "image_prompt": "Dadi the tortoise arriving slowly with her walking stick and carrying a big plain wooden board under one arm, smiling through her round spectacles; Chintu raising his tiny hand curiously in the foreground; lamps glowing.",
+   "characters": [
+    "dadi",
+    "chintu"
+   ]
+  },
+  {
+   "narration": "दादी हँसीं, \"क्योंकि छोटा वादा निभाना आसान होता है, चिंटू। और जब रोज़ निभाओ, तो वही छोटा वादा बहुत बड़ा बन जाता है।\" दादी ने तख़्ता बरगद के तने पर टिका दिया। ये था वादों का बोर्ड! सबसे पहले भोलू कूदकर आगे आया, धप्प!",
+   "image_prompt": "Dadi the tortoise leaning the big wooden board against the banyan trunk, the board blank with only small painted doodles; Bholu the monkey jumping forward eagerly with a big grin, Chintu and Mithu watching.",
+   "characters": [
+    "dadi",
+    "bholu",
+    "chintu",
+    "mithu"
+   ]
+  },
+  {
+   "narration": "भोलू ने सीना फुलाकर कहा, \"मैं वादा करता हूँ कि रोज़ सुबह जल्दी उठूँगा! सूरज से भी पहले!\" मीठू ठहाका मारकर हँसा, \"भोलू, तुम तो दोपहर तक खर्राटे लेते हो, खर्र-खर्र!\" सब हँस पड़े। भोलू ने शर्माकर पूँछ घुमाई, \"इसीलिए तो वादा कर रहा हूँ!\" दादी ने बोर्ड पर एक सूरज बना दिया।",
+   "image_prompt": "Close-up of Bholu the monkey puffing out his chest proudly, then blushing and twirling his curly tail, while Mithu the parrot laughs with a wing over his beak; Dadi painting a small yellow sun doodle on the board.",
+   "characters": [
+    "bholu",
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "अब मीठू की बारी थी। मीठू ने अपनी बेरियों की टोकरी पकड़ी और धीरे से बोला, \"मैं अपनी बेरियाँ किसी को नहीं देता। पर इस साल मैं अपनी बेरियाँ दोस्तों के साथ बाँटूँगा!\" दादी ने बोर्ड पर एक लाल बेरी बना दी। दादी बोलीं, \"वाह मीठू, बाँटने से खुशी डबल हो जाती है!\"",
+   "image_prompt": "Mithu the parrot hugging a small basket of red berries with both wings, a shy but brave expression; Dadi the tortoise painting a red berry doodle next to the sun on the wooden board, smiling warmly.",
+   "characters": [
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "चिंटू ने अपना चश्मा ठीक किया और बोला, \"मैं हर शाम खेलने भाग जाता हूँ। तो मेरा वादा है, पहले होमवर्क, फिर खेल!\" दादी ने बोर्ड पर एक छोटी-सी किताब बना दी। फिर दादी ने आँख मारकर कहा, \"और मेरा वादा है, मैं रोज़ तुम सबको एक नई कहानी सुनाऊँगी!\"",
+   "image_prompt": "Chintu the mouse pushing his round glasses up on his head and holding up a tiny notebook with determination; Dadi winking playfully while painting a little book doodle on the board; low angle from Chintu's height.",
+   "characters": [
+    "chintu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "फिर आई आधी रात! सब दोस्त बरगद के नीचे गोल घेरे में खड़े हो गए और मिलकर गिनती गिनी, \"दस, नौ, आठ... तीन, दो, एक!\" और सब एक साथ चिल्लाए, \"नया साल मुबारक!\" मीठू ने सीटी बजाई, ट्वी-ट्वी! भोलू ने ढोल बजाया, ढम-ढम-ढम! और सबने एक-दूसरे को गले लगाया।",
+   "image_prompt": "Joyful night scene under the banyan tree: Chintu, Bholu, Mithu and Dadi in a happy circle hugging, Bholu beating a small dhol, Mithu whistling, clay lamps and a starry sky with soft sparkly lights, no fireworks.",
+   "characters": [
+    "chintu",
+    "bholu",
+    "mithu",
+    "dadi"
+   ]
+  },
+  {
+   "narration": "अगली सुबह मुर्गे ने बाँग दी, कुकड़ू-कूँ! भोलू की आँखें बार-बार बंद हो रही थीं। भोलू बड़बड़ाया, \"बस पाँच मिनट और...\" फिर उसे बोर्ड पर बना सूरज याद आया। भोलू उछलकर उठ बैठा, \"नहीं! वादा तो वादा है!\"",
+   "image_prompt": "Early dawn, blue-pink sky: sleepy Bholu the monkey in his tree-house bed with one eye open and messy fur, a rooster crowing on a fence nearby; split moment as he springs up wide awake with a determined grin.",
+   "characters": [
+    "bholu"
+   ]
+  },
+  {
+   "narration": "उधर मीठू को ताज़ी-ताज़ी बेरियाँ मिलीं। उसका मन हुआ कि सारी खुद खा जाए, गप-गप-गप! पर उसने आधी बेरियाँ भोलू और चिंटू के लिए रख दीं। और चिंटू? शाम को दोस्त खेलने बुला रहे थे, पर चिंटू बोला, \"बस थोड़ी देर रुको, पहले मेरा होमवर्क!\" और उसने चटपट होमवर्क पूरा किया।",
+   "image_prompt": "Two-part cosy scene: on the left Mithu the parrot sharing red berries on a leaf plate with Bholu, on the right Chintu the mouse sitting at a tiny desk under the neem tree finishing his homework while a football waits beside him; afternoon light.",
+   "characters": [
+    "mithu",
+    "bholu",
+    "chintu"
+   ]
+  },
+  {
+   "narration": "देखते-देखते एक महीना बीत गया। दादी ने पूछा, \"तो बताओ, किसने अपना वादा निभाया?\" भोलू बोला, \"मैं ज़्यादातर दिन जल्दी उठा! बस तीन दिन थोड़ी देर हो गई।\" दादी ने कहा, \"कोई बात नहीं भोलू, रोज़ की कोशिश ही असली जीत है!\" सबने बोर्ड पर चमकीले तारे चिपकाए।",
+   "image_prompt": "Bright winter morning a month later: the friends gathered around the wooden promise board now covered with shiny paper star stickers next to the sun, berry and book doodles; Dadi pointing at it proudly, Bholu scratching his head sheepishly but smiling.",
+   "characters": [
+    "dadi",
+    "bholu",
+    "chintu",
+    "mithu"
+   ]
+  },
+  {
+   "narration": "दादी ने प्यार से सबको देखा, \"शाबाश मेरे बच्चों! बड़े-बड़े वादे नहीं, छोटे-छोटे अच्छे वादे चाहिए, जो रोज़ निभाए जाएँ। याद रखना, छोटे-छोटे अच्छे वादे रोज़ निभाओ, तो पूरा साल अच्छा बनता है।\" सबने ज़ोर से ताली बजाई। आप सबको नए साल की ढेर सारी शुभकामनाएँ! फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+   "image_prompt": "Warm closing shot under the decorated banyan tree: Dadi the tortoise beaming, Chintu, Bholu and Mithu clapping and waving goodbye toward the viewer beside the star-covered promise board, soft golden light.",
+   "characters": [
+    "dadi",
+    "chintu",
+    "bholu",
+    "mithu"
+   ]
+  }
+ ],
+ "yt_title": "नए साल का वादा 🎉⭐ | नया साल 2027 | रोज़ एक अच्छी आदत | हिंदी कहानी",
+ "yt_description": "साल की आखिरी शाम हरियाली वन में दादी कछुआ सबसे एक छोटा-सा वादा माँगती हैं। भोलू जल्दी उठेगा, मीठू बेरियाँ बाँटेगा और चिंटू पहले होमवर्क करेगा! पर क्या वो अपने वादे निभा पाएँगे?\n\nइस कहानी की सीख: छोटे-छोटे अच्छे वादे रोज़ निभाओ, तो पूरा साल अच्छा बनता है। आप सबको नए साल की ढेर सारी शुभकामनाएँ!\n\nKahaniManch4U पर हरियाली वन की हर कहानी बच्चों को एक प्यारी सी सीख देती है — चिंटू, गोलू, मीठू, भोलू, रानी और दादी कछुआ के साथ।\n\n#हिंदीकहानी #बच्चोंकीकहानी #moralstories #hindikahani #kidsstory #HappyNewYear #नयासाल #NewYear2027 #हरियालीवन #KahaniManch4U",
+ "yt_tags": [
+  "hindi kahani",
+  "हिंदी कहानी",
+  "बच्चों की कहानी",
+  "bachon ki kahani",
+  "new year story for kids",
+  "happy new year 2027",
+  "नए साल की कहानी",
+  "naya saal",
+  "new year resolution for kids",
+  "good habits story",
+  "moral stories for kids",
+  "hindi cartoon",
+  "bedtime stories hindi",
+  "hariyali van",
+  "monkey story",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "Chintu the mouse, Bholu the monkey and Mithu the parrot cheering together in front of a wooden board covered with shiny paper stars, Dadi the tortoise smiling behind them, banyan tree with colourful garlands and glowing lamps, festive starry evening.",
+ "question": "बच्चों, बताओ, इस नए साल में आप रोज़ कौन-सा छोटा अच्छा वादा निभाओगे?",
+ "thumb_text_en": "Our New Year Promise"
 }

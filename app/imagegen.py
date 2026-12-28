@@ -356,7 +356,7 @@ def thumbnail(script, story, folder, cfg, cast, refs, log):
             log.info("  ↩ thumbnail में वीडियो की ही जाँची हुई तस्वीर लगाई")
             Image.open(good[min(2, len(good) - 1)]).convert("RGB").save(png)
     im = Image.open(png).convert("RGB")
-    _title(im, story["title"])
+    _title(im, script.get("thumb_text_en") or story["title"])  # owner 28 Dec: English thumbnail text
     im.save(jpg, quality=88, optimize=True)
     return jpg
 

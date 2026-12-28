@@ -1,125 +1,126 @@
 {
-  "title": "मेघू की नींद",
-  "scenes": [
-    {
-      "narration": "नमस्ते बच्चों! आज फिर चलते हैं बादलों के ऊपर, हमारी प्यारी परी नगरी में। यहाँ रात को चाँद-फूलों का बगीचा चाँदी जैसा चमकता है। और इन फूलों को रोज़ सुबह पानी देता है हमारा सबसे नरम, सबसे प्यारा दोस्त, मेघू बादल। पर आज की रात कुछ अलग होने वाली है!",
-      "image_prompt": "Wide night view of Pari Nagri on soft pink and white clouds under a big friendly moon: mushroom-shaped cottages with glowing windows, rainbow bridges, and a garden of softly glowing white moon-flowers; Meghu Badal, a fluffy white cloud with a round happy face and rosy cheeks, floating above the garden.",
-      "characters": [
-        "meghu"
-      ]
-    },
-    {
-      "narration": "रात को सबके सोने का समय हो गया। तभी जुगनू अपनी पूँछ की रोशनी जलाता-बुझाता आया। जुगनू चहककर बोला, \"मेघू, सोना-वोना छोड़ो! चलो, सितारों के साथ छुपन-छुपाई खेलते हैं!\" मेघू बादल ने बड़ी-सी जम्हाई ली, हाऽऽ, और फिर आँखें मलते हुए बोला, \"बस थोड़ी देर, जुगनू... फिर सो जाऊँगा।\"",
-      "image_prompt": "Medium shot at night: tiny round firefly Jugnu with a glowing green-yellow tail and a little red scarf zooming excitedly in front of Meghu Badal, who is yawning widely with sleepy half-closed eyes; twinkling stars around them.",
-      "characters": [
-        "jugnu",
-        "meghu"
-      ]
-    },
-    {
-      "narration": "फिर क्या था! दोनों ने सितारों के पीछे छुपन-छुपाई खेली। मेघू एक बड़े तारे के पीछे छुपा, पर उसका गोल-मटोल पेट बाहर दिख गया! जुगनू हँसते-हँसते बोला, \"मिल गया! मेघू, तुम्हारा पेट तो चाँद से भी बड़ा है!\" मेघू भी खिलखिलाया, और खेल चलता रहा, चलता रहा।",
-      "image_prompt": "Funny night scene in the starry sky: Meghu Badal trying to hide behind a smiling star but his big round fluffy belly sticking out on both sides; Jugnu pointing at him and laughing with a bright blinking light.",
-      "characters": [
-        "meghu",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "फिर उन्होंने इंद्रधनुष के पुल पर फिसलपट्टी खेली, सर्र्र! फिर टूटते तारों को गिना। आधी रात हो गई, फिर और भी देर हो गई। जुगनू की रोशनी भी टिम-टिम करके धीमी पड़ने लगी। आख़िर जुगनू धीरे से बोला, \"मेघू, अब तो मेरी बत्ती भी सोना चाहती है।\"",
-      "image_prompt": "Wide shot under a deep blue sky with a shooting star: Meghu Badal sliding down a curved rainbow bridge with a big grin, Jugnu flying beside him with a dimming, flickering tail light and droopy eyes; the moon has moved low in the sky.",
-      "characters": [
-        "meghu",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "जब दोनों सोने गए, तब आसमान में हल्की गुलाबी रोशनी आने लगी थी। सुबह होने वाली थी! मेघू अपने बादल-बिस्तर पर गिरा, धप्प, और तुरंत खर्राटे लेने लगा, घुर्र... घुर्र... फुस्स! उधर मुर्गे की आवाज़ आई, कुकड़ू-कूँ! पर मेघू तो गहरी नींद में था।",
-      "image_prompt": "Early dawn with a soft pink sky: Meghu Badal flopped on a puffy cloud bed, snoring with his mouth open and tiny sleep bubbles floating up; far below a little rooster crowing on a cloud cottage roof.",
-      "characters": [
-        "meghu"
-      ]
-    },
-    {
-      "narration": "सुबह चंदा परी उड़ती हुई चाँद-फूलों के बगीचे में आई। उसने देखा, सारे फूल सिर झुकाए खड़े थे, प्यासे-प्यासे। चंदा परी घबराकर बोली, \"अरे! मेरे फूल तो मुरझा रहे हैं! मेघू कहाँ है? रोज़ तो वो सुबह-सुबह पानी बरसाता है।\" वो तुरंत मेघू के घर की तरफ़ उड़ी।",
-      "image_prompt": "Bright morning in the moon-flower garden: little fairy Chanda Pari with two puffy pigtails, lavender sparkly frock and silver butterfly wings, holding her star wand, looking worried at rows of drooping thirsty flowers.",
-      "characters": [
-        "chanda"
-      ]
-    },
-    {
-      "narration": "चंदा परी ने उसे धीरे से हिलाया और बोली, \"मेघू, उठो! फूलों को पानी चाहिए!\" मेघू बादल आधी आँखें खोलकर बड़बड़ाया, \"हाऽऽ... पाँच मिनट और, चंदा...\" बड़ी मुश्किल से मेघू उठा और डगमग-डगमग उड़ता हुआ चला। पर नींद में वो बगीचे की जगह झील के ऊपर पहुँच गया!",
-      "image_prompt": "Funny medium shot: Chanda Pari pulling one fluffy side of Meghu Badal, who floats lopsided with droopy half-open eyes and a big yawn; in the distance the sparkling crystal lake where he is drifting the wrong way.",
-      "characters": [
-        "chanda",
-        "meghu"
-      ]
-    },
-    {
-      "narration": "मेघू ने ज़ोर लगाया और बारिश कर दी, छप-छप-छप! पर सारा पानी झील में गिरा। मछलियाँ हैरान होकर ऊपर देखने लगीं। जुगनू उड़ता हुआ आया और हँसकर बोला, \"मेघू, झील को तो पहले से ही पानी मिला हुआ है! फूल तो उधर हैं!\" मेघू शरमा गया।",
-      "image_prompt": "Comic wide shot over the crystal lake: sleepy Meghu Badal raining a shower straight into the lake while little fish poke their heads out looking up in surprise; Jugnu flying nearby, laughing and pointing toward the flower garden; Chanda covering her mouth giggling.",
-      "characters": [
-        "meghu",
-        "jugnu",
-        "chanda"
-      ]
-    },
-    {
-      "narration": "आख़िर तीनों बगीचे तक पहुँचे। मेघू ने फिर बरसना शुरू किया, पर बूँदें बहुत छोटी-छोटी निकलीं, टिप... टिप... और फिर बंद! मेघू बादल उदास होकर बोला, \"चंदा, मुझसे आज बरसा ही नहीं जा रहा। मेरा सिर भारी है और आँखें बार-बार बंद हो रही हैं।\"",
-      "image_prompt": "Close-up of Meghu Badal over the drooping flowers, squeezing hard with a tired face but only two or three tiny drops falling; his rosy cheeks pale and eyes heavy; Chanda and Jugnu watching with concern.",
-      "characters": [
-        "meghu",
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "चंदा परी ने प्यार से उसका नरम गाल सहलाया और कहा, \"मेघू, तुम रात भर जागे हो ना? इसीलिए तुम्हारी ताक़त खो गई है। नींद ही तो हमें नई ताक़त देती है।\" जुगनू ने भी सिर झुकाकर कहा, \"सॉरी मेघू, मैंने ही तुम्हें खेलने के लिए जगाए रखा।\"",
-      "image_prompt": "Tender medium shot: Chanda Pari gently patting Meghu Badal's soft cheek, Jugnu hovering with a shy sorry face and folded tiny legs; Meghu smiling weakly; soft morning light over the garden.",
-      "characters": [
-        "chanda",
-        "meghu",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "तो चंदा ने एक छोटा-सा जादू किया, \"टिम-टिम! नरम हवा, लोरी गाओ!\" हवा धीरे-धीरे गुनगुनाने लगी। मेघू ने दोपहर में एक अच्छी झपकी ली। उठते ही वो ताज़ा हो गया और खुश होकर बोला, \"अब देखो मेरा कमाल!\" छम-छम बारिश हुई, फूल खिल उठे और आसमान में इंद्रधनुष बन गया!",
-      "image_prompt": "Joyful wide shot in the afternoon: refreshed Meghu Badal with bright rosy cheeks raining a gentle sparkling shower over the moon-flower garden, flowers lifting up and blooming, a big rainbow arching across the sky; Chanda waving her wand and Jugnu dancing in the drops.",
-      "characters": [
-        "meghu",
-        "chanda",
-        "jugnu"
-      ]
-    },
-    {
-      "narration": "उस रात जैसे ही चाँद निकला, मेघू बादल ने जम्हाई ली और बोला, \"शुभ रात्रि दोस्तों! अब मैं समय पर सोऊँगा।\" तो बच्चों, याद रखना, समय पर सोना सेहत के लिए ज़रूरी है। अच्छी नींद से ही हम खेलने, पढ़ने और मदद करने की ताक़त पाते हैं। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
-      "image_prompt": "Cosy night scene: Meghu Badal snuggled on his cloud bed under a starry sky with a peaceful smile, Chanda Pari and Jugnu waving goodnight beside him toward the viewer, the moon-flower garden glowing softly below.",
-      "characters": [
-        "meghu",
-        "chanda",
-        "jugnu"
-      ]
-    }
-  ],
-  "yt_title": "मेघू की नींद 😴☁️ | परी नगरी | समय पर सोना ज़रूरी | हिंदी कहानी",
-  "yt_description": "मेघू बादल रात भर जुगनू के साथ सितारों में खेलता रहा! सुबह नींद में वो फूलों की जगह झील पर बरस गया। अब चाँद-फूलों को पानी कौन देगा?\n\nइस कहानी की सीख: समय पर सोना सेहत के लिए ज़रूरी है। अच्छी नींद से ही हमें नई ताक़त मिलती है।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #bedtimestory #KahaniManch4U",
-  "yt_tags": [
-    "hindi kahani",
-    "हिंदी कहानी",
-    "परी की कहानी",
-    "pari ki kahani",
-    "fairy tales in hindi",
-    "जादुई कहानी",
-    "बच्चों की कहानी",
-    "moral stories for kids",
-    "sleep on time story",
-    "समय पर सोना",
-    "bedtime stories hindi",
-    "hindi cartoon",
-    "kids story hindi",
-    "pari nagri",
-    "meghu badal",
-    "KahaniManch4U"
-  ],
-  "thumbnail_prompt": "Sleepy fluffy white cloud Meghu Badal with droopy eyes and a big yawn raining by mistake into a sparkling lake, surprised little fish looking up, tiny glowing firefly Jugnu and little fairy Chanda Pari laughing beside him, bright pink morning clouds.",
-  "question": "बच्चों, बताओ, मेघू सुबह फूलों पर ठीक से क्यों नहीं बरस पाया? आप रात को कब सोते हो?"
+ "title": "मेघू की नींद",
+ "scenes": [
+  {
+   "narration": "नमस्ते बच्चों! आज फिर चलते हैं बादलों के ऊपर, हमारी प्यारी परी नगरी में। यहाँ रात को चाँद-फूलों का बगीचा चाँदी जैसा चमकता है। और इन फूलों को रोज़ सुबह पानी देता है हमारा सबसे नरम, सबसे प्यारा दोस्त, मेघू बादल। पर आज की रात कुछ अलग होने वाली है!",
+   "image_prompt": "Wide night view of Pari Nagri on soft pink and white clouds under a big friendly moon: mushroom-shaped cottages with glowing windows, rainbow bridges, and a garden of softly glowing white moon-flowers; Meghu Badal, a fluffy white cloud with a round happy face and rosy cheeks, floating above the garden.",
+   "characters": [
+    "meghu"
+   ]
+  },
+  {
+   "narration": "रात को सबके सोने का समय हो गया। तभी जुगनू अपनी पूँछ की रोशनी जलाता-बुझाता आया। जुगनू चहककर बोला, \"मेघू, सोना-वोना छोड़ो! चलो, सितारों के साथ छुपन-छुपाई खेलते हैं!\" मेघू बादल ने बड़ी-सी जम्हाई ली, हाऽऽ, और फिर आँखें मलते हुए बोला, \"बस थोड़ी देर, जुगनू... फिर सो जाऊँगा।\"",
+   "image_prompt": "Medium shot at night: tiny round firefly Jugnu with a glowing green-yellow tail and a little red scarf zooming excitedly in front of Meghu Badal, who is yawning widely with sleepy half-closed eyes; twinkling stars around them.",
+   "characters": [
+    "jugnu",
+    "meghu"
+   ]
+  },
+  {
+   "narration": "फिर क्या था! दोनों ने सितारों के पीछे छुपन-छुपाई खेली। मेघू एक बड़े तारे के पीछे छुपा, पर उसका गोल-मटोल पेट बाहर दिख गया! जुगनू हँसते-हँसते बोला, \"मिल गया! मेघू, तुम्हारा पेट तो चाँद से भी बड़ा है!\" मेघू भी खिलखिलाया, और खेल चलता रहा, चलता रहा।",
+   "image_prompt": "Funny night scene in the starry sky: Meghu Badal trying to hide behind a smiling star but his big round fluffy belly sticking out on both sides; Jugnu pointing at him and laughing with a bright blinking light.",
+   "characters": [
+    "meghu",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "फिर उन्होंने इंद्रधनुष के पुल पर फिसलपट्टी खेली, सर्र्र! फिर टूटते तारों को गिना। आधी रात हो गई, फिर और भी देर हो गई। जुगनू की रोशनी भी टिम-टिम करके धीमी पड़ने लगी। आख़िर जुगनू धीरे से बोला, \"मेघू, अब तो मेरी बत्ती भी सोना चाहती है।\"",
+   "image_prompt": "Wide shot under a deep blue sky with a shooting star: Meghu Badal sliding down a curved rainbow bridge with a big grin, Jugnu flying beside him with a dimming, flickering tail light and droopy eyes; the moon has moved low in the sky.",
+   "characters": [
+    "meghu",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "जब दोनों सोने गए, तब आसमान में हल्की गुलाबी रोशनी आने लगी थी। सुबह होने वाली थी! मेघू अपने बादल-बिस्तर पर गिरा, धप्प, और तुरंत खर्राटे लेने लगा, घुर्र... घुर्र... फुस्स! उधर मुर्गे की आवाज़ आई, कुकड़ू-कूँ! पर मेघू तो गहरी नींद में था।",
+   "image_prompt": "Early dawn with a soft pink sky: Meghu Badal flopped on a puffy cloud bed, snoring with his mouth open and tiny sleep bubbles floating up; far below a little rooster crowing on a cloud cottage roof.",
+   "characters": [
+    "meghu"
+   ]
+  },
+  {
+   "narration": "सुबह चंदा परी उड़ती हुई चाँद-फूलों के बगीचे में आई। उसने देखा, सारे फूल सिर झुकाए खड़े थे, प्यासे-प्यासे। चंदा परी घबराकर बोली, \"अरे! मेरे फूल तो मुरझा रहे हैं! मेघू कहाँ है? रोज़ तो वो सुबह-सुबह पानी बरसाता है।\" वो तुरंत मेघू के घर की तरफ़ उड़ी।",
+   "image_prompt": "Bright morning in the moon-flower garden: little fairy Chanda Pari with two puffy pigtails, lavender sparkly frock and silver butterfly wings, holding her star wand, looking worried at rows of drooping thirsty flowers.",
+   "characters": [
+    "chanda"
+   ]
+  },
+  {
+   "narration": "चंदा परी ने उसे धीरे से हिलाया और बोली, \"मेघू, उठो! फूलों को पानी चाहिए!\" मेघू बादल आधी आँखें खोलकर बड़बड़ाया, \"हाऽऽ... पाँच मिनट और, चंदा...\" बड़ी मुश्किल से मेघू उठा और डगमग-डगमग उड़ता हुआ चला। पर नींद में वो बगीचे की जगह झील के ऊपर पहुँच गया!",
+   "image_prompt": "Funny medium shot: Chanda Pari pulling one fluffy side of Meghu Badal, who floats lopsided with droopy half-open eyes and a big yawn; in the distance the sparkling crystal lake where he is drifting the wrong way.",
+   "characters": [
+    "chanda",
+    "meghu"
+   ]
+  },
+  {
+   "narration": "मेघू ने ज़ोर लगाया और बारिश कर दी, छप-छप-छप! पर सारा पानी झील में गिरा। मछलियाँ हैरान होकर ऊपर देखने लगीं। जुगनू उड़ता हुआ आया और हँसकर बोला, \"मेघू, झील को तो पहले से ही पानी मिला हुआ है! फूल तो उधर हैं!\" मेघू शरमा गया।",
+   "image_prompt": "Comic wide shot over the crystal lake: sleepy Meghu Badal raining a shower straight into the lake while little fish poke their heads out looking up in surprise; Jugnu flying nearby, laughing and pointing toward the flower garden; Chanda covering her mouth giggling.",
+   "characters": [
+    "meghu",
+    "jugnu",
+    "chanda"
+   ]
+  },
+  {
+   "narration": "आख़िर तीनों बगीचे तक पहुँचे। मेघू ने फिर बरसना शुरू किया, पर बूँदें बहुत छोटी-छोटी निकलीं, टिप... टिप... और फिर बंद! मेघू बादल उदास होकर बोला, \"चंदा, मुझसे आज बरसा ही नहीं जा रहा। मेरा सिर भारी है और आँखें बार-बार बंद हो रही हैं।\"",
+   "image_prompt": "Close-up of Meghu Badal over the drooping flowers, squeezing hard with a tired face but only two or three tiny drops falling; his rosy cheeks pale and eyes heavy; Chanda and Jugnu watching with concern.",
+   "characters": [
+    "meghu",
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "चंदा परी ने प्यार से उसका नरम गाल सहलाया और कहा, \"मेघू, तुम रात भर जागे हो ना? इसीलिए तुम्हारी ताक़त खो गई है। नींद ही तो हमें नई ताक़त देती है।\" जुगनू ने भी सिर झुकाकर कहा, \"सॉरी मेघू, मैंने ही तुम्हें खेलने के लिए जगाए रखा।\"",
+   "image_prompt": "Tender medium shot: Chanda Pari gently patting Meghu Badal's soft cheek, Jugnu hovering with a shy sorry face and folded tiny legs; Meghu smiling weakly; soft morning light over the garden.",
+   "characters": [
+    "chanda",
+    "meghu",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "तो चंदा ने एक छोटा-सा जादू किया, \"टिम-टिम! नरम हवा, लोरी गाओ!\" हवा धीरे-धीरे गुनगुनाने लगी। मेघू ने दोपहर में एक अच्छी झपकी ली। उठते ही वो ताज़ा हो गया और खुश होकर बोला, \"अब देखो मेरा कमाल!\" छम-छम बारिश हुई, फूल खिल उठे और आसमान में इंद्रधनुष बन गया!",
+   "image_prompt": "Joyful wide shot in the afternoon: refreshed Meghu Badal with bright rosy cheeks raining a gentle sparkling shower over the moon-flower garden, flowers lifting up and blooming, a big rainbow arching across the sky; Chanda waving her wand and Jugnu dancing in the drops.",
+   "characters": [
+    "meghu",
+    "chanda",
+    "jugnu"
+   ]
+  },
+  {
+   "narration": "उस रात जैसे ही चाँद निकला, मेघू बादल ने जम्हाई ली और बोला, \"शुभ रात्रि दोस्तों! अब मैं समय पर सोऊँगा।\" तो बच्चों, याद रखना, समय पर सोना सेहत के लिए ज़रूरी है। अच्छी नींद से ही हम खेलने, पढ़ने और मदद करने की ताक़त पाते हैं। फिर मिलेंगे अगली कहानी में। बाय-बाय!",
+   "image_prompt": "Cosy night scene: Meghu Badal snuggled on his cloud bed under a starry sky with a peaceful smile, Chanda Pari and Jugnu waving goodnight beside him toward the viewer, the moon-flower garden glowing softly below.",
+   "characters": [
+    "meghu",
+    "chanda",
+    "jugnu"
+   ]
+  }
+ ],
+ "yt_title": "मेघू की नींद 😴☁️ | परी नगरी | समय पर सोना ज़रूरी | हिंदी कहानी",
+ "yt_description": "मेघू बादल रात भर जुगनू के साथ सितारों में खेलता रहा! सुबह नींद में वो फूलों की जगह झील पर बरस गया। अब चाँद-फूलों को पानी कौन देगा?\n\nइस कहानी की सीख: समय पर सोना सेहत के लिए ज़रूरी है। अच्छी नींद से ही हमें नई ताक़त मिलती है।\n\nKahaniManch4U पर परी नगरी की जादुई कहानियाँ — चंदा परी, जुगनू, बब्बू जादूगर, मेघू बादल और नानी परी के साथ, हर कहानी में एक प्यारी सीख।\n\n#हिंदीकहानी #बच्चोंकीकहानी #परीकीकहानी #fairytales #hindikahani #kidsstory #bedtimestory #KahaniManch4U",
+ "yt_tags": [
+  "hindi kahani",
+  "हिंदी कहानी",
+  "परी की कहानी",
+  "pari ki kahani",
+  "fairy tales in hindi",
+  "जादुई कहानी",
+  "बच्चों की कहानी",
+  "moral stories for kids",
+  "sleep on time story",
+  "समय पर सोना",
+  "bedtime stories hindi",
+  "hindi cartoon",
+  "kids story hindi",
+  "pari nagri",
+  "meghu badal",
+  "KahaniManch4U"
+ ],
+ "thumbnail_prompt": "Sleepy fluffy white cloud Meghu Badal with droopy eyes and a big yawn raining by mistake into a sparkling lake, surprised little fish looking up, tiny glowing firefly Jugnu and little fairy Chanda Pari laughing beside him, bright pink morning clouds.",
+ "question": "बच्चों, बताओ, मेघू सुबह फूलों पर ठीक से क्यों नहीं बरस पाया? आप रात को कब सोते हो?",
+ "thumb_text_en": "Meghu's Sleepy Day"
 }

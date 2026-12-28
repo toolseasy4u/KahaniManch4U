@@ -3496,5 +3496,105 @@
   "moral": "बिना सोचे बोलना मुसीबत लाता है — सही समय पर चुप रहना सीखो।",
   "category": "G",
   "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "t006",
+  "title": "तेनाली रामा और कौओं की गिनती",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "palace courtiers and lots of cheerful black crows sitting on rooftops and trees",
+  "plot": "To test his courtiers, the king asks how many crows live in Vijayanagar. Everyone panics, but Tenali calmly says a big exact number. When the king asks what if there are fewer, Tenali says some have gone to visit relatives; if more, relatives have come to visit. The king laughs at the clever answer to an impossible question.",
+  "moral": "घबराओ मत — हाज़िरजवाबी और ठंडा दिमाग़ हर मुश्किल सवाल का जवाब ढूँढ लेते हैं।",
+  "category": "H",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t007",
+  "title": "तेनाली रामा और कंजूस सेठ की तस्वीर",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "a very stingy rich merchant with a round belly, a pink turban and a big money pouch, and a poor young painter with a paint box",
+  "plot": "A stingy merchant orders his portrait from a poor painter, then refuses to pay, saying the face is not his. Tenali goes to the merchant with a covered frame and says here is the perfect portrait: it is a mirror. The merchant admits the trick, laughs, and pays the painter fairly in front of the king.",
+  "moral": "किसी की मेहनत का हक़ मत मारो — ईमानदारी सबसे बड़ा धन है।",
+  "category": "F",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t008",
+  "title": "तेनाली रामा और कुओं की शादी",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "a cheeky messenger from a neighbouring kingdom with a long scroll and a feathered hat",
+  "plot": "A neighbouring king playfully tries to fool Vijayanagar: his messenger invites 'all the wells of Vijayanagar' to the wedding of their wells. The court is puzzled, but Tenali sends a polite reply: our wells will gladly come, but first your wells must come here to welcome them. The neighbour laughs and becomes a friend.",
+  "moral": "अटपटे सवाल का जवाब ग़ुस्से से नहीं, समझदारी और मुस्कान से दो।",
+  "category": "C",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t009",
+  "title": "तेनाली रामा और हवा में महल",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "a green talking parrot with a red beak, palace builders and courtiers",
+  "plot": "After a dream the king wants a palace floating in the sky and gives money to build it. Tenali teaches a parrot to say 'bring bricks, bring stones, start building'. He tells the king the builder is ready; the parrot repeats its lines, and the king understands that only a bird can build in the air. He laughs and uses the money for a school and wells for the people.",
+  "moral": "सपने अच्छे हैं, पर काम ऐसे करो जो सच में हो सके और सबके काम आए।",
+  "category": "H",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "p006",
+  "title": "नीला सियार",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals) a sly grey jackal who turns bright blue after falling into a tub of indigo dye, a lion, a tiger, an elephant, monkeys, deer and a pack of grey jackals",
+  "plot": "A hungry jackal falls into a dyer's indigo tub and comes out bright blue. The jungle animals have never seen such a creature, so he pretends he is a king sent from the sky and makes everyone serve him. One full-moon night the other jackals howl and he can't stop himself howling too; everyone sees he is just a jackal, and he runs away embarrassed into the forest.",
+  "moral": "झूठा दिखावा ज़्यादा दिन नहीं चलता — जैसे हो, वैसे ही अच्छे हो।",
+  "category": "L",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p007",
+  "title": "बगुला भगत और केकड़ा",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals) a tall white heron with a long yellow beak pretending to be holy, a wise red crab, and many little colourful fish in a pond",
+  "plot": "An old heron pretends to be a saint and tells the pond's fish the pond will dry up, offering to carry them one by one to a 'big lake'. The wise crab asks to go first; from the heron's neck he sees there is no lake, only a dry rock. He holds the heron's neck firmly till the heron flies back; the crab warns the fish and the heron flies away ashamed. No fish is harmed.",
+  "moral": "मीठी बातों पर आँख मूँदकर भरोसा मत करो, पहले सच जाँच लो।",
+  "category": "L",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p008",
+  "title": "गाने वाला गधा",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals and a few humans) a cheerful grey donkey who loves to sing, a clever jackal friend, and sleepy farmers in a cucumber field",
+  "plot": "A donkey and a jackal sneak into a farm at night to eat cucumbers. The full moon makes the donkey want to sing loudly; the jackal warns him and waits outside the fence. The donkey brays 'dhenchu-dhenchu', the farmers wake up with lanterns and shout, and the donkey runs away without a single cucumber, laughing at himself.",
+  "moral": "हर काम का सही समय होता है, और दोस्त की अच्छी सलाह मान लेनी चाहिए।",
+  "category": "G",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p009",
+  "title": "भोला किसान और तीन ठग",
+  "series": "panch",
+  "characters": [],
+  "guest": "(a man and animals) a simple farmer carrying a little white baby goat on his shoulders, and three comical tricksters in colourful turbans",
+  "plot": "A farmer carries a goat home from the market. Three tricksters plan to fool him: one by one they meet him on the road and say, 'Why are you carrying a dog?' After the third, the confused farmer puts the goat down; it runs safely back to his home. At home his family laughs and he learns to trust his own eyes, and the tricksters' plan fails.",
+  "moral": "अपनी आँखों और समझ पर भरोसा रखो — बहुत लोग झूठ बोलें तो भी झूठ सच नहीं बनता।",
+  "category": "C",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
  }
 ]

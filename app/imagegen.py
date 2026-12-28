@@ -356,10 +356,32 @@ def thumbnail(script, story, folder, cfg, cast, refs, log):
             log.info("  ↩ thumbnail में वीडियो की ही जाँची हुई तस्वीर लगाई")
             Image.open(good[min(2, len(good) - 1)]).convert("RGB").save(png)
     im = Image.open(png).convert("RGB")
-    _title(im, script.get("thumb_text_en") or story["title"])  # owner 28 Dec: English thumbnail text
+    _title(im, script.get("thumb_text_en") or english_title(cfg, story["title"], log))  # owner 28 Dec: English
     im.save(jpg, quality=88, optimize=True)
     return jpg
 
+
+
+def english_title(cfg, hindi, log=None):
+    """Owner 28 Dec: thumbnail text in English. Short natural English for a Hindi title/hook (kept if it fails)."""
+    import re as _re
+    if cfg.get("mock_mode") or not hindi:
+        return hindi
+    body = {"messages": [{"role": "system", "content": "You write short YouTube thumbnail text."},
+                         {"role": "user", "content": "Translate this Hindi YouTube thumbnail text into short, natural, "
+                          "catchy English (max 7 words, Title Case, keep Indian names and words like Dadi, Bahu, "
+                          "Kanha, Ganesh Ji as they are, no quotes, no emojis, no hashtags). Reply with the English "
+                          "text only.\n\n" + hindi}], "max_tokens": 40, "temperature": 0.2}
+    try:
+        r = requests.post(_url(cfg, cfg.get("text_model", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")),
+                          headers={"Authorization": f"Bearer {cfg['cf_api_token']}"}, json=body, timeout=60)
+        out = ((r.json().get("result") or {}).get("response") or "").strip().strip('"').splitlines()[0].strip()
+        if r.status_code == 200 and out and not _re.search(r"[\u0900-\u097F]", out) and len(out) <= 60:
+            return out
+    except Exception as e:  # noqa: BLE001
+        if log:
+            log.info(f"  (English thumbnail text नहीं बना: {str(e)[:80]})")
+    return hindi
 
 def _title(im, text):
     font_path = next((f for f in FONT_CANDIDATES if Path(f).exists()), None)

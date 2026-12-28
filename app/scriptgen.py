@@ -24,7 +24,7 @@ def build_prompt(story, cast, cfg):
               "devotional (dharmik) story — tell it with love and devotion, gentle and never scary"
               if dharmik else "the last scene is Nani Pari telling the moral and saying goodbye"
               if story.get("series") == "pari" else "the last scene is Dadu Budhiram telling the moral and asking the "
-              "children a question" if story.get("series") == "dadu" else "the last scene is Dadi Kachhua telling the moral and saying goodbye")
+              "children a question" if story.get("series") == "dadu" else "the last scene is a warm narrator telling the moral" if story.get("series") in ("tenali", "panch") else "the last scene is Dadi Kachhua telling the moral and saying goodbye")
     return (f"Write the episode \"{story['title']}\" for the kids channel \"{cfg['channel_name']}\".\n"
             f"World: {story.get('world') or cast['world']}\nCast:\n" + "\n".join(lines) + guest +
             f"\nOutline: {story['plot']}\nMoral: {story['moral']}\n\n"

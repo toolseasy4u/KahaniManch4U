@@ -3395,5 +3395,106 @@
   "moral": "मुसीबत में घबराओ मत, ठंडे दिमाग़ से सोचो। और जो दोस्ती में धोखा दे, उस पर भरोसा मत करो।",
   "category": "F",
   "world": "A lush green riverside jungle in India with a big jamun tree full of purple fruit leaning over a wide calm river, lotus leaves and warm sunlight."
+ },
+ {
+  "id": "t002",
+  "title": "तेनाली रामा और दूध से डरने वाली बिल्ली",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj",
+   "sharda"
+  ],
+  "guest": "a fluffy grey cat with a pink nose",
+  "plot": "The king gives every courtier a cat to keep mice away and a cow for its milk. Tenali's cat stays thin because once she burnt her nose on hot milk and now runs from milk. At the palace Tenali shows, with a bowl of milk, why his cat drinks none, and the king laughs and learns that one careful lesson can be learnt from one mistake.",
+  "moral": "एक बार की ग़लती से सीखो, पर डर को कभी बढ़ने मत दो।",
+  "category": "H",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t003",
+  "title": "तेनाली रामा और घमंडी विद्वान",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "a proud scholar with a big white beard, an orange shawl and a pile of books",
+  "plot": "A proud scholar comes to the court and says nobody can ask him a question he can't answer. Tenali brings a big bundle wrapped in cloth and asks him to explain the 'great book' inside without opening it. The scholar can't, the bundle turns out to be sugarcane sticks and leaves, and the scholar learns humility and laughs too.",
+  "moral": "घमंड मत करो — हर किसी से कुछ न कुछ सीखा जा सकता है।",
+  "category": "H",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t004",
+  "title": "तेनाली रामा और हरा घोड़ा",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "palace courtiers and a few curious horses in the royal stable",
+  "plot": "The king jokes that he wants a green horse and offers a reward. Tenali takes the money, then says the horse is ready but the owner will hand it over only on a day that is not a Sunday, Monday, Tuesday... of any week. The king understands the joke on his own impossible wish, laughs, and Tenali gives the money to the poor.",
+  "moral": "असंभव ज़िद मत करो, और समझदारी से बात सुलझाओ।",
+  "category": "C",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "t005",
+  "title": "तेनाली रामा और ठंडी नदी का इनाम",
+  "series": "tenali",
+  "characters": [
+   "tenali",
+   "maharaj"
+  ],
+  "guest": "a poor, kind washerman in a simple white dhoti and a strict minister with a big turban",
+  "plot": "On a cold winter night the king announces a reward for anyone who stands in the cold river all night. A poor washerman does it, warmed only by looking at a far-away palace lamp; the minister says the lamp warmed him so no reward. Tenali cooks khichdi with the pot far above the fire; when it never cooks, the king understands and gives the washerman his reward.",
+  "moral": "मेहनत करने वाले का हक़ कभी मत छीनो।",
+  "category": "F",
+  "world": "The old South Indian kingdom of Vijayanagar: a stone palace with carved pillars, a royal court, busy market streets, coconut trees, a small house with a garden, warm sunlight."
+ },
+ {
+  "id": "p002",
+  "title": "चार पक्के दोस्त",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals) a black crow, a tiny grey mouse, a slow green tortoise and a gentle spotted deer; a hunter seen only from far away with a net",
+  "plot": "A crow, a mouse, a tortoise and a deer are best friends in the jungle. One day the deer gets caught in a hunter's net; the crow flies to see where, the mouse nibbles the net, the tortoise keeps watch at the pond. All four escape together and the hunter only finds an empty net.",
+  "moral": "मिल-जुलकर काम करो, तो बड़ी से बड़ी मुश्किल आसान हो जाती है।",
+  "category": "F",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p003",
+  "title": "टोपीवाला और बंदर",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals and one man) a cheerful village cap-seller with a basket of colourful caps, and a gang of naughty monkeys",
+  "plot": "A cap-seller rests under a tree and the monkeys steal all his colourful caps. He shouts and the monkeys copy him; he waves and they wave. Then he has a clever idea: he throws his own cap on the ground, and all the monkeys throw theirs down too.",
+  "moral": "गुस्सा करने से नहीं, सूझबूझ से काम बनता है।",
+  "category": "C",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p004",
+  "title": "चतुर खरगोश और शेर",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals) a proud lion with a big mane, a small clever white rabbit and other jungle animals",
+  "plot": "A proud lion wants an animal to come to his cave every day. A small clever rabbit goes late and says another lion lives in the old well. The lion roars into the well, hears his own echo and sees his reflection, gets a fright, and leaves the jungle in peace for good.",
+  "moral": "बुद्धि ताक़त से बड़ी होती है।",
+  "category": "L",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
+ },
+ {
+  "id": "p005",
+  "title": "कछुआ और दो हंस",
+  "series": "panch",
+  "characters": [],
+  "guest": "(animals) a chatty green tortoise and two white swans; village children watching from below",
+  "plot": "A talkative tortoise wants to fly with two swan friends to a new lake. They carry a stick, and he must hold it in his mouth and not speak. Village children shout, he opens his mouth to answer and falls — safely into a soft pond. He learns to stay quiet when it matters, and the swans fly him over the next day.",
+  "moral": "बिना सोचे बोलना मुसीबत लाता है — सही समय पर चुप रहना सीखो।",
+  "category": "G",
+  "world": "A lush green Indian jungle with a river, big trees, tall grass, a pond with lotus leaves, warm sunlight."
  }
 ]

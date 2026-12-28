@@ -227,19 +227,21 @@ def run(force=False, count=0):
         group = {"S": [s for s in regular if s.get("category") != "D" and not s.get("series")],
                  "P": [s for s in regular if s.get("series") == "pari"],
                  "D": [s for s in regular if s.get("category") == "D"],
-                 "B": [s for s in regular if s.get("series") == "dadu"]}  # Dadu Budhiram (owner 26 Dec: daily)
+                 "B": [s for s in regular if s.get("series") == "dadu"],  # Dadu Budhiram (owner 26 Dec: daily)
+                 "T": [s for s in regular if s.get("series") == "tenali"],  # Tenali Rama (owner 28 Dec)
+                 "N": [s for s in regular if s.get("series") == "panch"]}  # Panchatantra (owner 28 Dec)
         mix = cfg.get("daily_mix") or "S"
         # pick the first group in the mix that is still short today. Counting by position alone let a
         # dharmik video left over from yesterday (pending upload) take the Pari slot: 25 Dec made 3 dharmik, 0 Pari.
         def _grp(s):
-            return {"pari": "P", "dadu": "B"}.get(s.get("series")) or ("D" if s.get("category") == "D" else "S")
+            return {"pari": "P", "dadu": "B", "tenali": "T", "panch": "N"}.get(s.get("series")) or ("D" if s.get("category") == "D" else "S")
         have = {}
         for sid, rec in state["done"].items():
             if sid in by_id and not by_id[sid].get("festival_date") and str(rec.get("made") or "").startswith(today):
                 have[_grp(by_id[sid])] = have.get(_grp(by_id[sid]), 0) + 1
         first = next((k for k in dict.fromkeys(mix) if have.get(k, 0) < mix.count(k)),
                      mix[(done_today + made) % len(mix)])
-        pools = [group.get(first, [])] + [group[k] for k in "SPDB" if k != first and k in mix]  # others in the mix
+        pools = [group.get(first, [])] + [group[k] for k in "SPDBTN" if k != first and k in mix]  # others in the mix
         story = fest[0] if fest else next((s for pool in pools for s in pool if s["id"] in open_ids), None)
         if fest:
             log.info(f"🎉 त्योहार की कहानी: {story.get('festival')} ({story['festival_date']})")

@@ -129,7 +129,7 @@
       "compiled": true,
       "fb_reel_id": "2215542465831123",
       "fb_story_id": "1533696342155500",
-      "reel_tries": 3,
+      "reel_tries": 4,
       "ig_story_id": "18037612319681738"
     },
     "s151": {
@@ -446,7 +446,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "Njbhiphahcs",
+      "fb_reel_id": "1696225711883068",
+      "ig_story_id": "18130375682314844",
+      "fb_story_id": "1952519195555528"
     },
     "s165": {
       "title": "हरियाली वन का क्रिसमस पेड़ 🎄⭐ | क्रिसमस की कहानी | हिंदी कहानी",
@@ -491,7 +495,11 @@
       "playlists_ok": true,
       "thumb_ok": true,
       "stored": true,
-      "compiled": true
+      "compiled": true,
+      "short_id": "rABcov3KlZ8",
+      "fb_reel_id": "1743757930506154",
+      "ig_story_id": "18105094061691231",
+      "fb_story_id": "4612281559029289"
     },
     "s015": {
       "title": "भोलू ने सीखा लाइन में लगना 🐒🍦 | अपनी बारी का इंतज़ार | हिंदी कहानी",
@@ -721,17 +729,92 @@
       "privacy": "public",
       "title": "तेनाली रामा और कुएँ के चोर",
       "made": "2026-12-28 12:25",
-      "note": "sample, owner made public"
+      "note": "sample, owner made public",
+      "playlists_ok": true,
+      "thumb_ok": true
     },
     "p001": {
       "video_id": "aOs-HFdgDTI",
       "privacy": "public",
       "title": "बंदर और मगरमच्छ",
       "made": "2026-12-28 12:35",
-      "note": "sample, owner made public"
+      "note": "sample, owner made public",
+      "playlists_ok": true,
+      "thumb_ok": true
+    },
+    "s217": {
+      "title": "फल वाली अम्मा और कान्हा 🦚🥭 | प्यार से दिया दान कभी ख़ाली नहीं जाता | धार्मिक कहानी",
+      "made": "2026-12-28",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.27,
+      "video_id": "pomFhWlo1X8",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "s218": {
+      "title": "विदुर जी के घर कान्हा 🦚🍌 | भगवान को चाहिए सच्चा प्रेम | धार्मिक कहानी",
+      "made": "2026-12-28",
+      "category": "D",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "Xm0HZu0wus8",
+      "privacy": "private",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true
+    },
+    "x004": {
+      "title": "दादू बुधीराम और भीमू की भूख 🍬💪 | भीमू की ताक़त किसने चुराई? | बच्चों की कहानी",
+      "made": "2026-12-28",
+      "category": "G",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "HBAW9yZxilk",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "YotG5GfmSTk",
+      "fb_reel_id": "4931101383787450",
+      "fb_story_id": "2145334056091212"
+    },
+    "t002": {
+      "title": "तेनाली रामा और दूध से डरने वाली बिल्ली 🐱🥛 | तेनाली रामा की कहानी | बच्चों की कहानी",
+      "made": "2026-12-28",
+      "category": "H",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "ALZqc39KZPU",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "7wsCNEB3nt8",
+      "fb_reel_id": "1723454539144100",
+      "fb_story_id": "1124904440581245"
+    },
+    "p002": {
+      "title": "चार पक्के दोस्त 🐦🐭🐢🦌 | पंचतंत्र की कहानी | बच्चों की कहानी",
+      "made": "2026-12-28",
+      "category": "F",
+      "intro_s": 3.0,
+      "outro_s": 11.28,
+      "video_id": "2DyqPvDRdiM",
+      "privacy": "public",
+      "playlists_ok": true,
+      "thumb_ok": true,
+      "stored": true,
+      "short_id": "SYFIGerg0SE",
+      "fb_reel_id": "1966679857632435",
+      "ig_story_id": "18141026692662624",
+      "fb_story_id": "2581244958950963",
+      "reel_tries": 1
     }
   },
-  "last_success": 1798390992.584523,
+  "last_success": 1798477846.8658216,
   "playlists": {
     "हरियाली वन की कहानियाँ | KahaniManch4U": "PLRRSJ1J2pLvc",
     "सच्चाई और अच्छे संस्कार की कहानियाँ | KahaniManch4U": "PLJyEHeh7-GnM",
@@ -745,12 +828,14 @@
     "दोस्ती और मदद की कहानियाँ | KahaniManch4U": "PLGljbYu0x16I",
     "त्योहारों की कहानियाँ | KahaniManch4U": "PLJoZn9Z9RNks",
     "प्रोफ़ेसर बताओ | बच्चों का Quiz | KahaniManch4U": "PLSK0NVN1qgcU",
-    "दादू बुधीराम की जासूसी कहानियाँ | KahaniManch4U": "PLEEC4RS1lZOw"
+    "दादू बुधीराम की जासूसी कहानियाँ | KahaniManch4U": "PLEEC4RS1lZOw",
+    "तेनाली रामा की कहानियाँ | KahaniManch4U": "PLC2194pWPAxQ",
+    "पंचतंत्र की कहानियाँ | KahaniManch4U": "PLVG7uwm5LDt0"
   },
   "backlog": 0,
   "day": {
-    "date": "2026-12-27",
-    "n": 4
+    "date": "2026-12-28",
+    "n": 5
   },
   "compilations": [
     {
@@ -896,7 +981,13 @@
       "privacy": "public",
       "title": "प्रोफ़ेसर बताओ 🎓 | जानवर, रंग और गिनती | आसान से मुश्किल 12 सवाल | बच्चों का Quiz | KahaniManch4U",
       "made": "2026-12-26 23:20"
+    },
+    "q4": {
+      "video_id": "GFPiDDw5dM4",
+      "privacy": "public",
+      "title": "प्रोफ़ेसर बताओ 🎓 | शरीर, पहाड़ा और विज्ञान | आसान से मुश्किल 12 सवाल | बच्चों का Quiz | KahaniManch4U",
+      "made": "2026-12-28 22:47"
     }
   },
-  "last_quiz": "2026-12-26"
+  "last_quiz": "2026-12-28"
 }
